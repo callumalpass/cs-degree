@@ -1,0 +1,41 @@
+id: cs307-topic-6
+number: 6
+title: Network Security
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs307
+  - cs.cs307.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-network-security-basics.md
+  - content/topic-6/02-tls-ssl.md
+  - content/topic-6/03-firewalls-ids.md
+  - content/topic-6/04-vpn-tunneling.md
+  - content/topic-6/05-dns-security.md
+  - content/topic-6/06-wireless-security.md
+  - content/topic-6/07-network-monitoring.md
+activities:
+  quizzes:
+    - cs307-quiz-6-1
+    - cs307-quiz-6-2
+    - cs307-quiz-6-3
+  exercises:
+    - cs307-t6-ex01
+    - cs307-t6-ex02
+    - cs307-t6-ex03
+    - cs307-t6-ex04
+    - cs307-t6-ex05
+    - cs307-t6-ex06
+    - cs307-t6-ex07
+    - cs307-t6-ex08
+    - cs307-t6-ex09
+    - cs307-t6-ex10
+    - cs307-t6-ex11
+    - cs307-t6-ex12
+    - cs307-t6-ex13
+    - cs307-t6-ex14
+    - cs307-t6-ex15
+    - cs307-t6-ex16
+  decks: []

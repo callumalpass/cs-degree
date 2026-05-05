@@ -1,0 +1,41 @@
+id: cs307-topic-2
+number: 2
+title: Cryptography Fundamentals
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs307
+  - cs.cs307.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-cryptography-intro.md
+  - content/topic-2/02-symmetric-encryption.md
+  - content/topic-2/03-asymmetric-encryption.md
+  - content/topic-2/04-hash-functions.md
+  - content/topic-2/05-digital-signatures.md
+  - content/topic-2/06-key-management.md
+  - content/topic-2/07-cryptographic-protocols.md
+activities:
+  quizzes:
+    - cs307-quiz-2-1
+    - cs307-quiz-2-2
+    - cs307-quiz-2-3
+  exercises:
+    - cs307-t2-ex01
+    - cs307-t2-ex02
+    - cs307-t2-ex03
+    - cs307-t2-ex04
+    - cs307-t2-ex05
+    - cs307-t2-ex06
+    - cs307-t2-ex07
+    - cs307-t2-ex08
+    - cs307-t2-ex09
+    - cs307-t2-ex10
+    - cs307-t2-ex11
+    - cs307-t2-ex12
+    - cs307-t2-ex13
+    - cs307-t2-ex14
+    - cs307-t2-ex15
+    - cs307-t2-ex16
+  decks: []

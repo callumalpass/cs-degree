@@ -1,0 +1,41 @@
+id: cs202-topic-1
+number: 1
+title: Instruction Set Architecture
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs202
+  - cs.cs202.topic1
+content:
+  - content/topic-1.md
+  - content/topic-1/01-introduction.md
+  - content/topic-1/02-instruction-formats.md
+  - content/topic-1/03-addressing-modes.md
+  - content/topic-1/04-data-types.md
+  - content/topic-1/05-instruction-types.md
+  - content/topic-1/06-cisc-vs-risc.md
+  - content/topic-1/07-modern-isas.md
+activities:
+  quizzes:
+    - cs202-topic1-quiz1
+    - cs202-topic1-quiz2
+    - cs202-topic1-quiz3
+  exercises:
+    - cs202-t1-ex1
+    - cs202-t1-ex2
+    - cs202-t1-ex3
+    - cs202-t1-ex4
+    - cs202-t1-ex5
+    - cs202-t1-ex6
+    - cs202-t1-ex7
+    - cs202-t1-ex8
+    - cs202-t1-ex9
+    - cs202-t1-ex10
+    - cs202-t1-ex11
+    - cs202-t1-ex12
+    - cs202-t1-ex13
+    - cs202-t1-ex14
+    - cs202-t1-ex15
+    - cs202-t1-ex16
+  decks: []

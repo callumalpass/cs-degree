@@ -1,0 +1,41 @@
+id: math301-topic-4
+number: 4
+title: Optimization and Lagrange Multipliers
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math301
+  - math.math301.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-local-extrema.md
+  - content/topic-4/02-second-derivative-test.md
+  - content/topic-4/03-absolute-extrema.md
+  - content/topic-4/04-lagrange-multipliers.md
+  - content/topic-4/05-constrained-optimization.md
+  - content/topic-4/06-multiple-constraints.md
+  - content/topic-4/07-optimization-applications.md
+activities:
+  quizzes:
+    - math301-quiz-4-1
+    - math301-quiz-4-2
+    - math301-quiz-4-3
+  exercises:
+    - math301-t4-ex01
+    - math301-t4-ex02
+    - math301-t4-ex03
+    - math301-t4-ex04
+    - math301-t4-ex05
+    - math301-t4-ex06
+    - math301-t4-ex07
+    - math301-t4-ex08
+    - math301-t4-ex09
+    - math301-t4-ex10
+    - math301-t4-ex11
+    - math301-t4-ex12
+    - math301-t4-ex13
+    - math301-t4-ex14
+    - math301-t4-ex15
+    - math301-t4-ex16
+  decks: []

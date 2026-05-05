@@ -1,0 +1,41 @@
+id: math404-topic-6
+number: 6
+title: Gradient Methods
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math404
+  - math.math404.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-gradient-descent.md
+  - content/topic-6/02-convergence-analysis.md
+  - content/topic-6/03-line-search.md
+  - content/topic-6/04-newton-method-opt.md
+  - content/topic-6/05-quasi-newton.md
+  - content/topic-6/06-coordinate-descent.md
+  - content/topic-6/07-stochastic-gradient.md
+activities:
+  quizzes:
+    - math404-quiz-6a
+    - math404-quiz-6b
+    - math404-quiz-6c
+  exercises:
+    - math404-t6-ex01
+    - math404-t6-ex02
+    - math404-t6-ex03
+    - math404-t6-ex04
+    - math404-t6-ex05
+    - math404-t6-ex06
+    - math404-t6-ex07
+    - math404-t6-ex08
+    - math404-t6-ex09
+    - math404-t6-ex10
+    - math404-t6-ex11
+    - math404-t6-ex12
+    - math404-t6-ex13
+    - math404-t6-ex14
+    - math404-t6-ex15
+    - math404-t6-ex16
+  decks: []

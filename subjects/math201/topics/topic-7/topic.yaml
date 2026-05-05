@@ -1,0 +1,41 @@
+id: math201-topic-7
+number: 7
+title: Linear Transformations
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math201
+  - math.math201.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-transformation-definition.md
+  - content/topic-7/02-matrix-representation.md
+  - content/topic-7/03-kernel-range.md
+  - content/topic-7/04-one-to-one-onto.md
+  - content/topic-7/05-composition-inverse.md
+  - content/topic-7/06-change-of-basis.md
+  - content/topic-7/07-geometric-transformations.md
+activities:
+  quizzes:
+    - math201-quiz-7a
+    - math201-quiz-7b
+    - math201-quiz-7c
+  exercises:
+    - math201-t7-ex01
+    - math201-t7-ex02
+    - math201-t7-ex03
+    - math201-t7-ex04
+    - math201-t7-ex05
+    - math201-t7-ex06
+    - math201-t7-ex07
+    - math201-t7-ex08
+    - math201-t7-ex09
+    - math201-t7-ex10
+    - math201-t7-ex11
+    - math201-t7-ex12
+    - math201-t7-ex13
+    - math201-t7-ex14
+    - math201-t7-ex15
+    - math201-t7-ex16
+  decks: []

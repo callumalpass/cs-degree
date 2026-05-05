@@ -1,0 +1,41 @@
+id: math404-topic-3
+number: 3
+title: Duality Theory
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math404
+  - math.math404.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-dual-problem.md
+  - content/topic-3/02-weak-duality.md
+  - content/topic-3/03-strong-duality.md
+  - content/topic-3/04-complementary-slackness.md
+  - content/topic-3/05-farkas-lemma.md
+  - content/topic-3/06-economic-interpretation.md
+  - content/topic-3/07-dual-simplex.md
+activities:
+  quizzes:
+    - math404-quiz-3a
+    - math404-quiz-3b
+    - math404-quiz-3c
+  exercises:
+    - math404-t3-ex01
+    - math404-t3-ex02
+    - math404-t3-ex03
+    - math404-t3-ex04
+    - math404-t3-ex05
+    - math404-t3-ex06
+    - math404-t3-ex07
+    - math404-t3-ex08
+    - math404-t3-ex09
+    - math404-t3-ex10
+    - math404-t3-ex11
+    - math404-t3-ex12
+    - math404-t3-ex13
+    - math404-t3-ex14
+    - math404-t3-ex15
+    - math404-t3-ex16
+  decks: []

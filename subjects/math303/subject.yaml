@@ -1,0 +1,37 @@
+id: math303
+code: MATH303
+title: Real Analysis
+category: math
+level: advanced
+year: 3
+semester: 2
+estimatedHours: 130
+version: 1
+description: Rigorous treatment of the foundations of real analysis. This course covers the real number system, sequences, limits, continuity, differentiation, and integration from a theoretical perspective. Students develop skills in constructing mathematical proofs and gain deep understanding of the theoretical underpinnings of calculus.
+prerequisites:
+  subjects:
+    - math204
+    - math101
+  concepts: []
+learningObjectives:
+  - Understand the construction and properties of the real number system
+  - Prove convergence properties of sequences and series using epsilon-delta arguments
+  - Analyze continuity and uniform continuity of functions rigorously
+  - Prove the fundamental theorems of differentiation including the Mean Value Theorem
+  - Construct the Riemann integral and prove its properties
+  - Understand sequences and series of functions and uniform convergence
+  - Apply real analysis concepts to prove calculus theorems rigorously
+conceptTags:
+  - math.math303
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - math303-midterm
+  - math303-final
+projectIds: []

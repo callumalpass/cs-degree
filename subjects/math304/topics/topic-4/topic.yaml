@@ -1,0 +1,41 @@
+id: math304-topic-4
+number: 4
+title: Cosets and Lagrange's Theorem
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math304
+  - math.math304.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-cosets-definition.md
+  - content/topic-4/02-lagrange-theorem.md
+  - content/topic-4/03-corollaries-lagrange.md
+  - content/topic-4/04-normal-subgroups.md
+  - content/topic-4/05-quotient-groups.md
+  - content/topic-4/06-simple-groups.md
+  - content/topic-4/07-conjugacy-classes.md
+activities:
+  quizzes:
+    - math304-quiz-4-1
+    - math304-quiz-4-2
+    - math304-quiz-4-3
+  exercises:
+    - math304-t4-ex01
+    - math304-t4-ex02
+    - math304-t4-ex03
+    - math304-t4-ex04
+    - math304-t4-ex05
+    - math304-t4-ex06
+    - math304-t4-ex07
+    - math304-t4-ex08
+    - math304-t4-ex09
+    - math304-t4-ex10
+    - math304-t4-ex11
+    - math304-t4-ex12
+    - math304-t4-ex13
+    - math304-t4-ex14
+    - math304-t4-ex15
+    - math304-t4-ex16
+  decks: []

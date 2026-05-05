@@ -1,0 +1,41 @@
+id: cs103-topic-3
+number: 3
+title: Inheritance
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs103
+  - cs.cs103.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-introduction.md
+  - content/topic-3/02-basic-inheritance.md
+  - content/topic-3/03-super-function.md
+  - content/topic-3/04-method-overriding.md
+  - content/topic-3/05-multiple-inheritance.md
+  - content/topic-3/06-abstract-base-classes.md
+  - content/topic-3/07-best-practices.md
+activities:
+  quizzes:
+    - cs103-quiz-3
+    - cs103-quiz-3b
+    - cs103-quiz-3c
+  exercises:
+    - cs103-ex-3
+    - cs103-t3-ex02
+    - cs103-t3-ex03
+    - cs103-t3-ex04
+    - cs103-t3-ex05
+    - cs103-t3-ex06
+    - cs103-t3-ex07
+    - cs103-t3-ex08
+    - cs103-t3-ex09
+    - cs103-t3-ex10
+    - cs103-t3-ex11
+    - cs103-t3-ex12
+    - cs103-t3-ex13
+    - cs103-t3-ex14
+    - cs103-t3-drill-1
+    - cs103-t3-drill-2
+  decks: []

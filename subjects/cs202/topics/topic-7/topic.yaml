@@ -1,0 +1,41 @@
+id: cs202-topic-7
+number: 7
+title: Instruction-Level Parallelism
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs202
+  - cs.cs202.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-introduction.md
+  - content/topic-7/02-superscalar.md
+  - content/topic-7/03-dynamic-scheduling.md
+  - content/topic-7/04-speculation.md
+  - content/topic-7/05-vliw.md
+  - content/topic-7/06-data-parallelism.md
+  - content/topic-7/07-limits.md
+activities:
+  quizzes:
+    - cs202-topic7-quiz1
+    - cs202-topic7-quiz2
+    - cs202-topic7-quiz3
+  exercises:
+    - cs202-t7-ex1
+    - cs202-t7-ex2
+    - cs202-t7-ex3
+    - cs202-t7-ex4
+    - cs202-t7-ex5
+    - cs202-t7-ex6
+    - cs202-t7-ex7
+    - cs202-t7-ex8
+    - cs202-t7-ex9
+    - cs202-t7-ex10
+    - cs202-t7-ex11
+    - cs202-t7-ex12
+    - cs202-t7-ex13
+    - cs202-t7-ex14
+    - cs202-t7-ex15
+    - cs202-t7-ex16
+  decks: []

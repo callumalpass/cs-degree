@@ -1,0 +1,41 @@
+id: cs304-topic-6
+number: 6
+title: Optimization
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs304
+  - cs.cs304.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-optimization-overview.md
+  - content/topic-6/02-local-optimization.md
+  - content/topic-6/03-global-optimization.md
+  - content/topic-6/04-loop-optimization.md
+  - content/topic-6/05-data-flow-analysis.md
+  - content/topic-6/06-alias-analysis.md
+  - content/topic-6/07-interprocedural-optimization.md
+activities:
+  quizzes:
+    - cs304-t6-quiz-1
+    - cs304-t6-quiz-2
+    - cs304-t6-quiz-3
+  exercises:
+    - cs304-t6-ex01
+    - cs304-t6-ex02
+    - cs304-t6-ex03
+    - cs304-t6-ex04
+    - cs304-t6-ex05
+    - cs304-t6-ex06
+    - cs304-t6-ex07
+    - cs304-t6-ex08
+    - cs304-t6-ex09
+    - cs304-t6-ex10
+    - cs304-t6-ex11
+    - cs304-t6-ex12
+    - cs304-t6-ex13
+    - cs304-t6-ex14
+    - cs304-t6-ex15
+    - cs304-t6-ex16
+  decks: []

@@ -1,0 +1,41 @@
+id: cs204-topic-4
+number: 4
+title: Design Patterns
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs204
+  - cs.cs204.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-pattern-introduction.md
+  - content/topic-4/02-creational-patterns.md
+  - content/topic-4/03-structural-patterns.md
+  - content/topic-4/04-behavioral-patterns.md
+  - content/topic-4/05-patterns-in-practice.md
+  - content/topic-4/06-architectural-patterns.md
+  - content/topic-4/07-modern-patterns.md
+activities:
+  quizzes:
+    - cs204-topic-4-quiz-1
+    - cs204-topic-4-quiz-2
+    - cs204-topic-4-quiz-3
+  exercises:
+    - cs204-t4-ex1
+    - cs204-t4-ex2
+    - cs204-t4-ex3
+    - cs204-t4-ex4
+    - cs204-t4-ex5
+    - cs204-t4-ex6
+    - cs204-t4-ex7
+    - cs204-t4-ex8
+    - cs204-t4-ex9
+    - cs204-t4-ex10
+    - cs204-t4-ex11
+    - cs204-t4-ex12
+    - cs204-t4-ex13
+    - cs204-t4-ex14
+    - cs204-t4-ex15
+    - cs204-t4-ex16
+  decks: []

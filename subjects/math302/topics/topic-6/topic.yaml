@@ -1,0 +1,41 @@
+id: math302-topic-6
+number: 6
+title: Series Solutions
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math302
+  - math.math302.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-series-solutions-intro.md
+  - content/topic-6/02-power-series-review.md
+  - content/topic-6/03-ordinary-points.md
+  - content/topic-6/04-regular-singular.md
+  - content/topic-6/05-frobenius-method.md
+  - content/topic-6/06-bessel-functions.md
+  - content/topic-6/07-legendre-equations.md
+activities:
+  quizzes:
+    - math302-quiz-6-1
+    - math302-quiz-6-2
+    - math302-quiz-6-3
+  exercises:
+    - math302-t6-ex01
+    - math302-t6-ex02
+    - math302-t6-ex03
+    - math302-t6-ex04
+    - math302-t6-ex05
+    - math302-t6-ex06
+    - math302-t6-ex07
+    - math302-t6-ex08
+    - math302-t6-ex09
+    - math302-t6-ex10
+    - math302-t6-ex11
+    - math302-t6-ex12
+    - math302-t6-ex13
+    - math302-t6-ex14
+    - math302-t6-ex15
+    - math302-t6-ex16
+  decks: []

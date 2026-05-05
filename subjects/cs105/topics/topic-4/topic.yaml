@@ -1,0 +1,41 @@
+id: cs105-topic-4
+number: 4
+title: Structures
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs105
+  - cs.cs105.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-defining-structures.md
+  - content/topic-4/02-structs-and-functions.md
+  - content/topic-4/03-nested-structures.md
+  - content/topic-4/04-memory-layout.md
+  - content/topic-4/05-unions-in-structs.md
+  - content/topic-4/06-bit-fields.md
+  - content/topic-4/07-opaque-types.md
+activities:
+  quizzes:
+    - cs105-quiz-4
+    - cs105-quiz-4b
+    - cs105-quiz-4c
+  exercises:
+    - cs105-exercise-4
+    - cs105-t4-ex02
+    - cs105-t4-ex03
+    - cs105-t4-ex04
+    - cs105-t4-ex05
+    - cs105-t4-ex06
+    - cs105-t4-ex07
+    - cs105-t4-ex08
+    - cs105-t4-ex09
+    - cs105-t4-ex10
+    - cs105-t4-ex11
+    - cs105-t4-ex12
+    - cs105-t4-ex13
+    - cs105-t4-ex14
+    - cs105-t4-ex15
+    - cs105-t4-ex16
+  decks: []

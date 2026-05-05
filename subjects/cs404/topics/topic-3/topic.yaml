@@ -1,0 +1,41 @@
+id: cs404-topic-3
+number: 3
+title: Implementation Phase 1
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs404
+  - cs.cs404.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-dev-environment.md
+  - content/topic-3/02-version-control.md
+  - content/topic-3/03-core-features.md
+  - content/topic-3/04-backend-dev.md
+  - content/topic-3/05-frontend-dev.md
+  - content/topic-3/06-integration.md
+  - content/topic-3/07-code-review.md
+activities:
+  quizzes:
+    - cs404-quiz-3-1
+    - cs404-quiz-3-2
+    - cs404-quiz-3-3
+  exercises:
+    - cs404-ex-3-1
+    - cs404-ex-3-2
+    - cs404-t3-ex03
+    - cs404-t3-ex04
+    - cs404-t3-ex05
+    - cs404-t3-ex06
+    - cs404-t3-ex07
+    - cs404-t3-ex08
+    - cs404-t3-ex09
+    - cs404-t3-ex10
+    - cs404-t3-ex11
+    - cs404-t3-ex12
+    - cs404-t3-ex13
+    - cs404-t3-ex14
+    - cs404-t3-ex15
+    - cs404-t3-ex16
+  decks: []

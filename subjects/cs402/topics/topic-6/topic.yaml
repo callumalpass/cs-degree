@@ -1,0 +1,41 @@
+id: cs402-topic-6
+number: 6
+title: Unsupervised Learning
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs402
+  - cs.cs402.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-kmeans.md
+  - content/topic-6/02-hierarchical-clustering.md
+  - content/topic-6/03-dbscan.md
+  - content/topic-6/04-pca.md
+  - content/topic-6/05-dimensionality-reduction.md
+  - content/topic-6/06-anomaly-detection.md
+  - content/topic-6/07-association-rules.md
+activities:
+  quizzes:
+    - cs402-quiz-6-1
+    - cs402-quiz-6-2
+    - cs402-quiz-6-3
+  exercises:
+    - cs402-t6-ex01
+    - cs402-ex-6-2
+    - cs402-ex-6-3
+    - cs402-ex-6-4
+    - cs402-ex-6-5
+    - cs402-ex-6-6
+    - cs402-ex-6-7
+    - cs402-ex-6-8
+    - cs402-ex-6-9
+    - cs402-ex-6-10
+    - cs402-ex-6-11
+    - cs402-ex-6-12
+    - cs402-ex-6-13
+    - cs402-ex-6-14
+    - cs402-ex-6-15
+    - cs402-ex-6-16
+  decks: []

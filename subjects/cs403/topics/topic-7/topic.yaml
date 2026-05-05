@@ -1,0 +1,41 @@
+id: cs403-topic-7
+number: 7
+title: Computational Geometry
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs403
+  - cs.cs403.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-convex-hull.md
+  - content/topic-7/02-line-segment-intersection.md
+  - content/topic-7/03-closest-pair.md
+  - content/topic-7/04-voronoi-diagrams.md
+  - content/topic-7/05-polygon-triangulation.md
+  - content/topic-7/06-range-searching.md
+  - content/topic-7/07-geometric-algorithms.md
+activities:
+  quizzes:
+    - cs403-quiz-7-1
+    - cs403-quiz-7-2
+    - cs403-quiz-7-3
+  exercises:
+    - cs403-t7-ex01
+    - cs403-t7-ex02
+    - cs403-t7-ex03
+    - cs403-t7-ex04
+    - cs403-t7-ex05
+    - cs403-t7-ex06
+    - cs403-t7-ex07
+    - cs403-t7-ex08
+    - cs403-t7-ex09
+    - cs403-t7-ex10
+    - cs403-t7-ex11
+    - cs403-t7-ex12
+    - cs403-t7-ex13
+    - cs403-t7-ex14
+    - cs403-t7-ex15
+    - cs403-t7-ex16
+  decks: []

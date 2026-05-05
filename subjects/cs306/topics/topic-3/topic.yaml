@@ -1,0 +1,41 @@
+id: cs306-topic-3
+number: 3
+title: Viewing and Projection
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs306
+  - cs.cs306.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-viewing-pipeline.md
+  - content/topic-3/02-camera-models.md
+  - content/topic-3/03-view-transformation.md
+  - content/topic-3/04-orthographic-projection.md
+  - content/topic-3/05-perspective-projection.md
+  - content/topic-3/06-viewport-transform.md
+  - content/topic-3/07-clipping.md
+activities:
+  quizzes:
+    - cs306-quiz-3-1
+    - cs306-quiz-3-2
+    - cs306-quiz-3-3
+  exercises:
+    - cs306-t3-ex01
+    - cs306-t3-ex02
+    - cs306-t3-ex03
+    - cs306-t3-ex04
+    - cs306-t3-ex05
+    - cs306-t3-ex06
+    - cs306-t3-ex07
+    - cs306-t3-ex08
+    - cs306-t3-ex09
+    - cs306-t3-ex10
+    - cs306-t3-ex11
+    - cs306-t3-ex12
+    - cs306-t3-ex13
+    - cs306-t3-ex14
+    - cs306-t3-ex15
+    - cs306-t3-ex16
+  decks: []

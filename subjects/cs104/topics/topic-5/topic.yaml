@@ -1,0 +1,41 @@
+id: cs104-topic-5
+number: 5
+title: Graphs
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs104
+  - cs.cs104.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-graph-fundamentals.md
+  - content/topic-5/02-graph-representations.md
+  - content/topic-5/03-graph-traversals.md
+  - content/topic-5/04-shortest-paths.md
+  - content/topic-5/05-topological-sort.md
+  - content/topic-5/06-minimum-spanning-tree.md
+  - content/topic-5/07-graph-problems.md
+activities:
+  quizzes:
+    - cs104-quiz-5a
+    - cs104-quiz-5b
+    - cs104-quiz-5c
+  exercises:
+    - cs104-exercise-5
+    - cs104-t5-ex02
+    - cs104-t5-ex03
+    - cs104-t5-ex04
+    - cs104-t5-ex05
+    - cs104-t5-ex06
+    - cs104-t5-ex07
+    - cs104-t5-ex08
+    - cs104-t5-ex09
+    - cs104-t5-ex10
+    - cs104-t5-ex11
+    - cs104-t5-ex12
+    - cs104-t5-ex13
+    - cs104-t5-ex14
+    - cs104-t5-ex15
+    - cs104-t5-ex16
+  decks: []

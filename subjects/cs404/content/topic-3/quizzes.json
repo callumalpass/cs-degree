@@ -1,0 +1,203 @@
+[
+  {
+    "id": "cs404-quiz-3-1",
+    "subjectId": "cs404",
+    "topicId": "cs404-topic-3",
+    "title": "Development Environment Fundamentals",
+    "questions": [
+      {
+        "id": "q1",
+        "type": "multiple_choice",
+        "prompt": "What is the purpose of a .env file?",
+        "options": [
+          "To configure text editors",
+          "To document the project",
+          "To store environment-specific configuration and secrets",
+          "To track environment changes in git"
+        ],
+        "correctAnswer": 2,
+        "explanation": ".env files store environment-specific configuration like API keys and database URLs. They should never be committed to git."
+      },
+      {
+        "id": "q2",
+        "type": "multiple_choice",
+        "prompt": "What is the advantage of feature branches in git?",
+        "options": [
+          "Automatic testing",
+          "Smaller repository size",
+          "Isolate changes and allow parallel development",
+          "Faster deployments"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Feature branches isolate changes for each feature, allowing multiple developers to work in parallel without interfering with each other or the main branch."
+      },
+      {
+        "id": "q3",
+        "type": "multiple_choice",
+        "prompt": "What should you do before committing code?",
+        "options": [
+          "Delete all comments",
+          "Run tests and linters locally",
+          "Rewrite the entire codebase",
+          "Deploy to production"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Always run tests and linters before committing to catch issues early. This prevents breaking the build for other developers."
+      },
+      {
+        "id": "q4",
+        "type": "true_false",
+        "prompt": "Git hooks are scripts that run automatically at specific points in the git workflow to enforce quality checks.",
+        "correctAnswer": true,
+        "explanation": "Git hooks (pre-commit, pre-push) automatically run scripts at specific workflow points to enforce quality checks like running tests or linters."
+      },
+      {
+        "id": "q5",
+        "type": "multiple_choice",
+        "prompt": "What makes a good commit message?",
+        "options": [
+          "Single word like \"update\"",
+          "Lists every file modified",
+          "Describes what changed and why in clear, concise language",
+          "Includes the current date and time"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Good commit messages clearly describe what changed and why, using imperative mood (\"Add feature\" not \"Added feature\"), and are concise but informative."
+      }
+    ]
+  },
+  {
+    "id": "cs404-quiz-3-2",
+    "subjectId": "cs404",
+    "topicId": "cs404-topic-3",
+    "title": "Backend Development Application",
+    "questions": [
+      {
+        "id": "q1",
+        "type": "multiple_choice",
+        "prompt": "What is middleware in Express.js?",
+        "options": [
+          "Database migration tools",
+          "Frontend components",
+          "Functions that process requests before reaching route handlers",
+          "A database layer"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Middleware are functions that have access to request/response objects and can modify them, run code, or end the request-response cycle."
+      },
+      {
+        "id": "q2",
+        "type": "multiple_choice",
+        "prompt": "What is the purpose of JWT (JSON Web Tokens)?",
+        "options": [
+          "To compress data",
+          "To format JSON responses",
+          "To validate JSON syntax",
+          "To securely transmit authentication information between parties"
+        ],
+        "correctAnswer": 3,
+        "explanation": "JWTs securely encode authentication/authorization information that can be verified without server-side session storage, making them stateless."
+      },
+      {
+        "id": "q3",
+        "type": "multiple_choice",
+        "prompt": "What is an ORM (Object-Relational Mapping)?",
+        "options": [
+          "A security protocol",
+          "A tool that maps database tables to programming language objects",
+          "A testing framework",
+          "A deployment strategy"
+        ],
+        "correctAnswer": 1,
+        "explanation": "ORMs like Prisma or TypeORM map database tables to objects in your programming language, allowing you to work with type-safe objects instead of SQL."
+      },
+      {
+        "id": "q4",
+        "type": "true_false",
+        "prompt": "Database credentials should never be hardcoded because they would be exposed in version control and cannot be changed per environment.",
+        "correctAnswer": true,
+        "explanation": "Hardcoded credentials are exposed in git history, cannot be changed without code changes, and prevent using different credentials per environment."
+      },
+      {
+        "id": "q5",
+        "type": "multiple_choice",
+        "prompt": "What is the purpose of input validation?",
+        "options": [
+          "To make code run faster",
+          "To reduce database size",
+          "To format output",
+          "To ensure data meets requirements and prevent security vulnerabilities"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Input validation ensures data meets requirements (format, type, constraints) and prevents security issues like SQL injection or malformed data."
+      }
+    ]
+  },
+  {
+    "id": "cs404-quiz-3-3",
+    "subjectId": "cs404",
+    "topicId": "cs404-topic-3",
+    "title": "Frontend Integration Mastery",
+    "questions": [
+      {
+        "id": "q1",
+        "type": "multiple_choice",
+        "prompt": "What is the purpose of React hooks like useState and useEffect?",
+        "options": [
+          "To manage component state and side effects in functional components",
+          "To deploy applications",
+          "To style components",
+          "To test components"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Hooks allow functional components to have state (useState) and perform side effects (useEffect) without needing class components."
+      },
+      {
+        "id": "q2",
+        "type": "multiple_choice",
+        "prompt": "What is the difference between controlled and uncontrolled form inputs in React?",
+        "options": [
+          "Controlled inputs are disabled",
+          "There is no difference",
+          "Uncontrolled inputs are more secure",
+          "Controlled inputs are managed by React state, uncontrolled use DOM refs"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Controlled inputs are driven by React state (value={state}), giving you control and validation. Uncontrolled inputs manage their own state via DOM refs."
+      },
+      {
+        "id": "q3",
+        "type": "multiple_choice",
+        "prompt": "Why should API calls typically be made in useEffect, not in the component body?",
+        "options": [
+          "It's required by React syntax",
+          "To improve SEO",
+          "To prevent infinite loops and control when requests are made",
+          "useEffect makes requests faster"
+        ],
+        "correctAnswer": 2,
+        "explanation": "API calls in the component body would run on every render, causing infinite loops. useEffect with dependencies controls when calls are made."
+      },
+      {
+        "id": "q4",
+        "type": "multiple_choice",
+        "prompt": "What is AJAX and why is it important for modern web apps?",
+        "options": [
+          "Asynchronous JavaScript for updating pages without full reload",
+          "A database query language",
+          "A CSS framework for styling",
+          "A deployment automation tool"
+        ],
+        "correctAnswer": 0,
+        "explanation": "AJAX allows asynchronous HTTP requests to fetch/send data without page reloads, enabling dynamic, responsive user experiences."
+      },
+      {
+        "id": "q5",
+        "type": "true_false",
+        "prompt": "Loading states in UI are important to provide feedback during async operations and improve user experience.",
+        "correctAnswer": true,
+        "explanation": "Loading states show users that something is happening during async operations (API calls), preventing confusion and improving perceived performance."
+      }
+    ]
+  }
+]

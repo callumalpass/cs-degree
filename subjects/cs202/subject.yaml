@@ -1,0 +1,40 @@
+id: cs202
+code: CS202
+title: Computer Architecture
+category: cs
+level: intermediate
+year: 2
+semester: 1
+estimatedHours: 110
+version: 1
+description: In-depth exploration of computer organization and architecture. Topics include CPU design, instruction sets, pipelining, memory hierarchy, cache design, and assembly language programming. Students learn how hardware executes instructions and optimizes performance.
+prerequisites:
+  subjects:
+    - cs102
+    - cs105
+  concepts: []
+learningObjectives:
+  - Understand CPU organization including datapath and control unit
+  - Write and analyze assembly language programs
+  - Explain instruction pipelining and identify hazards
+  - Design cache memory systems and analyze cache performance
+  - Understand memory hierarchy and virtual memory concepts
+  - Analyze instruction-level parallelism and superscalar execution
+  - Evaluate architectural tradeoffs in processor design
+conceptTags:
+  - cs.cs202
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - cs202-midterm
+  - cs202-final
+projectIds:
+  - cs202-project-1
+  - cs202-project-2
+  - cs202-project-3

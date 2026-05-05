@@ -1,0 +1,41 @@
+id: cs407-topic-6
+number: 6
+title: Big Data Technologies
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs407
+  - cs.cs407.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-big-data-intro.md
+  - content/topic-6/02-hadoop.md
+  - content/topic-6/03-spark-data.md
+  - content/topic-6/04-data-lakes.md
+  - content/topic-6/05-data-warehouses.md
+  - content/topic-6/06-etl.md
+  - content/topic-6/07-real-time-analytics.md
+activities:
+  quizzes:
+    - cs407-quiz-6-1
+    - cs407-quiz-6-2
+    - cs407-quiz-6-3
+  exercises:
+    - cs407-ex-6-1
+    - cs407-ex-6-2
+    - cs407-ex-6-3
+    - cs407-ex-6-4
+    - cs407-ex-6-5
+    - cs407-ex-6-6
+    - cs407-ex-6-7
+    - cs407-ex-6-8
+    - cs407-ex-6-9
+    - cs407-ex-6-10
+    - cs407-ex-6-11
+    - cs407-ex-6-12
+    - cs407-ex-6-13
+    - cs407-ex-6-14
+    - cs407-ex-6-15
+    - cs407-ex-6-16
+  decks: []

@@ -1,0 +1,41 @@
+id: math302-topic-2
+number: 2
+title: Second-Order Linear Equations
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math302
+  - math.math302.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-second-order-intro.md
+  - content/topic-2/02-homogeneous-constant.md
+  - content/topic-2/03-characteristic-equation.md
+  - content/topic-2/04-reduction-of-order.md
+  - content/topic-2/05-undetermined-coefficients.md
+  - content/topic-2/06-variation-of-parameters.md
+  - content/topic-2/07-mechanical-vibrations.md
+activities:
+  quizzes:
+    - math302-quiz-2-1
+    - math302-quiz-2-2
+    - math302-quiz-2-3
+  exercises:
+    - math302-t2-ex01
+    - math302-t2-ex02
+    - math302-t2-ex03
+    - math302-t2-ex04
+    - math302-t2-ex05
+    - math302-t2-ex06
+    - math302-t2-ex07
+    - math302-t2-ex08
+    - math302-t2-ex09
+    - math302-t2-ex10
+    - math302-t2-ex11
+    - math302-t2-ex12
+    - math302-t2-ex13
+    - math302-t2-ex14
+    - math302-t2-ex15
+    - math302-t2-ex16
+  decks: []

@@ -1,0 +1,41 @@
+id: cs307-topic-3
+number: 3
+title: Authentication and Access Control
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs307
+  - cs.cs307.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-authentication-basics.md
+  - content/topic-3/02-password-security.md
+  - content/topic-3/03-multi-factor-auth.md
+  - content/topic-3/04-oauth-openid.md
+  - content/topic-3/05-access-control-models.md
+  - content/topic-3/06-rbac-abac.md
+  - content/topic-3/07-session-management.md
+activities:
+  quizzes:
+    - cs307-quiz-3-1
+    - cs307-quiz-3-2
+    - cs307-quiz-3-3
+  exercises:
+    - cs307-t3-ex01
+    - cs307-t3-ex02
+    - cs307-t3-ex03
+    - cs307-t3-ex04
+    - cs307-t3-ex05
+    - cs307-t3-ex06
+    - cs307-t3-ex07
+    - cs307-t3-ex08
+    - cs307-t3-ex09
+    - cs307-t3-ex10
+    - cs307-t3-ex11
+    - cs307-t3-ex12
+    - cs307-t3-ex13
+    - cs307-t3-ex14
+    - cs307-t3-ex15
+    - cs307-t3-ex16
+  decks: []

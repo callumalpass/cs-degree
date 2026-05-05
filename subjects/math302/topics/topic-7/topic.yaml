@@ -1,0 +1,41 @@
+id: math302-topic-7
+number: 7
+title: Applications and Modeling
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math302
+  - math.math302.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-population-models.md
+  - content/topic-7/02-electrical-circuits.md
+  - content/topic-7/03-mechanical-systems.md
+  - content/topic-7/04-mixing-problems.md
+  - content/topic-7/05-numerical-methods.md
+  - content/topic-7/06-stability-analysis.md
+  - content/topic-7/07-bifurcations.md
+activities:
+  quizzes:
+    - math302-quiz-7-1
+    - math302-quiz-7-2
+    - math302-quiz-7-3
+  exercises:
+    - math302-t7-ex01
+    - math302-t7-ex02
+    - math302-t7-ex03
+    - math302-t7-ex04
+    - math302-t7-ex05
+    - math302-t7-ex06
+    - math302-t7-ex07
+    - math302-t7-ex08
+    - math302-t7-ex09
+    - math302-t7-ex10
+    - math302-t7-ex11
+    - math302-t7-ex12
+    - math302-t7-ex13
+    - math302-t7-ex14
+    - math302-t7-ex15
+    - math302-t7-ex16
+  decks: []

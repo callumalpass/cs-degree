@@ -1,0 +1,41 @@
+id: cs303-topic-7
+number: 7
+title: Advanced Language Features
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs303
+  - cs.cs303.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-metaprogramming.md
+  - content/topic-7/02-generics-templates.md
+  - content/topic-7/03-pattern-matching.md
+  - content/topic-7/04-effect-systems.md
+  - content/topic-7/05-coroutines-async.md
+  - content/topic-7/06-dsl-design.md
+  - content/topic-7/07-language-evolution.md
+activities:
+  quizzes:
+    - cs303-t7-quiz-1
+    - cs303-t7-quiz-2
+    - cs303-t7-quiz-3
+  exercises:
+    - cs303-ex-7-1
+    - cs303-ex-7-2
+    - cs303-ex-7-3
+    - cs303-ex-7-4
+    - cs303-ex-7-5
+    - cs303-ex-7-6
+    - cs303-ex-7-7
+    - cs303-ex-7-8
+    - cs303-ex-7-9
+    - cs303-ex-7-10
+    - cs303-ex-7-11
+    - cs303-ex-7-12
+    - cs303-ex-7-13
+    - cs303-ex-7-14
+    - cs303-ex-7-15
+    - cs303-ex-7-16
+  decks: []

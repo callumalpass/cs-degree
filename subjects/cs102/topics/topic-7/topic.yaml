@@ -1,0 +1,41 @@
+id: cs102-topic-7
+number: 7
+title: Memory Hierarchy and I/O
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs102
+  - cs.cs102.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-locality-and-caches.md
+  - content/topic-7/02-cache-mapping-and-misses.md
+  - content/topic-7/03-virtual-memory-overview.md
+  - content/topic-7/04-io-basics-interrupts-dma.md
+  - content/topic-7/05-performance-tradeoffs.md
+  - content/topic-7/06-tlb-and-translation.md
+  - content/topic-7/07-system-integration.md
+activities:
+  quizzes:
+    - cs102-quiz-7
+    - cs102-quiz-7-b
+    - cs102-quiz-7-c
+  exercises:
+    - cs102-t7-ex01
+    - cs102-t7-ex02
+    - cs102-t7-ex03
+    - cs102-t7-ex04
+    - cs102-t7-ex05
+    - cs102-t7-ex06
+    - cs102-t7-ex07
+    - cs102-t7-ex08
+    - cs102-t7-ex09
+    - cs102-t7-ex10
+    - cs102-t7-ex11
+    - cs102-t7-ex12
+    - cs102-t7-ex13
+    - cs102-t7-ex14
+    - cs102-t7-ex15
+    - cs102-t7-ex16
+  decks: []

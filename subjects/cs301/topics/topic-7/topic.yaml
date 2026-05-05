@@ -1,0 +1,41 @@
+id: cs301-topic-7
+number: 7
+title: Virtual Memory and File Systems
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs301
+  - cs.cs301.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-virtual-memory.md
+  - content/topic-7/02-page-replacement.md
+  - content/topic-7/03-thrashing.md
+  - content/topic-7/04-memory-mapped-files.md
+  - content/topic-7/05-file-concepts.md
+  - content/topic-7/06-file-implementation.md
+  - content/topic-7/07-file-systems.md
+activities:
+  quizzes:
+    - cs301-q7-1
+    - cs301-q7-2
+    - cs301-q7-3
+  exercises:
+    - cs301-ex-7-1
+    - cs301-ex-7-2
+    - cs301-ex-7-3
+    - cs301-ex-7-4
+    - cs301-ex-7-5
+    - cs301-ex-7-6
+    - cs301-ex-7-7
+    - cs301-ex-7-8
+    - cs301-ex-7-9
+    - cs301-ex-7-10
+    - cs301-ex-7-11
+    - cs301-ex-7-12
+    - cs301-ex-7-13
+    - cs301-ex-7-14
+    - cs301-ex-7-15
+    - cs301-ex-7-16
+  decks: []

@@ -1,0 +1,41 @@
+id: math401-topic-7
+number: 7
+title: Conformal Mappings
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math401
+  - math.math401.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-conformal-mappings.md
+  - content/topic-7/02-mobius-transformations.md
+  - content/topic-7/03-elementary-mappings.md
+  - content/topic-7/04-schwarz-christoffel.md
+  - content/topic-7/05-riemann-mapping.md
+  - content/topic-7/06-applications-physics.md
+  - content/topic-7/07-boundary-problems.md
+activities:
+  quizzes:
+    - math401-quiz-7-1
+    - math401-quiz-7-2
+    - math401-quiz-7-3
+  exercises:
+    - math401-t7-ex01
+    - math401-t7-ex02
+    - math401-t7-ex03
+    - math401-t7-ex04
+    - math401-t7-ex05
+    - math401-t7-ex06
+    - math401-t7-ex07
+    - math401-t7-ex08
+    - math401-t7-ex09
+    - math401-t7-ex10
+    - math401-t7-ex11
+    - math401-t7-ex12
+    - math401-t7-ex13
+    - math401-t7-ex14
+    - math401-t7-ex15
+    - math401-t7-ex16
+  decks: []

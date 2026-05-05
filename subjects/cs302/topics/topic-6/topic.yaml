@@ -1,0 +1,41 @@
+id: cs302-topic-6
+number: 6
+title: Socket Programming
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs302
+  - cs.cs302.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-socket-concepts.md
+  - content/topic-6/02-tcp-sockets.md
+  - content/topic-6/03-udp-sockets.md
+  - content/topic-6/04-name-resolution.md
+  - content/topic-6/05-io-multiplexing.md
+  - content/topic-6/06-concurrent-servers.md
+  - content/topic-6/07-socket-security.md
+activities:
+  quizzes:
+    - cs302-quiz-6a
+    - cs302-quiz-6b
+    - cs302-quiz-6c
+  exercises:
+    - cs302-t6-ex01
+    - cs302-t6-ex02
+    - cs302-t6-ex03
+    - cs302-t6-ex04
+    - cs302-t6-ex05
+    - cs302-t6-ex06
+    - cs302-t6-ex07
+    - cs302-t6-ex08
+    - cs302-t6-ex09
+    - cs302-t6-ex10
+    - cs302-t6-ex11
+    - cs302-t6-ex12
+    - cs302-t6-ex13
+    - cs302-t6-ex14
+    - cs302-t6-ex15
+    - cs302-t6-ex16
+  decks: []

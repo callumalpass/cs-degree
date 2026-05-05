@@ -1,0 +1,37 @@
+id: math401
+code: MATH401
+title: Complex Analysis
+category: math
+level: advanced
+year: 4
+semester: 1
+estimatedHours: 120
+version: 1
+description: Study of functions of complex variables and their applications. This course covers complex differentiation, integration, power series, residue theory, and conformal mappings. Complex analysis provides powerful tools for evaluating real integrals, solving differential equations, and applications in physics and engineering.
+prerequisites:
+  subjects:
+    - math303
+    - math301
+  concepts: []
+learningObjectives:
+  - Perform arithmetic operations with complex numbers and understand the complex plane
+  - Analyze analytic functions and apply the Cauchy-Riemann equations
+  - Compute complex integrals using Cauchy's integral formula and theorem
+  - Represent functions as power series and Laurent series
+  - Apply residue theory to evaluate complex and real integrals
+  - Understand conformal mappings and their applications
+  - Apply complex analysis to problems in physics and engineering
+conceptTags:
+  - math.math401
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - math401-midterm
+  - math401-final
+projectIds: []

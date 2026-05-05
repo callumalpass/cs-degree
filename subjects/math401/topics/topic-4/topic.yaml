@@ -1,0 +1,41 @@
+id: math401-topic-4
+number: 4
+title: Cauchy's Theorem and Applications
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math401
+  - math.math401.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-cauchy-integral-formula.md
+  - content/topic-4/02-derivatives-formula.md
+  - content/topic-4/03-morera-theorem.md
+  - content/topic-4/04-liouville-theorem.md
+  - content/topic-4/05-fundamental-theorem-algebra.md
+  - content/topic-4/06-maximum-modulus.md
+  - content/topic-4/07-applications.md
+activities:
+  quizzes:
+    - math401-quiz-4-1
+    - math401-quiz-4-2
+    - math401-quiz-4-3
+  exercises:
+    - math401-t4-ex01
+    - math401-t4-ex02
+    - math401-t4-ex03
+    - math401-t4-ex04
+    - math401-t4-ex05
+    - math401-t4-ex06
+    - math401-t4-ex07
+    - math401-t4-ex08
+    - math401-t4-ex09
+    - math401-t4-ex10
+    - math401-t4-ex11
+    - math401-t4-ex12
+    - math401-t4-ex13
+    - math401-t4-ex14
+    - math401-t4-ex15
+    - math401-t4-ex16
+  decks: []

@@ -1,0 +1,41 @@
+id: cs201-topic-4
+number: 4
+title: Divide and Conquer
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs201
+  - cs.cs201.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-divide-conquer-paradigm.md
+  - content/topic-4/02-recurrence-relations.md
+  - content/topic-4/03-master-theorem.md
+  - content/topic-4/04-classic-divide-conquer.md
+  - content/topic-4/05-matrix-multiplication.md
+  - content/topic-4/06-closest-pair.md
+  - content/topic-4/07-fft-polynomials.md
+activities:
+  quizzes:
+    - cs201-quiz-4-1
+    - cs201-quiz-4-2
+    - cs201-quiz-4-3
+  exercises:
+    - cs201-ex-4-1
+    - cs201-ex-4-2
+    - cs201-ex-4-3
+    - cs201-ex-4-4
+    - cs201-ex-4-5
+    - cs201-ex-4-6
+    - cs201-ex-4-7
+    - cs201-ex-4-8
+    - cs201-ex-4-9
+    - cs201-ex-4-10
+    - cs201-ex-4-11
+    - cs201-ex-4-12
+    - cs201-ex-4-13
+    - cs201-ex-4-14
+    - cs201-ex-4-15
+    - cs201-ex-4-16
+  decks: []

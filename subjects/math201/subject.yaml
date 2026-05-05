@@ -1,0 +1,36 @@
+id: math201
+code: MATH201
+title: Linear Algebra
+category: math
+level: intermediate
+year: 2
+semester: 2
+estimatedHours: 100
+version: 1
+description: Study of vector spaces, linear transformations, and matrix theory with applications to computer science. Topics include systems of linear equations, matrix operations, determinants, eigenvalues, and eigenvectors. This course provides mathematical foundations for graphics, machine learning, and optimization.
+prerequisites:
+  subjects:
+    - math101
+  concepts: []
+learningObjectives:
+  - Solve systems of linear equations using Gaussian elimination and matrix methods
+  - Perform matrix operations and understand matrix properties
+  - Analyze vector spaces, subspaces, and linear independence
+  - Compute determinants and understand their geometric interpretation
+  - Find eigenvalues and eigenvectors and apply them to diagonalization
+  - Understand linear transformations and their matrix representations
+  - Apply linear algebra to computer science problems including graphics and data analysis
+conceptTags:
+  - math.math201
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - math201-exam-midterm
+  - math201-exam-final
+projectIds: []

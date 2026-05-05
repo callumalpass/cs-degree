@@ -1,0 +1,41 @@
+id: math201-topic-6
+number: 6
+title: Eigenvalues and Eigenvectors
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math201
+  - math.math201.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-eigenvalue-definition.md
+  - content/topic-6/02-characteristic-equation.md
+  - content/topic-6/03-finding-eigenvectors.md
+  - content/topic-6/04-diagonalization.md
+  - content/topic-6/05-powers-matrices.md
+  - content/topic-6/06-complex-eigenvalues.md
+  - content/topic-6/07-applications-eigenvalues.md
+activities:
+  quizzes:
+    - math201-quiz-6a
+    - math201-quiz-6b
+    - math201-quiz-6c
+  exercises:
+    - math201-t6-ex01
+    - math201-t6-ex02
+    - math201-t6-ex03
+    - math201-t6-ex04
+    - math201-t6-ex05
+    - math201-t6-ex06
+    - math201-t6-ex07
+    - math201-t6-ex08
+    - math201-t6-ex09
+    - math201-t6-ex10
+    - math201-t6-ex11
+    - math201-t6-ex12
+    - math201-t6-ex13
+    - math201-t6-ex14
+    - math201-t6-ex15
+    - math201-t6-ex16
+  decks: []

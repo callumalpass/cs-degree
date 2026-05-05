@@ -1,0 +1,38 @@
+id: cs101
+code: CS101
+title: Introduction to Programming
+category: cs
+level: introductory
+year: 1
+semester: 1
+estimatedHours: 120
+version: 1
+description: Learn the fundamentals of programming using Python. This course covers basic programming concepts including variables, data types, control structures, functions, and basic debugging techniques. Students will develop problem-solving skills and learn to write clean, efficient code.
+prerequisites:
+  subjects: []
+  concepts: []
+learningObjectives:
+  - Understand and apply fundamental programming concepts such as variables, data types, and operators
+  - Use control flow structures including conditionals, loops, and logical operations
+  - Write and call functions with parameters and return values
+  - Work with basic data structures including lists, tuples, and dictionaries
+  - Debug programs using print statements and basic debugging tools
+  - Read and write files using Python file I/O operations
+  - Apply problem-solving strategies to break down programming challenges
+conceptTags:
+  - cs.cs101
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - cs101-exam-midterm
+  - cs101-exam-final
+projectIds:
+  - cs101-project-1
+  - cs101-project-3
+  - cs101-project-4

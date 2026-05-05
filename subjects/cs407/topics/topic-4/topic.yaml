@@ -1,0 +1,41 @@
+id: cs407-topic-4
+number: 4
+title: Feature Engineering
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs407
+  - cs.cs407.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-feature-creation.md
+  - content/topic-4/02-feature-selection.md
+  - content/topic-4/03-feature-extraction.md
+  - content/topic-4/04-dimensionality-reduction.md
+  - content/topic-4/05-feature-scaling.md
+  - content/topic-4/06-encoding-features.md
+  - content/topic-4/07-automated-fe.md
+activities:
+  quizzes:
+    - cs407-quiz-4-1
+    - cs407-quiz-4-2
+    - cs407-quiz-4-3
+  exercises:
+    - cs407-ex-4-1
+    - cs407-ex-4-2
+    - cs407-ex-4-3
+    - cs407-ex-4-4
+    - cs407-ex-4-5
+    - cs407-ex-4-6
+    - cs407-ex-4-7
+    - cs407-ex-4-8
+    - cs407-ex-4-9
+    - cs407-ex-4-10
+    - cs407-ex-4-11
+    - cs407-ex-4-12
+    - cs407-ex-4-13
+    - cs407-ex-4-14
+    - cs407-ex-4-15
+    - cs407-ex-4-16
+  decks: []

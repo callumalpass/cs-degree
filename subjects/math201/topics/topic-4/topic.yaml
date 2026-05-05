@@ -1,0 +1,41 @@
+id: math201-topic-4
+number: 4
+title: Linear Independence and Basis
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math201
+  - math.math201.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-linear-independence.md
+  - content/topic-4/02-linear-dependence.md
+  - content/topic-4/03-basis-definition.md
+  - content/topic-4/04-dimension.md
+  - content/topic-4/05-rank.md
+  - content/topic-4/06-basis-null-column.md
+  - content/topic-4/07-applications-basis.md
+activities:
+  quizzes:
+    - math201-quiz-4a
+    - math201-quiz-4b
+    - math201-quiz-4c
+  exercises:
+    - math201-t4-ex01
+    - math201-t4-ex02
+    - math201-t4-ex03
+    - math201-t4-ex04
+    - math201-t4-ex05
+    - math201-t4-ex06
+    - math201-t4-ex07
+    - math201-t4-ex08
+    - math201-t4-ex09
+    - math201-t4-ex10
+    - math201-t4-ex11
+    - math201-t4-ex12
+    - math201-t4-ex13
+    - math201-t4-ex14
+    - math201-t4-ex15
+    - math201-t4-ex16
+  decks: []

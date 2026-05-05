@@ -1,0 +1,41 @@
+id: cs102-topic-3
+number: 3
+title: Data Representation
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs102
+  - cs.cs102.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-integers-ranges-and-overflow.md
+  - content/topic-3/02-characters-strings-and-encoding.md
+  - content/topic-3/03-endianness-and-memory-layout.md
+  - content/topic-3/04-floating-point-ieee-754.md
+  - content/topic-3/05-hex-dumps-and-debugging.md
+  - content/topic-3/06-pointers-and-addresses.md
+  - content/topic-3/07-structures-and-alignment.md
+activities:
+  quizzes:
+    - cs102-quiz-3
+    - cs102-quiz-3-b
+    - cs102-quiz-3-c
+  exercises:
+    - cs102-ex-3
+    - cs102-t3-ex02
+    - cs102-t3-ex03
+    - cs102-t3-ex04
+    - cs102-t3-ex05
+    - cs102-t3-ex06
+    - cs102-t3-ex07
+    - cs102-t3-ex08
+    - cs102-t3-ex09
+    - cs102-t3-ex10
+    - cs102-t3-drill-1
+    - cs102-t3-drill-2
+    - cs102-t3-ex13
+    - cs102-t3-ex14
+    - cs102-t3-ex15
+    - cs102-t3-ex16
+  decks: []

@@ -1,0 +1,41 @@
+id: cs201-topic-8
+number: 8
+title: Algorithm Correctness and Completeness
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs201
+  - cs.cs201.topic8
+content:
+  - content/topic-8.md
+  - content/topic-8/01-correctness-proofs.md
+  - content/topic-8/02-loop-invariants.md
+  - content/topic-8/03-algorithm-design-patterns.md
+  - content/topic-8/04-termination-proofs.md
+  - content/topic-8/05-complexity-theory.md
+  - content/topic-8/06-computational-hardness.md
+  - content/topic-8/07-approximation-algorithms.md
+activities:
+  quizzes:
+    - cs201-quiz-8-1
+    - cs201-quiz-8-2
+    - cs201-quiz-8-3
+  exercises:
+    - cs201-ex-8-1
+    - cs201-ex-8-2
+    - cs201-ex-8-3
+    - cs201-ex-8-4
+    - cs201-ex-8-5
+    - cs201-ex-8-6
+    - cs201-ex-8-7
+    - cs201-ex-8-8
+    - cs201-ex-8-9
+    - cs201-ex-8-10
+    - cs201-ex-8-11
+    - cs201-ex-8-12
+    - cs201-ex-8-13
+    - cs201-ex-8-14
+    - cs201-ex-8-15
+    - cs201-ex-8-16
+  decks: []

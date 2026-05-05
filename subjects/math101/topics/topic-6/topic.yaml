@@ -1,0 +1,45 @@
+id: math101-topic-6
+number: 6
+title: Predicate Logic and Quantifiers
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math101
+  - math.math101.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-introduction.md
+  - content/topic-6/02-predicates-and-domains.md
+  - content/topic-6/03-universal-quantifier.md
+  - content/topic-6/04-existential-quantifier.md
+  - content/topic-6/05-negating-quantifiers.md
+  - content/topic-6/06-nested-quantifiers.md
+  - content/topic-6/07-translation-applications.md
+activities:
+  quizzes:
+    - math101-quiz-6a
+    - math101-quiz-6b
+    - math101-quiz-6c
+  exercises:
+    - math101-t6-drill-1
+    - math101-t6-drill-2
+    - math101-t6-drill-3
+    - math101-t6-drill-4
+    - math101-t6-ex01
+    - math101-t6-ex02
+    - math101-t6-ex03
+    - math101-t6-ex04
+    - math101-t6-ex05
+    - math101-t6-ex06
+    - math101-t6-ex07
+    - math101-t6-ex08
+    - math101-t6-ex09
+    - math101-t6-ex10
+    - math101-t6-ex11
+    - math101-t6-ex12
+    - math101-t6-ex13
+    - math101-t6-ex14
+    - math101-t6-ex15
+    - math101-t6-ex16
+  decks: []

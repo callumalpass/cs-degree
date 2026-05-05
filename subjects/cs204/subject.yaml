@@ -1,0 +1,39 @@
+id: cs204
+code: CS204
+title: Software Engineering
+category: cs
+level: intermediate
+year: 2
+semester: 1
+estimatedHours: 120
+version: 1
+description: Principles and practices of software development for large-scale systems. This course covers the software development lifecycle, requirements engineering, design patterns, testing strategies, version control, and agile methodologies. Students learn to build maintainable, well-documented software in teams.
+prerequisites:
+  subjects:
+    - cs103
+  concepts: []
+learningObjectives:
+  - Apply software development lifecycle models to projects
+  - Gather and document software requirements effectively
+  - Design software using UML diagrams and design patterns
+  - Implement comprehensive testing strategies including unit, integration, and system tests
+  - Use version control systems effectively for collaborative development
+  - Apply agile methodologies including Scrum and Kanban
+  - Perform code reviews and refactoring for code quality
+conceptTags:
+  - cs.cs204
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - cs204-midterm
+  - cs204-final
+projectIds:
+  - cs204-project-1
+  - cs204-project-2
+  - cs204-project-3

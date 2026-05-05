@@ -1,0 +1,41 @@
+id: math401-topic-3
+number: 3
+title: Complex Integration
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math401
+  - math.math401.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-contour-integrals.md
+  - content/topic-3/02-path-independence.md
+  - content/topic-3/03-ml-inequality.md
+  - content/topic-3/04-antiderivatives.md
+  - content/topic-3/05-cauchy-goursat.md
+  - content/topic-3/06-deformation.md
+  - content/topic-3/07-integral-examples.md
+activities:
+  quizzes:
+    - math401-quiz-3-1
+    - math401-quiz-3-2
+    - math401-quiz-3-3
+  exercises:
+    - math401-t3-ex01
+    - math401-t3-ex02
+    - math401-t3-ex03
+    - math401-t3-ex04
+    - math401-t3-ex05
+    - math401-t3-ex06
+    - math401-t3-ex07
+    - math401-t3-ex08
+    - math401-t3-ex09
+    - math401-t3-ex10
+    - math401-t3-ex11
+    - math401-t3-ex12
+    - math401-t3-ex13
+    - math401-t3-ex14
+    - math401-t3-ex15
+    - math401-t3-ex16
+  decks: []

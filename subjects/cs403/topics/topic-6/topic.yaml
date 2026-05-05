@@ -1,0 +1,41 @@
+id: cs403-topic-6
+number: 6
+title: Network Flow Algorithms
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs403
+  - cs.cs403.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-matrix-chain.md
+  - content/topic-6/02-optimal-bst.md
+  - content/topic-6/03-edit-distance.md
+  - content/topic-6/04-longest-common-subsequence.md
+  - content/topic-6/05-traveling-salesman-dp.md
+  - content/topic-6/06-knapsack-variants.md
+  - content/topic-6/07-dp-optimization.md
+activities:
+  quizzes:
+    - cs403-quiz-6-1
+    - cs403-quiz-6-2
+    - cs403-quiz-6-3
+  exercises:
+    - cs403-t6-ex01
+    - cs403-t6-ex02
+    - cs403-t6-ex03
+    - cs403-t6-ex04
+    - cs403-t6-ex05
+    - cs403-t6-ex06
+    - cs403-t6-ex07
+    - cs403-t6-ex08
+    - cs403-t6-ex09
+    - cs403-t6-ex10
+    - cs403-t6-ex11
+    - cs403-t6-ex12
+    - cs403-t6-ex13
+    - cs403-t6-ex14
+    - cs403-t6-ex15
+    - cs403-t6-ex16
+  decks: []

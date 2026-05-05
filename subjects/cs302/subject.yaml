@@ -1,0 +1,40 @@
+id: cs302
+code: CS302
+title: Computer Networks
+category: cs
+level: advanced
+year: 3
+semester: 1
+estimatedHours: 110
+version: 1
+description: Introduction to computer networking protocols and architectures. This course covers the OSI and TCP/IP models, network programming with sockets, routing algorithms, transport protocols, application-layer protocols, and network security basics. Students learn how data is transmitted across networks.
+prerequisites:
+  subjects:
+    - cs202
+  concepts: []
+learningObjectives:
+  - Understand the layered architecture of network protocols
+  - Implement network applications using socket programming
+  - Analyze routing algorithms and protocols
+  - Understand TCP and UDP transport protocols
+  - Work with application-layer protocols including HTTP, DNS, and SMTP
+  - Configure IP addressing and subnetting
+  - Apply basic network security principles
+conceptTags:
+  - cs.cs302
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - cs302-exam-midterm
+  - cs302-exam-final
+projectIds:
+  - cs302-project-1
+  - cs302-project-2
+  - cs302-project-3
+  - cs302-project-4

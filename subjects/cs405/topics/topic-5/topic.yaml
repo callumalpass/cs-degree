@@ -1,0 +1,41 @@
+id: cs405-topic-5
+number: 5
+title: Serverless Computing
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs405
+  - cs.cs405.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-serverless-intro.md
+  - content/topic-5/02-aws-lambda.md
+  - content/topic-5/03-serverless-architectures.md
+  - content/topic-5/04-api-gateway.md
+  - content/topic-5/05-event-driven.md
+  - content/topic-5/06-serverless-databases.md
+  - content/topic-5/07-best-practices.md
+activities:
+  quizzes:
+    - cs405-quiz-5
+    - cs405-quiz-5b
+    - cs405-quiz-5c
+  exercises:
+    - cs405-ex-5-1
+    - cs405-t5-ex02
+    - cs405-t5-ex03
+    - cs405-t5-ex04
+    - cs405-t5-ex05
+    - cs405-t5-ex06
+    - cs405-t5-ex07
+    - cs405-t5-ex08
+    - cs405-t5-ex09
+    - cs405-t5-ex10
+    - cs405-t5-ex11
+    - cs405-t5-ex12
+    - cs405-t5-ex13
+    - cs405-t5-ex14
+    - cs405-t5-ex15
+    - cs405-t5-ex16
+  decks: []

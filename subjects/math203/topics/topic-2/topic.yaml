@@ -1,0 +1,45 @@
+id: math203-topic-2
+number: 2
+title: Definition of the Derivative
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math203
+  - math.math203.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-rates-of-change.md
+  - content/topic-2/02-limit-definition.md
+  - content/topic-2/03-differentiability.md
+  - content/topic-2/04-derivative-notation.md
+  - content/topic-2/05-tangent-lines.md
+  - content/topic-2/06-higher-derivatives.md
+  - content/topic-2/07-applications-preview.md
+activities:
+  quizzes:
+    - math203-quiz-2a
+    - math203-quiz-2b
+    - math203-quiz-2c
+  exercises:
+    - math203-t2-drill-1
+    - math203-t2-drill-2
+    - math203-t2-drill-3
+    - math203-t2-drill-4
+    - math203-t2-ex01
+    - math203-t2-ex02
+    - math203-t2-ex03
+    - math203-t2-ex04
+    - math203-t2-ex05
+    - math203-t2-ex06
+    - math203-t2-ex07
+    - math203-t2-ex08
+    - math203-t2-ex09
+    - math203-t2-ex10
+    - math203-t2-ex11
+    - math203-t2-ex12
+    - math203-t2-ex13
+    - math203-t2-ex14
+    - math203-t2-ex15
+    - math203-t2-ex16
+  decks: []

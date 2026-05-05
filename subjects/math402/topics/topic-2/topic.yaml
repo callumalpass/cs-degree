@@ -1,0 +1,41 @@
+id: math402-topic-2
+number: 2
+title: Root-Finding Methods
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math402
+  - math.math402.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-bisection.md
+  - content/topic-2/02-newton-method.md
+  - content/topic-2/03-secant-method.md
+  - content/topic-2/04-fixed-point.md
+  - content/topic-2/05-convergence-rates.md
+  - content/topic-2/06-multiple-roots.md
+  - content/topic-2/07-polynomial-roots.md
+activities:
+  quizzes:
+    - math402-quiz-2a
+    - math402-quiz-2b
+    - math402-quiz-2c
+  exercises:
+    - math402-ex-2-1
+    - math402-ex-2-2
+    - math402-ex-2-3
+    - math402-ex-2-4
+    - math402-ex-2-5
+    - math402-ex-2-6
+    - math402-ex-2-7
+    - math402-ex-2-8
+    - math402-ex-2-9
+    - math402-ex-2-10
+    - math402-ex-2-11
+    - math402-ex-2-12
+    - math402-ex-2-13
+    - math402-ex-2-14
+    - math402-ex-2-15
+    - math402-ex-2-16
+  decks: []

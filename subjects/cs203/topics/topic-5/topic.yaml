@@ -1,0 +1,41 @@
+id: cs203-topic-5
+number: 5
+title: Turing Machines
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs203
+  - cs.cs203.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-tm-definition.md
+  - content/topic-5/02-tm-computation.md
+  - content/topic-5/03-designing-tms.md
+  - content/topic-5/04-tm-variants.md
+  - content/topic-5/05-equivalence.md
+  - content/topic-5/06-universal-tm.md
+  - content/topic-5/07-church-turing.md
+activities:
+  quizzes:
+    - cs203-topic-5-quiz-1
+    - cs203-topic-5-quiz-2
+    - cs203-topic-5-quiz-3
+  exercises:
+    - cs203-t5-ex1
+    - cs203-t5-ex2
+    - cs203-t5-ex3
+    - cs203-t5-ex4
+    - cs203-t5-ex5
+    - cs203-t5-ex6
+    - cs203-t5-ex7
+    - cs203-t5-ex8
+    - cs203-t5-ex9
+    - cs203-t5-ex10
+    - cs203-t5-ex11
+    - cs203-t5-ex12
+    - cs203-t5-ex13
+    - cs203-t5-ex14
+    - cs203-t5-ex15
+    - cs203-t5-ex16
+  decks: []

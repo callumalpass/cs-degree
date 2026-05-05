@@ -1,0 +1,41 @@
+id: cs105-topic-7
+number: 7
+title: Advanced C Topics
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs105
+  - cs.cs105.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-bitwise-operations.md
+  - content/topic-7/02-bit-manipulation.md
+  - content/topic-7/03-unions.md
+  - content/topic-7/04-enumerations.md
+  - content/topic-7/05-type-qualifiers.md
+  - content/topic-7/06-variable-arguments.md
+  - content/topic-7/07-miscellaneous-topics.md
+activities:
+  quizzes:
+    - cs105-quiz-7
+    - cs105-quiz-7b
+    - cs105-quiz-7c
+  exercises:
+    - cs105-t7-ex01
+    - cs105-t7-ex02
+    - cs105-t7-ex03
+    - cs105-t7-ex04
+    - cs105-t7-ex05
+    - cs105-t7-ex06
+    - cs105-t7-ex07
+    - cs105-t7-ex08
+    - cs105-t7-ex09
+    - cs105-t7-ex10
+    - cs105-t7-ex11
+    - cs105-t7-ex12
+    - cs105-t7-ex13
+    - cs105-t7-ex14
+    - cs105-t7-ex15
+    - cs105-t7-ex16
+  decks: []

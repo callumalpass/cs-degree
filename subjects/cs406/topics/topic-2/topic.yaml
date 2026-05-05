@@ -1,0 +1,41 @@
+id: cs406-topic-2
+number: 2
+title: Search Algorithms
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs406
+  - cs.cs406.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-uninformed-search.md
+  - content/topic-2/02-informed-search.md
+  - content/topic-2/03-heuristic-design.md
+  - content/topic-2/04-local-search.md
+  - content/topic-2/05-beam-search.md
+  - content/topic-2/06-search-complexity.md
+  - content/topic-2/07-search-applications.md
+activities:
+  quizzes:
+    - cs406-quiz-2a
+    - cs406-quiz-2b
+    - cs406-quiz-2c
+  exercises:
+    - cs406-t2-ex01
+    - cs406-t2-ex02
+    - cs406-t2-ex03
+    - cs406-t2-ex04
+    - cs406-t2-ex05
+    - cs406-t2-ex06
+    - cs406-t2-ex07
+    - cs406-t2-ex08
+    - cs406-t2-ex09
+    - cs406-t2-ex10
+    - cs406-t2-ex11
+    - cs406-t2-ex12
+    - cs406-t2-ex13
+    - cs406-t2-ex14
+    - cs406-t2-ex15
+    - cs406-t2-ex16
+  decks: []

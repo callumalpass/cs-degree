@@ -1,0 +1,41 @@
+id: cs101-topic-7
+number: 7
+title: Recursion
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs101
+  - cs.cs101.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-introduction.md
+  - content/topic-7/02-base-cases-and-progress.md
+  - content/topic-7/03-the-call-stack-and-tracing.md
+  - content/topic-7/04-classic-recursive-problems.md
+  - content/topic-7/05-divide-and-conquer.md
+  - content/topic-7/06-performance-and-memoization.md
+  - content/topic-7/07-pitfalls-best-practices-and-practice.md
+activities:
+  quizzes:
+    - cs101-quiz-7
+    - cs101-quiz-7b
+    - cs101-quiz-7c
+  exercises:
+    - cs101-exercise-7
+    - cs101-t7-ex02
+    - cs101-t7-ex03
+    - cs101-t7-ex04
+    - cs101-t7-ex05
+    - cs101-t7-ex06
+    - cs101-t7-ex07
+    - cs101-t7-ex08
+    - cs101-t7-ex09
+    - cs101-t7-ex10
+    - cs101-t7-ex11
+    - cs101-t7-ex12
+    - cs101-t7-ex13
+    - cs101-t7-ex14
+    - cs101-t7-ex15
+    - cs101-t7-ex16
+  decks: []

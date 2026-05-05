@@ -1,0 +1,41 @@
+id: cs105-topic-6
+number: 6
+title: Preprocessor and Build System
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs105
+  - cs.cs105.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-macro-basics.md
+  - content/topic-6/02-conditional-compilation.md
+  - content/topic-6/03-header-files.md
+  - content/topic-6/04-advanced-macros.md
+  - content/topic-6/05-build-process.md
+  - content/topic-6/06-make-build-tools.md
+  - content/topic-6/07-multifile-projects.md
+activities:
+  quizzes:
+    - cs105-quiz-6
+    - cs105-quiz-6b
+    - cs105-quiz-6c
+  exercises:
+    - cs105-t6-ex01
+    - cs105-t6-ex02
+    - cs105-t6-ex03
+    - cs105-t6-ex04
+    - cs105-t6-ex05
+    - cs105-t6-ex06
+    - cs105-t6-ex07
+    - cs105-t6-ex08
+    - cs105-t6-ex09
+    - cs105-t6-ex10
+    - cs105-t6-ex11
+    - cs105-t6-ex12
+    - cs105-t6-ex13
+    - cs105-t6-ex14
+    - cs105-t6-ex15
+    - cs105-t6-ex16
+  decks: []

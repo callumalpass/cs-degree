@@ -1,0 +1,41 @@
+id: cs305-topic-5
+number: 5
+title: Responsive Design
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs305
+  - cs.cs305.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-responsive-principles.md
+  - content/topic-5/02-media-queries.md
+  - content/topic-5/03-mobile-first.md
+  - content/topic-5/04-fluid-typography.md
+  - content/topic-5/05-responsive-images.md
+  - content/topic-5/06-css-frameworks.md
+  - content/topic-5/07-accessibility.md
+activities:
+  quizzes:
+    - cs305-quiz-5-1
+    - cs305-quiz-5-2
+    - cs305-quiz-5-3
+  exercises:
+    - cs305-t5-ex01
+    - cs305-t5-ex02
+    - cs305-t5-ex03
+    - cs305-t5-ex04
+    - cs305-t5-ex05
+    - cs305-t5-ex06
+    - cs305-t5-ex07
+    - cs305-t5-ex08
+    - cs305-t5-ex09
+    - cs305-t5-ex10
+    - cs305-t5-ex11
+    - cs305-t5-ex12
+    - cs305-t5-ex13
+    - cs305-t5-ex14
+    - cs305-t5-ex15
+    - cs305-t5-ex16
+  decks: []

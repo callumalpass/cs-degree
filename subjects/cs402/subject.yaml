@@ -1,0 +1,39 @@
+id: cs402
+code: CS402
+title: Machine Learning
+category: cs
+level: advanced
+year: 4
+semester: 1
+estimatedHours: 140
+version: 1
+description: Introduction to machine learning algorithms and applications. This course covers supervised learning (regression, classification), unsupervised learning (clustering, dimensionality reduction), neural networks, model evaluation, and practical ML engineering. Students implement ML algorithms and apply them to real datasets.
+prerequisites:
+  subjects:
+    - math201
+    - math202
+    - cs201
+  concepts: []
+learningObjectives:
+  - Implement linear and logistic regression for prediction tasks
+  - Apply classification algorithms including decision trees, SVM, and k-NN
+  - Design and train neural networks for various tasks
+  - Implement clustering algorithms for unsupervised learning
+  - Apply dimensionality reduction techniques including PCA
+  - Evaluate models using cross-validation and appropriate metrics
+  - Build end-to-end machine learning pipelines
+conceptTags:
+  - cs.cs402
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - cs402-exam-midterm
+  - cs402-exam-final
+projectIds:
+  - cs402-project-1

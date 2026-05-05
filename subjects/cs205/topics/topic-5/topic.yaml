@@ -1,0 +1,41 @@
+id: cs205-topic-5
+number: 5
+title: Transactions and ACID
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs205
+  - cs.cs205.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-acid-properties.md
+  - content/topic-5/02-transaction-control.md
+  - content/topic-5/03-concurrency-problems.md
+  - content/topic-5/04-isolation-levels.md
+  - content/topic-5/05-locking-deadlocks.md
+  - content/topic-5/06-transaction-recovery.md
+  - content/topic-5/07-practical-transaction-management.md
+activities:
+  quizzes:
+    - cs205-quiz-5-1
+    - cs205-quiz-5-2
+    - cs205-quiz-5-3
+  exercises:
+    - cs205-ex-5-1
+    - cs205-ex-5-2
+    - cs205-ex-5-3
+    - cs205-ex-5-4
+    - cs205-ex-5-5
+    - cs205-ex-5-6
+    - cs205-ex-5-7
+    - cs205-ex-5-8
+    - cs205-ex-5-9
+    - cs205-ex-5-10
+    - cs205-ex-5-11
+    - cs205-ex-5-12
+    - cs205-ex-5-13
+    - cs205-ex-5-14
+    - cs205-ex-5-15
+    - cs205-ex-5-16
+  decks: []

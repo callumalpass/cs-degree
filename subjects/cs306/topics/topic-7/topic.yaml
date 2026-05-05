@@ -1,0 +1,41 @@
+id: cs306-topic-7
+number: 7
+title: Ray Tracing
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs306
+  - cs.cs306.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-ray-tracing-intro.md
+  - content/topic-7/02-ray-intersection.md
+  - content/topic-7/03-shadows.md
+  - content/topic-7/04-reflections-refractions.md
+  - content/topic-7/05-global-illumination.md
+  - content/topic-7/06-acceleration-structures.md
+  - content/topic-7/07-path-tracing.md
+activities:
+  quizzes:
+    - cs306-quiz-7-1
+    - cs306-quiz-7-2
+    - cs306-quiz-7-3
+  exercises:
+    - cs306-t7-ex01
+    - cs306-t7-ex02
+    - cs306-t7-ex03
+    - cs306-t7-ex04
+    - cs306-t7-ex05
+    - cs306-t7-ex06
+    - cs306-t7-ex07
+    - cs306-t7-ex08
+    - cs306-t7-ex09
+    - cs306-t7-ex10
+    - cs306-t7-ex11
+    - cs306-t7-ex12
+    - cs306-t7-ex13
+    - cs306-t7-ex14
+    - cs306-t7-ex15
+    - cs306-t7-ex16
+  decks: []

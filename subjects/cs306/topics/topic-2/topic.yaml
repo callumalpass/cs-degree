@@ -1,0 +1,41 @@
+id: cs306-topic-2
+number: 2
+title: Transformations
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs306
+  - cs.cs306.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-transformation-basics.md
+  - content/topic-2/02-translation-scaling.md
+  - content/topic-2/03-rotation.md
+  - content/topic-2/04-homogeneous-coordinates.md
+  - content/topic-2/05-composite-transforms.md
+  - content/topic-2/06-3d-transformations.md
+  - content/topic-2/07-quaternions.md
+activities:
+  quizzes:
+    - cs306-quiz-2-1
+    - cs306-quiz-2-2
+    - cs306-quiz-2-3
+  exercises:
+    - cs306-t2-ex01
+    - cs306-t2-ex02
+    - cs306-t2-ex03
+    - cs306-t2-ex04
+    - cs306-t2-ex05
+    - cs306-t2-ex06
+    - cs306-t2-ex07
+    - cs306-t2-ex08
+    - cs306-t2-ex09
+    - cs306-t2-ex10
+    - cs306-t2-ex11
+    - cs306-t2-ex12
+    - cs306-t2-ex13
+    - cs306-t2-ex14
+    - cs306-t2-ex15
+    - cs306-t2-ex16
+  decks: []

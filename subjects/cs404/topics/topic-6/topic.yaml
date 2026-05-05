@@ -1,0 +1,41 @@
+id: cs404-topic-6
+number: 6
+title: Deployment & Operations
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs404
+  - cs.cs404.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-ci-cd.md
+  - content/topic-6/02-containerization.md
+  - content/topic-6/03-cloud-deployment.md
+  - content/topic-6/04-monitoring.md
+  - content/topic-6/05-logging.md
+  - content/topic-6/06-infrastructure.md
+  - content/topic-6/07-rollback.md
+activities:
+  quizzes:
+    - cs404-quiz-6-1
+    - cs404-quiz-6-2
+    - cs404-quiz-6-3
+  exercises:
+    - cs404-t6-ex01
+    - cs404-t6-ex02
+    - cs404-t6-ex03
+    - cs404-t6-ex04
+    - cs404-t6-ex05
+    - cs404-t6-ex06
+    - cs404-t6-ex07
+    - cs404-t6-ex08
+    - cs404-t6-ex09
+    - cs404-t6-ex10
+    - cs404-t6-ex11
+    - cs404-t6-ex12
+    - cs404-t6-ex13
+    - cs404-t6-ex14
+    - cs404-t6-ex15
+    - cs404-t6-ex16
+  decks: []

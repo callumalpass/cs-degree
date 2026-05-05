@@ -1,0 +1,41 @@
+id: cs304-topic-2
+number: 2
+title: Parsing
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs304
+  - cs.cs304.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-context-free-grammars.md
+  - content/topic-2/02-derivations-parse-trees.md
+  - content/topic-2/03-top-down-parsing.md
+  - content/topic-2/04-ll-parsing.md
+  - content/topic-2/05-bottom-up-parsing.md
+  - content/topic-2/06-lr-parsing.md
+  - content/topic-2/07-parser-generators.md
+activities:
+  quizzes:
+    - cs304-t2-quiz-1
+    - cs304-t2-quiz-2
+    - cs304-t2-quiz-3
+  exercises:
+    - cs304-t2-ex01
+    - cs304-t2-ex02
+    - cs304-t2-ex03
+    - cs304-t2-ex04
+    - cs304-t2-ex05
+    - cs304-t2-ex06
+    - cs304-t2-ex07
+    - cs304-t2-ex08
+    - cs304-t2-ex09
+    - cs304-t2-ex10
+    - cs304-t2-ex11
+    - cs304-t2-ex12
+    - cs304-t2-ex13
+    - cs304-t2-ex14
+    - cs304-t2-ex15
+    - cs304-t2-ex16
+  decks: []

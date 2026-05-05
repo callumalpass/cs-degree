@@ -1,0 +1,42 @@
+id: full-cs-degree
+title: Full CS Degree
+description: The complete 4-year computer science curriculum with all 38 subjects covering CS fundamentals, theory, systems, mathematics, and advanced topics.
+subjects:
+  - cs101
+  - math101
+  - cs102
+  - cs103
+  - math102
+  - cs104
+  - cs105
+  - cs201
+  - cs202
+  - cs203
+  - math203
+  - cs204
+  - cs205
+  - math201
+  - math202
+  - math204
+  - cs301
+  - cs302
+  - cs303
+  - cs304
+  - math301
+  - math302
+  - cs305
+  - cs306
+  - cs307
+  - math303
+  - math304
+  - cs401
+  - cs402
+  - cs403
+  - cs405
+  - math401
+  - math402
+  - cs404
+  - cs406
+  - cs407
+  - math403
+  - math404

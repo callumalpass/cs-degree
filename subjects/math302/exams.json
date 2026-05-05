@@ -1,0 +1,1238 @@
+[
+  {
+    "id": "math302-midterm",
+    "subjectId": "math302",
+    "title": "MATH302 Midterm Exam",
+    "questions": [
+      {
+        "id": "math302-mid-q1",
+        "type": "multiple_choice",
+        "prompt": "Solve the separable differential equation dy/dx = xy² with initial condition y(0) = 1.",
+        "options": [
+          "y = e^(x²/2)",
+          "y = 1/(1 + x²/2)",
+          "y = 1/(1 - x²/2)",
+          "y = 1/(2 - x²)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Separating variables: dy/y² = x dx. Integrating: -1/y = x²/2 + C. Using y(0) = 1 gives C = -1, so y = 1/(1 - x²/2)."
+      },
+      {
+        "id": "math302-mid-q2",
+        "type": "multiple_choice",
+        "prompt": "Which of the following differential equations is separable?",
+        "options": [
+          "dy/dx = x² + y²",
+          "dy/dx = sin(x + y)",
+          "dy/dx = xy + x",
+          "dy/dx = x + y"
+        ],
+        "correctAnswer": 2,
+        "explanation": "dy/dx = xy + x = x(y + 1) can be separated as dy/(y + 1) = x dx. The others cannot be written as g(y)dy = f(x)dx."
+      },
+      {
+        "id": "math302-mid-q3",
+        "type": "multiple_choice",
+        "prompt": "The general solution to dy/dx = 3y is:",
+        "options": [
+          "y = Ce^(3x)",
+          "y = 3Ce^x",
+          "y = C + 3x",
+          "y = Ce^(x/3)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Separating: dy/y = 3dx. Integrating: ln|y| = 3x + C₁, so y = Ce^(3x)."
+      },
+      {
+        "id": "math302-mid-q4",
+        "type": "multiple_choice",
+        "prompt": "What is the integrating factor for the linear DE: dy/dx + 2y = e^x?",
+        "options": [
+          "2e^x",
+          "e^(2x)",
+          "e^x",
+          "e^(-2x)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "For a linear DE dy/dx + P(x)y = Q(x), the integrating factor is μ(x) = e^(∫P(x)dx) = e^(∫2dx) = e^(2x)."
+      },
+      {
+        "id": "math302-mid-q5",
+        "type": "multiple_choice",
+        "prompt": "Solve dy/dx + y/x = x with y(1) = 2.",
+        "options": [
+          "y = x²/3 + 5/(3x)",
+          "y = x²/3 + 2/x",
+          "y = x² + 1/x",
+          "y = x²/2 + 1/x"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Integrating factor μ = e^(∫1/x dx) = x. Multiplying: d/dx(xy) = x². So xy = x³/3 + C. Using y(1) = 2 gives C = 5/3, thus y = x²/3 + 5/(3x)."
+      },
+      {
+        "id": "math302-mid-q6",
+        "type": "multiple_choice",
+        "prompt": "Which form represents a first-order linear differential equation?",
+        "options": [
+          "dy/dx = f(x)g(y)",
+          "dy/dx + P(x)y = Q(x)",
+          "dy/dx + y² = x",
+          "M(x,y)dx + N(x,y)dy = 0"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A first-order linear DE has the standard form dy/dx + P(x)y = Q(x), where y appears to the first power only."
+      },
+      {
+        "id": "math302-mid-q7",
+        "type": "multiple_choice",
+        "prompt": "For the equation (2xy + 3)dx + (x² + 4y)dy = 0, what condition must hold for exactness?",
+        "options": [
+          "∂M/∂x = ∂N/∂y",
+          "M = N",
+          "∂²M/∂x∂y = 0",
+          "∂M/∂y = ∂N/∂x"
+        ],
+        "correctAnswer": 3,
+        "explanation": "An equation M dx + N dy = 0 is exact if ∂M/∂y = ∂N/∂x. Here ∂M/∂y = 2x and ∂N/∂x = 2x, so it is exact."
+      },
+      {
+        "id": "math302-mid-q8",
+        "type": "multiple_choice",
+        "prompt": "Is the equation (3x² + 2y)dx + (2x + 4y)dy = 0 exact?",
+        "options": [
+          "No, because ∂M/∂y ≠ ∂N/∂x",
+          "No, because it is nonlinear",
+          "Yes, because M and N are polynomials",
+          "Yes, because ∂M/∂y = ∂N/∂x = 2"
+        ],
+        "correctAnswer": 3,
+        "explanation": "M = 3x² + 2y gives ∂M/∂y = 2. N = 2x + 4y gives ∂N/∂x = 2. Since these are equal, the equation is exact."
+      },
+      {
+        "id": "math302-mid-q9",
+        "type": "multiple_choice",
+        "prompt": "If an equation is not exact but (∂M/∂y - ∂N/∂x)/N is a function of x only, what is the integrating factor?",
+        "options": [
+          "μ(x) = e^(∫[(∂M/∂y - ∂N/∂x)/N]dx)",
+          "μ(y) = e^(∫[(∂N/∂x - ∂M/∂y)/M]dy)",
+          "μ(x) = e^(∫M dx)",
+          "μ(x) = e^(∫N dx)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "When (∂M/∂y - ∂N/∂x)/N = f(x) depends only on x, the integrating factor is μ(x) = e^(∫f(x)dx)."
+      },
+      {
+        "id": "math302-mid-q10",
+        "type": "multiple_choice",
+        "prompt": "For y dx - x dy = 0, which integrating factor makes it exact?",
+        "options": [
+          "e^(x+y)",
+          "xy",
+          "1/x²",
+          "1/y²"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Multiplying by 1/y² gives (1/y)dx - (x/y²)dy = 0. Now M = 1/y, N = -x/y², and ∂M/∂y = -1/y² = ∂N/∂x, so it is exact."
+      },
+      {
+        "id": "math302-mid-q11",
+        "type": "multiple_choice",
+        "prompt": "What is the general solution to y'' - 5y' + 6y = 0?",
+        "options": [
+          "y = C₁e^(-2x) + C₂e^(-3x)",
+          "y = e^(2x)(C₁cos(x) + C₂sin(x))",
+          "y = C₁e^(2x) + C₂e^(3x)",
+          "y = C₁e^(2x) + C₂xe^(2x)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The characteristic equation is r² - 5r + 6 = 0, which factors as (r - 2)(r - 3) = 0. Roots are r = 2, 3, giving y = C₁e^(2x) + C₂e^(3x)."
+      },
+      {
+        "id": "math302-mid-q12",
+        "type": "multiple_choice",
+        "prompt": "For y'' + 4y' + 4y = 0, the roots of the characteristic equation are:",
+        "options": [
+          "r = ±2i",
+          "r = 2 (repeated)",
+          "r = -2, -2i",
+          "r = -2 (repeated)"
+        ],
+        "correctAnswer": 3,
+        "explanation": "The characteristic equation r² + 4r + 4 = 0 factors as (r + 2)² = 0, giving a repeated root r = -2."
+      },
+      {
+        "id": "math302-mid-q13",
+        "type": "multiple_choice",
+        "prompt": "What is the general solution when the characteristic equation has roots r = -1 ± 2i?",
+        "options": [
+          "y = e^(-x)(C₁cos(2x) + C₂sin(2x))",
+          "y = C₁e^(-x) + C₂e^(2ix)",
+          "y = e^(-x)(C₁e^(2x) + C₂e^(-2x))",
+          "y = e^x(C₁cos(2x) + C₂sin(2x))"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Complex roots r = α ± βi give the solution y = e^(αx)(C₁cos(βx) + C₂sin(βx)). Here α = -1 and β = 2."
+      },
+      {
+        "id": "math302-mid-q14",
+        "type": "multiple_choice",
+        "prompt": "For a repeated root r = 3, what is the general solution?",
+        "options": [
+          "y = C₁e^(3x) + C₂e^(3x²)",
+          "y = C₁e^(3x) + C₂xe^(3x)",
+          "y = C₁e^(3x) + C₂e^(-3x)",
+          "y = (C₁ + C₂x)e^(6x)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "For a repeated root r, the general solution is y = C₁e^(rx) + C₂xe^(rx). Here r = 3."
+      },
+      {
+        "id": "math302-mid-q15",
+        "type": "multiple_choice",
+        "prompt": "For y'' + y = sin(2x), what form should the particular solution take?",
+        "options": [
+          "yₚ = A sin(x)",
+          "yₚ = A cos(x) + B sin(x)",
+          "yₚ = A cos(2x) + B sin(2x)",
+          "yₚ = Ax sin(2x)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "For a forcing function sin(2x), we try yₚ = A cos(2x) + B sin(2x) since both cos and sin terms arise from derivatives."
+      },
+      {
+        "id": "math302-mid-q16",
+        "type": "multiple_choice",
+        "prompt": "For y'' - 3y' + 2y = 4e^x, what is the appropriate form for yₚ?",
+        "options": [
+          "yₚ = Ae^x",
+          "yₚ = Axe^x",
+          "yₚ = A + Be^x",
+          "yₚ = Ax²e^x"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The characteristic roots are r = 1, 2. Since e^x is a solution to the homogeneous equation (r = 1), we multiply by x: yₚ = Axe^x."
+      },
+      {
+        "id": "math302-mid-q17",
+        "type": "multiple_choice",
+        "prompt": "For y'' + 4y = 8, what form should yₚ take?",
+        "options": [
+          "yₚ = A cos(2x)",
+          "yₚ = Ax",
+          "yₚ = A (constant)",
+          "yₚ = Ax²"
+        ],
+        "correctAnswer": 2,
+        "explanation": "For a constant forcing function, we try a constant particular solution yₚ = A."
+      },
+      {
+        "id": "math302-mid-q18",
+        "type": "multiple_choice",
+        "prompt": "For y'' + y = x² + 3x, the form of yₚ should be:",
+        "options": [
+          "yₚ = Ax³ + Bx² + Cx",
+          "yₚ = Ax + B",
+          "yₚ = Ax²",
+          "yₚ = Ax² + Bx + C"
+        ],
+        "correctAnswer": 3,
+        "explanation": "For a polynomial forcing function of degree n, we try a polynomial of degree n: yₚ = Ax² + Bx + C."
+      },
+      {
+        "id": "math302-mid-q19",
+        "type": "multiple_choice",
+        "prompt": "Variation of parameters is preferred over undetermined coefficients when:",
+        "options": [
+          "The forcing function is a polynomial",
+          "The forcing function is not of a form suitable for undetermined coefficients",
+          "The homogeneous solution is known",
+          "The equation has constant coefficients"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Variation of parameters works for any forcing function, while undetermined coefficients only works for specific forms (polynomials, exponentials, sines/cosines)."
+      },
+      {
+        "id": "math302-mid-q20",
+        "type": "multiple_choice",
+        "prompt": "In variation of parameters, if y₁ and y₂ are homogeneous solutions, the Wronskian W is:",
+        "options": [
+          "W = y₁y₂",
+          "W = y₁' + y₂'",
+          "W = y₁y₂' - y₁'y₂",
+          "W = y₁²y₂²"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The Wronskian is defined as W(y₁, y₂) = y₁y₂' - y₁'y₂, which is the determinant of the matrix with rows [y₁, y₂] and [y₁', y₂']."
+      },
+      {
+        "id": "math302-mid-q21",
+        "type": "multiple_choice",
+        "prompt": "For the third-order equation y''' - 6y'' + 11y' - 6y = 0, the characteristic equation is:",
+        "options": [
+          "r³ + 6r² + 11r + 6 = 0",
+          "r² - 6r + 11 = 0",
+          "r³ - 6r² + 11r - 6 = 0",
+          "3r² - 12r + 11 = 0"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Substituting y = e^(rx) into the DE gives the characteristic equation r³ - 6r² + 11r - 6 = 0."
+      },
+      {
+        "id": "math302-mid-q22",
+        "type": "multiple_choice",
+        "prompt": "A Cauchy-Euler equation has the form:",
+        "options": [
+          "x²y'' + axy' + by = 0",
+          "y'' + ay' + by = 0",
+          "x²y'' + xy' + y = 0 with constant a, b",
+          "y'' + axy' + by = 0"
+        ],
+        "correctAnswer": 0,
+        "explanation": "A Cauchy-Euler equation has the form x²y'' + axy' + by = 0, where coefficients are powers of x matching derivative orders."
+      },
+      {
+        "id": "math302-mid-q23",
+        "type": "multiple_choice",
+        "prompt": "To solve a Cauchy-Euler equation, we typically substitute:",
+        "options": [
+          "y = ln(x)",
+          "y = x^r",
+          "y = r^x",
+          "y = e^(rx)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "For Cauchy-Euler equations, we substitute y = x^r, which transforms the equation into an algebraic equation for r."
+      },
+      {
+        "id": "math302-mid-q24",
+        "type": "multiple_choice",
+        "prompt": "For the system x' = Ax, if A has eigenvalues λ₁ = 2, λ₂ = -3, the general solution involves:",
+        "options": [
+          "e^(2t) only",
+          "t·e^(2t) and t·e^(-3t)",
+          "cos(2t) and sin(3t)",
+          "e^(2t) and e^(-3t)"
+        ],
+        "correctAnswer": 3,
+        "explanation": "For distinct real eigenvalues λ₁ and λ₂, the solution includes terms e^(λ₁t) and e^(λ₂t), here e^(2t) and e^(-3t)."
+      },
+      {
+        "id": "math302-mid-q25",
+        "type": "multiple_choice",
+        "prompt": "If a 2×2 matrix has complex eigenvalues λ = 1 ± 2i, the origin is a:",
+        "options": [
+          "Spiral sink (stable)",
+          "Center",
+          "Saddle point",
+          "Spiral source (unstable)"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Complex eigenvalues with positive real part (1 > 0) indicate a spiral source (unstable spiral). The imaginary part causes rotation."
+      },
+      {
+        "id": "math302-mid-q26",
+        "type": "multiple_choice",
+        "prompt": "A saddle point occurs when the eigenvalues are:",
+        "options": [
+          "Real and both positive",
+          "Real and both negative",
+          "Complex conjugates",
+          "Real with opposite signs"
+        ],
+        "correctAnswer": 3,
+        "explanation": "A saddle point (unstable) occurs when the eigenvalues are real with opposite signs, causing trajectories to approach along one direction and diverge along another."
+      }
+    ]
+  },
+  {
+    "id": "math302-final",
+    "subjectId": "math302",
+    "title": "MATH302 Final Exam",
+    "questions": [
+      {
+        "id": "math302-final-review-q1",
+        "type": "multiple_choice",
+        "prompt": "Solve the separable differential equation dy/dx = xy² with initial condition y(0) = 1.",
+        "options": [
+          "y = 1/(1 - x²/2)",
+          "y = e^(x²/2)",
+          "y = 1/(2 - x²)",
+          "y = 1/(1 + x²/2)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Separating variables: dy/y² = x dx. Integrating: -1/y = x²/2 + C. Using y(0) = 1 gives C = -1, so y = 1/(1 - x²/2)."
+      },
+      {
+        "id": "math302-final-review-q2",
+        "type": "multiple_choice",
+        "prompt": "Which of the following differential equations is separable?",
+        "options": [
+          "dy/dx = sin(x + y)",
+          "dy/dx = x² + y²",
+          "dy/dx = x + y",
+          "dy/dx = xy + x"
+        ],
+        "correctAnswer": 3,
+        "explanation": "dy/dx = xy + x = x(y + 1) can be separated as dy/(y + 1) = x dx. The others cannot be written as g(y)dy = f(x)dx."
+      },
+      {
+        "id": "math302-final-review-q3",
+        "type": "multiple_choice",
+        "prompt": "The general solution to dy/dx = 3y is:",
+        "options": [
+          "y = Ce^(3x)",
+          "y = 3Ce^x",
+          "y = Ce^(x/3)",
+          "y = C + 3x"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Separating: dy/y = 3dx. Integrating: ln|y| = 3x + C₁, so y = Ce^(3x)."
+      },
+      {
+        "id": "math302-final-review-q4",
+        "type": "multiple_choice",
+        "prompt": "What is the integrating factor for the linear DE: dy/dx + 2y = e^x?",
+        "options": [
+          "2e^x",
+          "e^(2x)",
+          "e^x",
+          "e^(-2x)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "For a linear DE dy/dx + P(x)y = Q(x), the integrating factor is μ(x) = e^(∫P(x)dx) = e^(∫2dx) = e^(2x)."
+      },
+      {
+        "id": "math302-final-review-q5",
+        "type": "multiple_choice",
+        "prompt": "Solve dy/dx + y/x = x with y(1) = 2.",
+        "options": [
+          "y = x² + 1/x",
+          "y = x²/3 + 5/(3x)",
+          "y = x²/2 + 1/x",
+          "y = x²/3 + 2/x"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Integrating factor μ = e^(∫1/x dx) = x. Multiplying: d/dx(xy) = x². So xy = x³/3 + C. Using y(1) = 2 gives C = 5/3, thus y = x²/3 + 5/(3x)."
+      },
+      {
+        "id": "math302-final-review-q6",
+        "type": "multiple_choice",
+        "prompt": "Which form represents a first-order linear differential equation?",
+        "options": [
+          "dy/dx + P(x)y = Q(x)",
+          "dy/dx = f(x)g(y)",
+          "dy/dx + y² = x",
+          "M(x,y)dx + N(x,y)dy = 0"
+        ],
+        "correctAnswer": 0,
+        "explanation": "A first-order linear DE has the standard form dy/dx + P(x)y = Q(x), where y appears to the first power only."
+      },
+      {
+        "id": "math302-final-review-q7",
+        "type": "multiple_choice",
+        "prompt": "For the equation (2xy + 3)dx + (x² + 4y)dy = 0, what condition must hold for exactness?",
+        "options": [
+          "∂M/∂x = ∂N/∂y",
+          "∂M/∂y = ∂N/∂x",
+          "∂²M/∂x∂y = 0",
+          "M = N"
+        ],
+        "correctAnswer": 1,
+        "explanation": "An equation M dx + N dy = 0 is exact if ∂M/∂y = ∂N/∂x. Here ∂M/∂y = 2x and ∂N/∂x = 2x, so it is exact."
+      },
+      {
+        "id": "math302-final-review-q8",
+        "type": "multiple_choice",
+        "prompt": "Is the equation (3x² + 2y)dx + (2x + 4y)dy = 0 exact?",
+        "options": [
+          "Yes, because M and N are polynomials",
+          "No, because it is nonlinear",
+          "Yes, because ∂M/∂y = ∂N/∂x = 2",
+          "No, because ∂M/∂y ≠ ∂N/∂x"
+        ],
+        "correctAnswer": 2,
+        "explanation": "M = 3x² + 2y gives ∂M/∂y = 2. N = 2x + 4y gives ∂N/∂x = 2. Since these are equal, the equation is exact."
+      },
+      {
+        "id": "math302-final-review-q9",
+        "type": "multiple_choice",
+        "prompt": "If an equation is not exact but (∂M/∂y - ∂N/∂x)/N is a function of x only, what is the integrating factor?",
+        "options": [
+          "μ(y) = e^(∫[(∂N/∂x - ∂M/∂y)/M]dy)",
+          "μ(x) = e^(∫N dx)",
+          "μ(x) = e^(∫M dx)",
+          "μ(x) = e^(∫[(∂M/∂y - ∂N/∂x)/N]dx)"
+        ],
+        "correctAnswer": 3,
+        "explanation": "When (∂M/∂y - ∂N/∂x)/N = f(x) depends only on x, the integrating factor is μ(x) = e^(∫f(x)dx)."
+      },
+      {
+        "id": "math302-final-review-q10",
+        "type": "multiple_choice",
+        "prompt": "For y dx - x dy = 0, which integrating factor makes it exact?",
+        "options": [
+          "1/y²",
+          "1/x²",
+          "xy",
+          "e^(x+y)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Multiplying by 1/y² gives (1/y)dx - (x/y²)dy = 0. Now M = 1/y, N = -x/y², and ∂M/∂y = -1/y² = ∂N/∂x, so it is exact."
+      },
+      {
+        "id": "math302-final-review-q11",
+        "type": "multiple_choice",
+        "prompt": "What is the general solution to y'' - 5y' + 6y = 0?",
+        "options": [
+          "y = e^(2x)(C₁cos(x) + C₂sin(x))",
+          "y = C₁e^(2x) + C₂xe^(2x)",
+          "y = C₁e^(2x) + C₂e^(3x)",
+          "y = C₁e^(-2x) + C₂e^(-3x)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The characteristic equation is r² - 5r + 6 = 0, which factors as (r - 2)(r - 3) = 0. Roots are r = 2, 3, giving y = C₁e^(2x) + C₂e^(3x)."
+      },
+      {
+        "id": "math302-final-review-q12",
+        "type": "multiple_choice",
+        "prompt": "For y'' + 4y' + 4y = 0, the roots of the characteristic equation are:",
+        "options": [
+          "r = -2, -2i",
+          "r = -2 (repeated)",
+          "r = 2 (repeated)",
+          "r = ±2i"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The characteristic equation r² + 4r + 4 = 0 factors as (r + 2)² = 0, giving a repeated root r = -2."
+      },
+      {
+        "id": "math302-final-review-q13",
+        "type": "multiple_choice",
+        "prompt": "What is the general solution when the characteristic equation has roots r = -1 ± 2i?",
+        "options": [
+          "y = e^(-x)(C₁cos(2x) + C₂sin(2x))",
+          "y = C₁e^(-x) + C₂e^(2ix)",
+          "y = e^(-x)(C₁e^(2x) + C₂e^(-2x))",
+          "y = e^x(C₁cos(2x) + C₂sin(2x))"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Complex roots r = α ± βi give the solution y = e^(αx)(C₁cos(βx) + C₂sin(βx)). Here α = -1 and β = 2."
+      },
+      {
+        "id": "math302-final-review-q14",
+        "type": "multiple_choice",
+        "prompt": "For a repeated root r = 3, what is the general solution?",
+        "options": [
+          "y = C₁e^(3x) + C₂xe^(3x)",
+          "y = C₁e^(3x) + C₂e^(-3x)",
+          "y = C₁e^(3x) + C₂e^(3x²)",
+          "y = (C₁ + C₂x)e^(6x)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "For a repeated root r, the general solution is y = C₁e^(rx) + C₂xe^(rx). Here r = 3."
+      },
+      {
+        "id": "math302-final-review-q15",
+        "type": "multiple_choice",
+        "prompt": "For y'' + y = sin(2x), what form should the particular solution take?",
+        "options": [
+          "yₚ = A cos(2x) + B sin(2x)",
+          "yₚ = A cos(x) + B sin(x)",
+          "yₚ = Ax sin(2x)",
+          "yₚ = A sin(x)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "For a forcing function sin(2x), we try yₚ = A cos(2x) + B sin(2x) since both cos and sin terms arise from derivatives."
+      },
+      {
+        "id": "math302-final-review-q16",
+        "type": "multiple_choice",
+        "prompt": "For y'' - 3y' + 2y = 4e^x, what is the appropriate form for yₚ?",
+        "options": [
+          "yₚ = Axe^x",
+          "yₚ = Ax²e^x",
+          "yₚ = Ae^x",
+          "yₚ = A + Be^x"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The characteristic roots are r = 1, 2. Since e^x is a solution to the homogeneous equation (r = 1), we multiply by x: yₚ = Axe^x."
+      },
+      {
+        "id": "math302-final-review-q17",
+        "type": "multiple_choice",
+        "prompt": "For y'' + 4y = 8, what form should yₚ take?",
+        "options": [
+          "yₚ = Ax",
+          "yₚ = Ax²",
+          "yₚ = A cos(2x)",
+          "yₚ = A (constant)"
+        ],
+        "correctAnswer": 3,
+        "explanation": "For a constant forcing function, we try a constant particular solution yₚ = A."
+      },
+      {
+        "id": "math302-final-review-q18",
+        "type": "multiple_choice",
+        "prompt": "For y'' + y = x² + 3x, the form of yₚ should be:",
+        "options": [
+          "yₚ = Ax²",
+          "yₚ = Ax³ + Bx² + Cx",
+          "yₚ = Ax + B",
+          "yₚ = Ax² + Bx + C"
+        ],
+        "correctAnswer": 3,
+        "explanation": "For a polynomial forcing function of degree n, we try a polynomial of degree n: yₚ = Ax² + Bx + C."
+      },
+      {
+        "id": "math302-final-review-q19",
+        "type": "multiple_choice",
+        "prompt": "Variation of parameters is preferred over undetermined coefficients when:",
+        "options": [
+          "The equation has constant coefficients",
+          "The homogeneous solution is known",
+          "The forcing function is not of a form suitable for undetermined coefficients",
+          "The forcing function is a polynomial"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Variation of parameters works for any forcing function, while undetermined coefficients only works for specific forms (polynomials, exponentials, sines/cosines)."
+      },
+      {
+        "id": "math302-final-review-q20",
+        "type": "multiple_choice",
+        "prompt": "In variation of parameters, if y₁ and y₂ are homogeneous solutions, the Wronskian W is:",
+        "options": [
+          "W = y₁' + y₂'",
+          "W = y₁²y₂²",
+          "W = y₁y₂' - y₁'y₂",
+          "W = y₁y₂"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The Wronskian is defined as W(y₁, y₂) = y₁y₂' - y₁'y₂, which is the determinant of the matrix with rows [y₁, y₂] and [y₁', y₂']."
+      },
+      {
+        "id": "math302-final-review-q21",
+        "type": "multiple_choice",
+        "prompt": "For the third-order equation y''' - 6y'' + 11y' - 6y = 0, the characteristic equation is:",
+        "options": [
+          "r² - 6r + 11 = 0",
+          "3r² - 12r + 11 = 0",
+          "r³ - 6r² + 11r - 6 = 0",
+          "r³ + 6r² + 11r + 6 = 0"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Substituting y = e^(rx) into the DE gives the characteristic equation r³ - 6r² + 11r - 6 = 0."
+      },
+      {
+        "id": "math302-final-review-q22",
+        "type": "multiple_choice",
+        "prompt": "A Cauchy-Euler equation has the form:",
+        "options": [
+          "y'' + ay' + by = 0",
+          "x²y'' + axy' + by = 0",
+          "y'' + axy' + by = 0",
+          "x²y'' + xy' + y = 0 with constant a, b"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A Cauchy-Euler equation has the form x²y'' + axy' + by = 0, where coefficients are powers of x matching derivative orders."
+      },
+      {
+        "id": "math302-final-review-q23",
+        "type": "multiple_choice",
+        "prompt": "To solve a Cauchy-Euler equation, we typically substitute:",
+        "options": [
+          "y = e^(rx)",
+          "y = r^x",
+          "y = ln(x)",
+          "y = x^r"
+        ],
+        "correctAnswer": 3,
+        "explanation": "For Cauchy-Euler equations, we substitute y = x^r, which transforms the equation into an algebraic equation for r."
+      },
+      {
+        "id": "math302-final-review-q24",
+        "type": "multiple_choice",
+        "prompt": "For the system x' = Ax, if A has eigenvalues λ₁ = 2, λ₂ = -3, the general solution involves:",
+        "options": [
+          "e^(2t) and e^(-3t)",
+          "t·e^(2t) and t·e^(-3t)",
+          "e^(2t) only",
+          "cos(2t) and sin(3t)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "For distinct real eigenvalues λ₁ and λ₂, the solution includes terms e^(λ₁t) and e^(λ₂t), here e^(2t) and e^(-3t)."
+      },
+      {
+        "id": "math302-final-review-q25",
+        "type": "multiple_choice",
+        "prompt": "If a 2×2 matrix has complex eigenvalues λ = 1 ± 2i, the origin is a:",
+        "options": [
+          "Spiral source (unstable)",
+          "Center",
+          "Spiral sink (stable)",
+          "Saddle point"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Complex eigenvalues with positive real part (1 > 0) indicate a spiral source (unstable spiral). The imaginary part causes rotation."
+      },
+      {
+        "id": "math302-final-review-q26",
+        "type": "multiple_choice",
+        "prompt": "A saddle point occurs when the eigenvalues are:",
+        "options": [
+          "Complex conjugates",
+          "Real with opposite signs",
+          "Real and both positive",
+          "Real and both negative"
+        ],
+        "correctAnswer": 1,
+        "explanation": "A saddle point (unstable) occurs when the eigenvalues are real with opposite signs, causing trajectories to approach along one direction and diverge along another."
+      },
+      {
+        "id": "math302-final-q1",
+        "type": "multiple_choice",
+        "prompt": "What is the Laplace transform of f(t) = 1?",
+        "options": [
+          "F(s) = e^(-s)",
+          "F(s) = 1",
+          "F(s) = 1/s",
+          "F(s) = s"
+        ],
+        "correctAnswer": 2,
+        "explanation": "L{1} = ∫₀^∞ e^(-st) dt = [-1/s · e^(-st)]₀^∞ = 1/s for s > 0."
+      },
+      {
+        "id": "math302-final-q2",
+        "type": "multiple_choice",
+        "prompt": "What is L{e^(at)}?",
+        "options": [
+          "a/(s - a)",
+          "1/(s + a) for s > -a",
+          "e^a/s",
+          "1/(s - a) for s > a"
+        ],
+        "correctAnswer": 3,
+        "explanation": "L{e^(at)} = ∫₀^∞ e^(at)e^(-st) dt = ∫₀^∞ e^(-(s-a)t) dt = 1/(s - a) for s > a."
+      },
+      {
+        "id": "math302-final-q3",
+        "type": "multiple_choice",
+        "prompt": "The Laplace transform of sin(ωt) is:",
+        "options": [
+          "s/(s² + ω²)",
+          "1/(s² + ω²)",
+          "ω/(s² - ω²)",
+          "ω/(s² + ω²)"
+        ],
+        "correctAnswer": 3,
+        "explanation": "L{sin(ωt)} = ω/(s² + ω²), which can be derived using integration by parts or from the definition."
+      },
+      {
+        "id": "math302-final-q4",
+        "type": "multiple_choice",
+        "prompt": "What is L{cos(ωt)}?",
+        "options": [
+          "s/(s - ω)",
+          "ω/(s² + ω²)",
+          "1/(s² + ω²)",
+          "s/(s² + ω²)"
+        ],
+        "correctAnswer": 3,
+        "explanation": "L{cos(ωt)} = s/(s² + ω²), complementing the Laplace transform of sin(ωt)."
+      },
+      {
+        "id": "math302-final-q5",
+        "type": "multiple_choice",
+        "prompt": "The first shifting theorem states L{e^(at)f(t)} equals:",
+        "options": [
+          "F(s + a)",
+          "e^a F(s)",
+          "F(s)/a",
+          "F(s - a)"
+        ],
+        "correctAnswer": 3,
+        "explanation": "The first shifting theorem: L{e^(at)f(t)} = F(s - a), where F(s) = L{f(t)}. This shifts the transform in the s-domain."
+      },
+      {
+        "id": "math302-final-q6",
+        "type": "multiple_choice",
+        "prompt": "What is L{y'}?",
+        "options": [
+          "Y'(s)",
+          "s²Y(s) - y(0)",
+          "sY(s) - y(0)",
+          "sY(s) + y(0)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The Laplace transform of the first derivative is L{y'} = sY(s) - y(0), where Y(s) = L{y}."
+      },
+      {
+        "id": "math302-final-q7",
+        "type": "multiple_choice",
+        "prompt": "What is L{y''}?",
+        "options": [
+          "sY(s) - y(0)",
+          "s²Y(s) - sy(0) - y'(0)",
+          "s²Y(s) + sy(0) + y'(0)",
+          "s²Y(s) - y(0) - y'(0)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "L{y''} = s²Y(s) - sy(0) - y'(0), which incorporates both initial conditions y(0) and y'(0)."
+      },
+      {
+        "id": "math302-final-q8",
+        "type": "multiple_choice",
+        "prompt": "To solve y'' + 4y = 0 with y(0) = 1, y'(0) = 0 using Laplace transforms, we get:",
+        "options": [
+          "Y(s) = 4/(s² + 4)",
+          "Y(s) = 1/(s² + 4)",
+          "Y(s) = 2/(s² + 4)",
+          "Y(s) = s/(s² + 4)"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Taking Laplace: s²Y - s + 4Y = 0. So Y(s² + 4) = s, giving Y = s/(s² + 4), which transforms back to y = cos(2t)."
+      },
+      {
+        "id": "math302-final-q9",
+        "type": "multiple_choice",
+        "prompt": "The unit step function u(t - a) has Laplace transform:",
+        "options": [
+          "e^(-as)/s",
+          "1/(s - a)",
+          "e^(as)/s",
+          "a/s"
+        ],
+        "correctAnswer": 0,
+        "explanation": "L{u(t - a)} = e^(-as)/s, where u(t - a) is 0 for t < a and 1 for t ≥ a. This is the second shifting theorem."
+      },
+      {
+        "id": "math302-final-q10",
+        "type": "multiple_choice",
+        "prompt": "The inverse Laplace transform of 1/(s - 3) is:",
+        "options": [
+          "e^(3t)",
+          "e^(-3t)",
+          "1/3",
+          "t·e^(3t)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "L⁻¹{1/(s - a)} = e^(at). Here a = 3, so L⁻¹{1/(s - 3)} = e^(3t)."
+      },
+      {
+        "id": "math302-final-q11",
+        "type": "multiple_choice",
+        "prompt": "The convolution of f and g is defined as:",
+        "options": [
+          "∫₀^∞ f(τ)g(τ) dτ",
+          "(f * g)(t) = f(t)·g(t)",
+          "(f * g)(t) = ∫₀^t f(τ)g(t - τ) dτ",
+          "(f * g)(t) = f(t) + g(t)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The convolution is (f * g)(t) = ∫₀^t f(τ)g(t - τ) dτ. Note: both forms ∫₀^t f(τ)g(t - τ) dτ and ∫₀^t f(t - τ)g(τ) dτ are equivalent."
+      },
+      {
+        "id": "math302-final-q12",
+        "type": "multiple_choice",
+        "prompt": "The convolution theorem states L{f * g} equals:",
+        "options": [
+          "F(s)/G(s)",
+          "∫F(s)G(s) ds",
+          "F(s)·G(s)",
+          "F(s) + G(s)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The convolution theorem: L{f * g} = F(s)·G(s), where F(s) = L{f} and G(s) = L{g}. Convolution in time domain = multiplication in s-domain."
+      },
+      {
+        "id": "math302-final-q13",
+        "type": "multiple_choice",
+        "prompt": "A power series solution has the form:",
+        "options": [
+          "y = Σ aₙ sin(nx)",
+          "y = Σ aₙe^(nx)",
+          "y = Σ aₙ(x - x₀)ⁿ",
+          "y = Σ aₙ/n!"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A power series solution is y = Σ aₙ(x - x₀)ⁿ, centered at x₀. The coefficients aₙ are determined by substituting into the DE."
+      },
+      {
+        "id": "math302-final-q14",
+        "type": "multiple_choice",
+        "prompt": "An ordinary point x₀ of a DE y'' + P(x)y' + Q(x)y = 0 is one where:",
+        "options": [
+          "P(x) or Q(x) has a singularity at x₀",
+          "P(x₀) = 0",
+          "Both P(x) and Q(x) are analytic at x₀",
+          "Q(x₀) = 0"
+        ],
+        "correctAnswer": 2,
+        "explanation": "An ordinary point is where both P(x) and Q(x) are analytic (have convergent power series). Otherwise, x₀ is a singular point."
+      },
+      {
+        "id": "math302-final-q15",
+        "type": "multiple_choice",
+        "prompt": "A regular singular point requires:",
+        "options": [
+          "P(x) and Q(x) both have poles at x₀",
+          "P(x) is analytic but Q(x) is not",
+          "The DE cannot be solved near x₀",
+          "(x - x₀)P(x) and (x - x₀)²Q(x) are analytic at x₀"
+        ],
+        "correctAnswer": 3,
+        "explanation": "A singular point x₀ is regular if (x - x₀)P(x) and (x - x₀)²Q(x) are both analytic at x₀. Otherwise, it is irregular."
+      },
+      {
+        "id": "math302-final-q16",
+        "type": "multiple_choice",
+        "prompt": "The Frobenius method assumes a solution of the form:",
+        "options": [
+          "y = Σ aₙx^(n+r)",
+          "y = x^r·e^x",
+          "y = (x - x₀)^r Σ aₙ(x - x₀)ⁿ",
+          "y = e^r Σ aₙx^n"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The Frobenius method uses y = (x - x₀)^r Σ aₙ(x - x₀)ⁿ where r is found from the indicial equation and may not be an integer."
+      },
+      {
+        "id": "math302-final-q17",
+        "type": "multiple_choice",
+        "prompt": "The indicial equation is obtained by:",
+        "options": [
+          "Finding the coefficient of the lowest power of x in the series",
+          "Differentiating the DE twice",
+          "Taking the Laplace transform",
+          "Setting the leading coefficient equal to zero"
+        ],
+        "correctAnswer": 0,
+        "explanation": "After substituting the Frobenius series, the indicial equation comes from the coefficient of the lowest power of (x - x₀), determining possible values of r."
+      },
+      {
+        "id": "math302-final-q18",
+        "type": "multiple_choice",
+        "prompt": "If the indicial equation has roots r₁ and r₂ with r₁ - r₂ = integer, the solutions:",
+        "options": [
+          "Are always two independent power series",
+          "May involve logarithmic terms",
+          "Are always identical",
+          "Cannot be found by Frobenius method"
+        ],
+        "correctAnswer": 1,
+        "explanation": "When r₁ - r₂ is an integer, the second solution may involve logarithmic terms: y₂ = y₁ ln(x) + power series."
+      },
+      {
+        "id": "math302-final-q19",
+        "type": "multiple_choice",
+        "prompt": "Bessel's equation of order ν is:",
+        "options": [
+          "x²y'' + xy' - (x² + ν²)y = 0",
+          "y'' + xy' + ν²y = 0",
+          "x²y'' - xy' + (x² - ν²)y = 0",
+          "x²y'' + xy' + (x² - ν²)y = 0"
+        ],
+        "correctAnswer": 3,
+        "explanation": "The standard form of Bessel's equation is x²y'' + xy' + (x² - ν²)y = 0, where ν is the order."
+      },
+      {
+        "id": "math302-final-q20",
+        "type": "multiple_choice",
+        "prompt": "The general solution to Bessel's equation of order ν (ν not an integer) is:",
+        "options": [
+          "y = C₁Jᵥ(x) only",
+          "y = C₁Jᵥ(x) + C₂Yᵥ(x)",
+          "y = C₁Jᵥ(x) + C₂J₋ᵥ(x)",
+          "y = C₁Jᵥ(x) + C₂Iᵥ(x)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "When ν is not an integer, Jᵥ(x) and J₋ᵥ(x) are linearly independent, giving y = C₁Jᵥ(x) + C₂J₋ᵥ(x)."
+      },
+      {
+        "id": "math302-final-q21",
+        "type": "multiple_choice",
+        "prompt": "Bessel functions of the first kind Jᵥ(x) behave near x = 0 as:",
+        "options": [
+          "Jᵥ(x) ∼ e^x for small x",
+          "Jᵥ(x) ∼ ln(x) for small x",
+          "Jᵥ(x) ∼ x^ν for small x",
+          "Jᵥ(x) ∼ 1/x^ν for small x"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Near x = 0, Jᵥ(x) ∼ (x/2)^ν / Γ(ν + 1), so Jᵥ(x) behaves like x^ν for small x."
+      },
+      {
+        "id": "math302-final-q22",
+        "type": "multiple_choice",
+        "prompt": "The Bessel function of the second kind Yᵥ(x) (also called Neumann function):",
+        "options": [
+          "Is only defined for integer ν",
+          "Is singular at x = 0",
+          "Equals Jᵥ(x)",
+          "Is regular at x = 0"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Yᵥ(x) is singular (unbounded) at x = 0, typically behaving like ln(x) or 1/x^ν near the origin."
+      },
+      {
+        "id": "math302-final-q23",
+        "type": "multiple_choice",
+        "prompt": "The logistic equation for population growth is:",
+        "options": [
+          "dP/dt = rP",
+          "dP/dt = r(K - P)",
+          "dP/dt = rP + K",
+          "dP/dt = rP(1 - P/K)"
+        ],
+        "correctAnswer": 3,
+        "explanation": "The logistic equation is dP/dt = rP(1 - P/K), where r is growth rate and K is carrying capacity. Growth slows as P approaches K."
+      },
+      {
+        "id": "math302-final-q24",
+        "type": "multiple_choice",
+        "prompt": "In the logistic model dP/dt = rP(1 - P/K), the carrying capacity is:",
+        "options": [
+          "r/K",
+          "K",
+          "r",
+          "rK"
+        ],
+        "correctAnswer": 1,
+        "explanation": "K is the carrying capacity, the maximum sustainable population. As P → K, dP/dt → 0."
+      },
+      {
+        "id": "math302-final-q25",
+        "type": "multiple_choice",
+        "prompt": "The simple exponential growth model dP/dt = rP has solution:",
+        "options": [
+          "P(t) = K(1 - e^(-rt))",
+          "P(t) = P₀(1 + rt)",
+          "P(t) = P₀e^(rt)",
+          "P(t) = P₀/(1 + e^(-rt))"
+        ],
+        "correctAnswer": 2,
+        "explanation": "The exponential model dP/dt = rP has solution P(t) = P₀e^(rt), showing unlimited exponential growth."
+      },
+      {
+        "id": "math302-final-q26",
+        "type": "multiple_choice",
+        "prompt": "For a series RLC circuit, the DE for charge Q is:",
+        "options": [
+          "L(d²Q/dt²) + R(dQ/dt) + CQ = E(t)",
+          "LQ + R(dQ/dt) + Q/C = E(t)",
+          "L(d²Q/dt²) + R(dQ/dt) + Q/C = E(t)",
+          "L(dQ/dt) + RQ + Q/C = E(t)"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Kirchhoff's voltage law gives L(d²Q/dt²) + R(dQ/dt) + Q/C = E(t), where L is inductance, R is resistance, C is capacitance, E(t) is voltage."
+      },
+      {
+        "id": "math302-final-q27",
+        "type": "multiple_choice",
+        "prompt": "In an RLC circuit, the current I is related to charge Q by:",
+        "options": [
+          "I = dQ/dt",
+          "I = d²Q/dt²",
+          "I = ∫Q dt",
+          "I = Q"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Current is the rate of change of charge: I = dQ/dt."
+      },
+      {
+        "id": "math302-final-q28",
+        "type": "multiple_choice",
+        "prompt": "An LC circuit (R = 0) with no external voltage exhibits:",
+        "options": [
+          "Constant charge",
+          "Exponential decay",
+          "Simple harmonic oscillation",
+          "Exponential growth"
+        ],
+        "correctAnswer": 2,
+        "explanation": "With R = 0 and E = 0, the equation becomes L(d²Q/dt²) + Q/C = 0, giving oscillatory solutions (simple harmonic motion)."
+      },
+      {
+        "id": "math302-final-q29",
+        "type": "multiple_choice",
+        "prompt": "Overdamping in an RLC circuit occurs when:",
+        "options": [
+          "R² < 4L/C",
+          "R² = 4L/C",
+          "R = 0",
+          "R² > 4L/C"
+        ],
+        "correctAnswer": 3,
+        "explanation": "The characteristic equation gives distinct real roots (overdamping) when R² > 4L/C, causing the circuit to return to equilibrium without oscillating."
+      },
+      {
+        "id": "math302-final-q30",
+        "type": "multiple_choice",
+        "prompt": "Critical damping in an RLC circuit occurs when:",
+        "options": [
+          "R = L = C",
+          "R² = 4L/C",
+          "R² > 4L/C",
+          "R² < 4L/C"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Critical damping occurs when R² = 4L/C, giving a repeated real root and the fastest return to equilibrium without oscillation."
+      },
+      {
+        "id": "math302-final-q31",
+        "type": "multiple_choice",
+        "prompt": "Euler's method for solving dy/dx = f(x, y) uses the approximation:",
+        "options": [
+          "yₙ₊₁ = yₙ + h·f(xₙ, yₙ)",
+          "yₙ₊₁ = yₙ + h²·f(xₙ, yₙ)",
+          "yₙ₊₁ = yₙ + h·f(xₙ₊₁, yₙ₊₁)",
+          "yₙ₊₁ = yₙ·f(xₙ, yₙ)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Euler's method: yₙ₊₁ = yₙ + h·f(xₙ, yₙ), where h is step size. This approximates the solution using the tangent line."
+      },
+      {
+        "id": "math302-final-q32",
+        "type": "multiple_choice",
+        "prompt": "The improved Euler method (Heun's method) is:",
+        "options": [
+          "The same as standard Euler method",
+          "Only applicable to linear DEs",
+          "A fourth-order method",
+          "A second-order Runge-Kutta method"
+        ],
+        "correctAnswer": 3,
+        "explanation": "The improved Euler (Heun's) method is a second-order Runge-Kutta method, using a predictor-corrector approach for better accuracy."
+      },
+      {
+        "id": "math302-final-q33",
+        "type": "multiple_choice",
+        "prompt": "The classical fourth-order Runge-Kutta method (RK4) uses how many evaluations of f per step?",
+        "options": [
+          "8",
+          "1",
+          "4",
+          "2"
+        ],
+        "correctAnswer": 2,
+        "explanation": "RK4 uses four evaluations of f (denoted k₁, k₂, k₃, k₄) per step to achieve fourth-order accuracy."
+      },
+      {
+        "id": "math302-final-q34",
+        "type": "multiple_choice",
+        "prompt": "The local truncation error of Euler's method is:",
+        "options": [
+          "O(h²)",
+          "O(h)",
+          "O(h⁴)",
+          "O(h³)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Euler's method has local truncation error O(h²) and global error O(h), where h is the step size."
+      },
+      {
+        "id": "math302-final-q35",
+        "type": "multiple_choice",
+        "prompt": "Compared to Euler's method, RK4 is:",
+        "options": [
+          "Less accurate but faster",
+          "Only applicable to second-order DEs",
+          "More accurate but requires more computation per step",
+          "Equally accurate with same computational cost"
+        ],
+        "correctAnswer": 2,
+        "explanation": "RK4 has O(h⁴) local error vs. O(h²) for Euler, but requires 4 function evaluations per step instead of 1."
+      },
+      {
+        "id": "math302-final-q36",
+        "type": "multiple_choice",
+        "prompt": "For the DE y'' + p(x)y' + q(x)y = 0, if y₁ is a known solution, the second solution can be found using:",
+        "options": [
+          "Power series only",
+          "Reduction of order: y₂ = v(x)y₁",
+          "Separation of variables",
+          "Laplace transforms"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Reduction of order assumes y₂ = v(x)y₁, substitutes into the DE, and solves for v(x) to find the second linearly independent solution."
+      },
+      {
+        "id": "math302-final-q37",
+        "type": "multiple_choice",
+        "prompt": "The Dirac delta function δ(t - a) satisfies:",
+        "options": [
+          "δ(t - a) = 1 for all t",
+          "∫₀^∞ δ(t - a)f(t) dt = f(a) for a > 0",
+          "δ(t - a) = 0 for all t",
+          "∫₀^∞ δ(t - a) dt = 0"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The Dirac delta has the sifting property: ∫₀^∞ δ(t - a)f(t) dt = f(a). Its Laplace transform is L{δ(t - a)} = e^(-as)."
+      },
+      {
+        "id": "math302-final-q38",
+        "type": "multiple_choice",
+        "prompt": "A predator-prey model (Lotka-Volterra) is an example of:",
+        "options": [
+          "A separable equation",
+          "A system of nonlinear first-order DEs",
+          "An exact equation",
+          "A single second-order linear DE"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The Lotka-Volterra equations form a system of two coupled nonlinear first-order DEs modeling predator and prey populations."
+      },
+      {
+        "id": "math302-final-q39",
+        "type": "multiple_choice",
+        "prompt": "The method of Frobenius is used when:",
+        "options": [
+          "The DE has a regular singular point",
+          "The DE is first-order",
+          "The DE has constant coefficients",
+          "The DE is linear with ordinary points everywhere"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Frobenius method is specifically designed for DEs with regular singular points, where standard power series may fail."
+      },
+      {
+        "id": "math302-final-q40",
+        "type": "multiple_choice",
+        "prompt": "The Laplace transform L{t^n} equals:",
+        "options": [
+          "1/s^n",
+          "n!/s^(n+1)",
+          "s^n/n!",
+          "n/s^n"
+        ],
+        "correctAnswer": 1,
+        "explanation": "L{t^n} = n!/s^(n+1) for n = 0, 1, 2, ... This can be derived by repeated integration by parts or from the gamma function."
+      },
+      {
+        "id": "math302-final-q41",
+        "type": "multiple_choice",
+        "prompt": "For a stable node in a phase portrait, the eigenvalues must be:",
+        "options": [
+          "Real and both negative",
+          "Pure imaginary",
+          "Real and both positive",
+          "Complex with positive real part"
+        ],
+        "correctAnswer": 0,
+        "explanation": "A stable node occurs when both eigenvalues are real and negative, causing all trajectories to approach the equilibrium point."
+      },
+      {
+        "id": "math302-final-q42",
+        "type": "multiple_choice",
+        "prompt": "A center (neutrally stable) occurs when eigenvalues are:",
+        "options": [
+          "Pure imaginary (λ = ±bi)",
+          "Real and negative",
+          "Complex with nonzero real part",
+          "Real and positive"
+        ],
+        "correctAnswer": 0,
+        "explanation": "A center occurs with purely imaginary eigenvalues λ = ±bi, creating closed elliptical trajectories around the equilibrium (neutrally stable)."
+      }
+    ]
+  }
+]

@@ -1,0 +1,45 @@
+id: math204-topic-4
+number: 4
+title: Applications of Integration
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math204
+  - math.math204.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-volumes-disk-washer.md
+  - content/topic-4/02-volumes-cylindrical-shells.md
+  - content/topic-4/03-arc-length.md
+  - content/topic-4/04-surface-area-revolution.md
+  - content/topic-4/05-work-applications.md
+  - content/topic-4/06-hydrostatic-force.md
+  - content/topic-4/07-center-of-mass.md
+activities:
+  quizzes:
+    - math204-quiz-4a
+    - math204-quiz-4b
+    - math204-quiz-4c
+  exercises:
+    - math204-t4-drill-1
+    - math204-t4-drill-2
+    - math204-t4-drill-3
+    - math204-t4-drill-4
+    - math204-t4-ex01
+    - math204-t4-ex02
+    - math204-t4-ex03
+    - math204-t4-ex04
+    - math204-t4-ex05
+    - math204-t4-ex06
+    - math204-t4-ex07
+    - math204-t4-ex08
+    - math204-t4-ex09
+    - math204-t4-ex10
+    - math204-t4-ex11
+    - math204-t4-ex12
+    - math204-t4-ex13
+    - math204-t4-ex14
+    - math204-t4-ex15
+    - math204-t4-ex16
+  decks: []

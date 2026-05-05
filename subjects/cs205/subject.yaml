@@ -1,0 +1,39 @@
+id: cs205
+code: CS205
+title: Database Systems
+category: cs
+level: intermediate
+year: 2
+semester: 2
+estimatedHours: 110
+version: 1
+description: Comprehensive introduction to database management systems with focus on the relational model. This course covers SQL, database design, normalization, transactions, indexing, and query optimization. Students learn to design, implement, and query relational databases effectively.
+prerequisites:
+  subjects:
+    - cs104
+  concepts: []
+learningObjectives:
+  - Design relational database schemas using ER diagrams
+  - Write complex SQL queries including joins, subqueries, and aggregations
+  - Apply normalization theory to eliminate redundancy and anomalies
+  - Understand and implement ACID properties and transaction management
+  - Design indexes to optimize query performance
+  - Implement database constraints and triggers
+  - Analyze query execution plans and optimize database performance
+conceptTags:
+  - cs.cs205
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - cs205-exam-midterm
+  - cs205-exam-final
+projectIds:
+  - cs205-project-1
+  - cs205-project-2
+  - cs205-project-3

@@ -1,0 +1,41 @@
+id: cs403-topic-2
+number: 2
+title: Approximation Algorithms
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs403
+  - cs.cs403.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-approximation-intro.md
+  - content/topic-2/02-vertex-cover.md
+  - content/topic-2/03-set-cover.md
+  - content/topic-2/04-tsp-approximation.md
+  - content/topic-2/05-knapsack-fptas.md
+  - content/topic-2/06-scheduling.md
+  - content/topic-2/07-facility-location.md
+activities:
+  quizzes:
+    - cs403-quiz-2-1
+    - cs403-quiz-2-2
+    - cs403-quiz-2-3
+  exercises:
+    - cs403-t2-ex01
+    - cs403-t2-ex02
+    - cs403-t2-ex03
+    - cs403-t2-ex04
+    - cs403-t2-ex05
+    - cs403-t2-ex06
+    - cs403-t2-ex07
+    - cs403-t2-ex08
+    - cs403-t2-ex09
+    - cs403-t2-ex10
+    - cs403-t2-ex11
+    - cs403-t2-ex12
+    - cs403-t2-ex13
+    - cs403-t2-ex14
+    - cs403-t2-ex15
+    - cs403-t2-ex16
+  decks: []

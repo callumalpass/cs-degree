@@ -1,0 +1,41 @@
+id: math202-topic-3
+number: 3
+title: Probability Distributions
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math202
+  - math.math202.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-bernoulli-binomial.md
+  - content/topic-3/02-poisson-distribution.md
+  - content/topic-3/03-geometric-negative-binomial.md
+  - content/topic-3/04-uniform-distribution.md
+  - content/topic-3/05-normal-distribution.md
+  - content/topic-3/06-exponential-gamma.md
+  - content/topic-3/07-central-limit-theorem.md
+activities:
+  quizzes:
+    - math202-quiz-3a
+    - math202-quiz-3b
+    - math202-quiz-3c
+  exercises:
+    - math202-t3-ex01
+    - math202-t3-ex02
+    - math202-t3-ex03
+    - math202-t3-ex04
+    - math202-t3-ex05
+    - math202-t3-ex06
+    - math202-t3-ex07
+    - math202-t3-ex08
+    - math202-t3-ex09
+    - math202-t3-ex10
+    - math202-t3-ex11
+    - math202-t3-ex12
+    - math202-t3-ex13
+    - math202-t3-ex14
+    - math202-t3-ex15
+    - math202-t3-ex16
+  decks: []

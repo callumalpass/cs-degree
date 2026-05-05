@@ -1,0 +1,41 @@
+id: math404-topic-4
+number: 4
+title: Convex Sets and Functions
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math404
+  - math.math404.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-convex-sets.md
+  - content/topic-4/02-convex-combinations.md
+  - content/topic-4/03-convex-functions.md
+  - content/topic-4/04-operations-preserving.md
+  - content/topic-4/05-conjugate-functions.md
+  - content/topic-4/06-sublevel-sets.md
+  - content/topic-4/07-separation-theorems.md
+activities:
+  quizzes:
+    - math404-quiz-4a
+    - math404-quiz-4b
+    - math404-quiz-4c
+  exercises:
+    - math404-t4-ex01
+    - math404-t4-ex02
+    - math404-t4-ex03
+    - math404-t4-ex04
+    - math404-t4-ex05
+    - math404-t4-ex06
+    - math404-t4-ex07
+    - math404-t4-ex08
+    - math404-t4-ex09
+    - math404-t4-ex10
+    - math404-t4-ex11
+    - math404-t4-ex12
+    - math404-t4-ex13
+    - math404-t4-ex14
+    - math404-t4-ex15
+    - math404-t4-ex16
+  decks: []

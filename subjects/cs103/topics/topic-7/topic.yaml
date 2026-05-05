@@ -1,0 +1,41 @@
+id: cs103-topic-7
+number: 7
+title: Design Principles and Testing
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs103
+  - cs.cs103.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-introduction.md
+  - content/topic-7/02-composition-over-inheritance.md
+  - content/topic-7/03-solid-principles.md
+  - content/topic-7/04-dependency-injection.md
+  - content/topic-7/05-unit-testing.md
+  - content/topic-7/06-mocks-and-fakes.md
+  - content/topic-7/07-refactoring.md
+activities:
+  quizzes:
+    - cs103-quiz-7a
+    - cs103-quiz-7b
+    - cs103-quiz-7c
+  exercises:
+    - cs103-ex-7
+    - cs103-t7-ex02
+    - cs103-t7-ex03
+    - cs103-t7-ex04
+    - cs103-t7-ex05
+    - cs103-t7-ex06
+    - cs103-t7-ex07
+    - cs103-t7-ex08
+    - cs103-t7-ex09
+    - cs103-t7-ex10
+    - cs103-t7-ex11
+    - cs103-t7-ex12
+    - cs103-t7-ex13
+    - cs103-t7-ex14
+    - cs103-t7-drill-1
+    - cs103-t7-drill-2
+  decks: []

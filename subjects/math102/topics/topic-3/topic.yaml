@@ -1,0 +1,41 @@
+id: math102-topic-3
+number: 3
+title: Graph Theory Basics
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math102
+  - math.math102.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-graph-definitions.md
+  - content/topic-3/02-graph-representations.md
+  - content/topic-3/03-paths-cycles.md
+  - content/topic-3/04-trees-forests.md
+  - content/topic-3/05-planar-coloring.md
+  - content/topic-3/06-special-graphs.md
+  - content/topic-3/07-graph-problems.md
+activities:
+  quizzes:
+    - math102-q3
+    - math102-q3b
+    - math102-q3c
+  exercises:
+    - math102-e3
+    - math102-t3-ex02
+    - math102-t3-ex03
+    - math102-t3-ex04
+    - math102-t3-ex05
+    - math102-t3-ex06
+    - math102-t3-ex07
+    - math102-t3-ex08
+    - math102-t3-ex09
+    - math102-t3-ex10
+    - math102-t3-ex11
+    - math102-t3-ex12
+    - math102-t3-ex13
+    - math102-t3-ex14
+    - math102-t3-ex15
+    - math102-t3-ex16
+  decks: []

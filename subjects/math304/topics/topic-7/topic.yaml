@@ -1,0 +1,41 @@
+id: math304-topic-7
+number: 7
+title: Applications to Cryptography
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math304
+  - math.math304.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-modular-arithmetic.md
+  - content/topic-7/02-euler-fermat.md
+  - content/topic-7/03-rsa-algorithm.md
+  - content/topic-7/04-diffie-hellman.md
+  - content/topic-7/05-elliptic-curves.md
+  - content/topic-7/06-error-correcting.md
+  - content/topic-7/07-finite-fields.md
+activities:
+  quizzes:
+    - math304-quiz-7-1
+    - math304-quiz-7-2
+    - math304-quiz-7-3
+  exercises:
+    - math304-t7-ex01
+    - math304-t7-ex02
+    - math304-t7-ex03
+    - math304-t7-ex04
+    - math304-t7-ex05
+    - math304-t7-ex06
+    - math304-t7-ex07
+    - math304-t7-ex08
+    - math304-t7-ex09
+    - math304-t7-ex10
+    - math304-t7-ex11
+    - math304-t7-ex12
+    - math304-t7-ex13
+    - math304-t7-ex14
+    - math304-t7-ex15
+    - math304-t7-ex16
+  decks: []

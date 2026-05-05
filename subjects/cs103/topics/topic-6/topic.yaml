@@ -1,0 +1,41 @@
+id: cs103-topic-6
+number: 6
+title: Abstraction and Interfaces
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs103
+  - cs.cs103.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-introduction.md
+  - content/topic-6/02-design-by-contract.md
+  - content/topic-6/03-abstract-base-classes.md
+  - content/topic-6/04-template-method.md
+  - content/topic-6/05-protocols.md
+  - content/topic-6/06-interface-design.md
+  - content/topic-6/07-abc-vs-protocol.md
+activities:
+  quizzes:
+    - cs103-quiz-6a
+    - cs103-quiz-6b
+    - cs103-quiz-6c
+  exercises:
+    - cs103-ex-6
+    - cs103-t6-ex02
+    - cs103-t6-ex03
+    - cs103-t6-ex04
+    - cs103-t6-ex05
+    - cs103-t6-ex06
+    - cs103-t6-ex07
+    - cs103-t6-ex08
+    - cs103-t6-ex09
+    - cs103-t6-ex10
+    - cs103-t6-ex11
+    - cs103-t6-ex12
+    - cs103-t6-ex13
+    - cs103-t6-ex14
+    - cs103-t6-drill-1
+    - cs103-t6-drill-2
+  decks: []

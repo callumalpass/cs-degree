@@ -1,0 +1,41 @@
+id: cs402-topic-3
+number: 3
+title: Classification Algorithms
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs402
+  - cs.cs402.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-decision-trees.md
+  - content/topic-3/02-random-forests.md
+  - content/topic-3/03-gradient-boosting.md
+  - content/topic-3/04-svm.md
+  - content/topic-3/05-knn.md
+  - content/topic-3/06-naive-bayes.md
+  - content/topic-3/07-ensemble-methods.md
+activities:
+  quizzes:
+    - cs402-quiz-3-1
+    - cs402-quiz-3-2
+    - cs402-quiz-3-3
+  exercises:
+    - cs402-t3-ex01
+    - cs402-t3-ex02
+    - cs402-t3-ex03
+    - cs402-t3-ex04
+    - cs402-t3-ex05
+    - cs402-t3-ex06
+    - cs402-t3-ex07
+    - cs402-t3-ex08
+    - cs402-t3-ex09
+    - cs402-t3-ex10
+    - cs402-t3-ex11
+    - cs402-t3-ex12
+    - cs402-t3-ex13
+    - cs402-t3-ex14
+    - cs402-t3-ex15
+    - cs402-t3-ex16
+  decks: []

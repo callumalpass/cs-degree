@@ -1,0 +1,41 @@
+id: cs203-topic-6
+number: 6
+title: Decidability and Computability
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs203
+  - cs.cs203.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-decidable-languages.md
+  - content/topic-6/02-recognizable-languages.md
+  - content/topic-6/03-diagonalization.md
+  - content/topic-6/04-halting-problem.md
+  - content/topic-6/05-reductions.md
+  - content/topic-6/06-rices-theorem.md
+  - content/topic-6/07-decidability-automata.md
+activities:
+  quizzes:
+    - cs203-topic-6-quiz-1
+    - cs203-topic-6-quiz-2
+    - cs203-topic-6-quiz-3
+  exercises:
+    - cs203-t6-ex1
+    - cs203-t6-ex2
+    - cs203-t6-ex3
+    - cs203-t6-ex4
+    - cs203-t6-ex5
+    - cs203-t6-ex6
+    - cs203-t6-ex7
+    - cs203-t6-ex8
+    - cs203-t6-ex9
+    - cs203-t6-ex10
+    - cs203-t6-ex11
+    - cs203-t6-ex12
+    - cs203-t6-ex13
+    - cs203-t6-ex14
+    - cs203-t6-ex15
+    - cs203-t6-ex16
+  decks: []

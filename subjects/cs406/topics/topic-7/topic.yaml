@@ -1,0 +1,41 @@
+id: cs406-topic-7
+number: 7
+title: Probabilistic Reasoning
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs406
+  - cs.cs406.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-probability-basics.md
+  - content/topic-7/02-bayesian-networks.md
+  - content/topic-7/03-exact-inference.md
+  - content/topic-7/04-approximate-inference.md
+  - content/topic-7/05-hidden-markov-models.md
+  - content/topic-7/06-kalman-filters.md
+  - content/topic-7/07-probabilistic-applications.md
+activities:
+  quizzes:
+    - cs406-quiz-7a
+    - cs406-quiz-7b
+    - cs406-quiz-7c
+  exercises:
+    - cs406-t7-ex01
+    - cs406-t7-ex02
+    - cs406-t7-ex03
+    - cs406-t7-ex04
+    - cs406-t7-ex05
+    - cs406-t7-ex06
+    - cs406-t7-ex07
+    - cs406-t7-ex08
+    - cs406-t7-ex09
+    - cs406-t7-ex10
+    - cs406-t7-ex11
+    - cs406-t7-ex12
+    - cs406-t7-ex13
+    - cs406-t7-ex14
+    - cs406-t7-ex15
+    - cs406-t7-ex16
+  decks: []

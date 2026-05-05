@@ -1,0 +1,41 @@
+id: math304-topic-3
+number: 3
+title: Permutation Groups
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math304
+  - math.math304.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-permutations-intro.md
+  - content/topic-3/02-symmetric-group.md
+  - content/topic-3/03-cycle-notation.md
+  - content/topic-3/04-even-odd-permutations.md
+  - content/topic-3/05-alternating-group.md
+  - content/topic-3/06-dihedral-groups.md
+  - content/topic-3/07-cayley-theorem.md
+activities:
+  quizzes:
+    - math304-quiz-3-1
+    - math304-quiz-3-2
+    - math304-quiz-3-3
+  exercises:
+    - math304-t3-ex01
+    - math304-t3-ex02
+    - math304-t3-ex03
+    - math304-t3-ex04
+    - math304-t3-ex05
+    - math304-t3-ex06
+    - math304-t3-ex07
+    - math304-t3-ex08
+    - math304-t3-ex09
+    - math304-t3-ex10
+    - math304-t3-ex11
+    - math304-t3-ex12
+    - math304-t3-ex13
+    - math304-t3-ex14
+    - math304-t3-ex15
+    - math304-t3-ex16
+  decks: []

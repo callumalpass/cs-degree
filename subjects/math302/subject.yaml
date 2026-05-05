@@ -1,0 +1,36 @@
+id: math302
+code: MATH302
+title: Ordinary Differential Equations
+category: math
+level: advanced
+year: 3
+semester: 1
+estimatedHours: 110
+version: 1
+description: Study of ordinary differential equations and their applications. This course covers first-order equations, linear systems, series solutions, Laplace transforms, and numerical methods. Students learn to model dynamic systems and solve differential equations analytically and numerically.
+prerequisites:
+  subjects:
+    - math204
+  concepts: []
+learningObjectives:
+  - Solve first-order differential equations using separation of variables, integrating factors, and exact equations
+  - Analyze and solve second-order linear differential equations with constant coefficients
+  - Apply the method of undetermined coefficients and variation of parameters
+  - Solve systems of linear differential equations using eigenvalue methods
+  - Use Laplace transforms to solve initial value problems
+  - Apply power series methods to solve differential equations near ordinary points
+  - Model real-world phenomena including population dynamics, circuits, and mechanical systems
+conceptTags:
+  - math.math302
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - math302-midterm
+  - math302-final
+projectIds: []

@@ -1,0 +1,203 @@
+[
+  {
+    "id": "cs306-quiz-6-1",
+    "subjectId": "cs306",
+    "topicId": "cs306-topic-6",
+    "title": "Texture Basics",
+    "questions": [
+      {
+        "id": "cs306-q76",
+        "type": "multiple_choice",
+        "prompt": "What are texture coordinates typically called?",
+        "options": [
+          "ST coordinates",
+          "RGB coordinates",
+          "XY coordinates",
+          "UV coordinates"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Texture coordinates are commonly called UV coordinates (u, v), representing 2D positions in texture space, typically normalized to [0,1] range, distinct from spatial XYZ coordinates."
+      },
+      {
+        "id": "cs306-q77",
+        "type": "multiple_choice",
+        "prompt": "What is texture filtering used for?",
+        "options": [
+          "Compress texture data",
+          "Determine color when texture coordinates fall between pixels",
+          "Generate texture coordinates",
+          "Apply lighting to textures"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Texture filtering (magnification and minification) determines how to sample textures when UVs don't align with texel centers, using methods like nearest neighbor, bilinear, or trilinear filtering."
+      },
+      {
+        "id": "cs306-q78",
+        "type": "true_false",
+        "prompt": "Mipmapping uses a pyramid of progressively smaller texture versions to improve performance and quality.",
+        "correctAnswer": true,
+        "explanation": "Mipmaps are pre-filtered texture chains at different resolutions (each level half the size). They improve performance by reducing cache misses and quality by preventing aliasing when textures are viewed from far away."
+      },
+      {
+        "id": "cs306-q79",
+        "type": "multiple_choice",
+        "prompt": "What does bilinear filtering do?",
+        "options": [
+          "Interpolates between the four nearest texels",
+          "Uses the closest texel only",
+          "Blends two mipmap levels",
+          "Applies anisotropic sampling"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Bilinear filtering performs linear interpolation in both texture dimensions, blending the four nearest texels to produce smooth results when magnifying or minifying textures."
+      },
+      {
+        "id": "cs306-q80",
+        "type": "multiple_choice",
+        "prompt": "What wrapping mode repeats a texture infinitely?",
+        "options": [
+          "Repeat (or Wrap)",
+          "Clamp",
+          "Mirror",
+          "Border"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Repeat/Wrap mode tiles the texture by using the fractional part of UV coordinates, allowing textures to repeat seamlessly across surfaces, useful for patterns like brick walls or grass."
+      }
+    ]
+  },
+  {
+    "id": "cs306-quiz-6-2",
+    "subjectId": "cs306",
+    "topicId": "cs306-topic-6",
+    "title": "Filtering and Mapping",
+    "questions": [
+      {
+        "id": "cs306-q81",
+        "type": "multiple_choice",
+        "prompt": "What is trilinear filtering?",
+        "options": [
+          "Sampling three texels",
+          "Three-dimensional texture lookup",
+          "Filtering in three color channels",
+          "Bilinear filtering on two mipmap levels then blending between them"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Trilinear filtering performs bilinear filtering on the two nearest mipmap levels, then linearly interpolates between those results based on distance, eliminating visible mipmap transitions."
+      },
+      {
+        "id": "cs306-q82",
+        "type": "true_false",
+        "prompt": "Anisotropic filtering provides better quality for textures viewed at oblique angles.",
+        "correctAnswer": true,
+        "explanation": "Anisotropic filtering samples along the direction of maximum texture distortion rather than using square regions, dramatically improving quality for surfaces viewed at steep angles like roads receding into distance."
+      },
+      {
+        "id": "cs306-q83",
+        "type": "multiple_choice",
+        "prompt": "What is a normal map?",
+        "options": [
+          "Texture for transparency",
+          "Texture storing surface normal directions as RGB values",
+          "Texture storing height information",
+          "Texture for color mapping"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Normal maps encode surface normal vectors as RGB colors (R=X, G=Y, B=Z), allowing per-pixel lighting detail on low-polygon meshes by perturbing surface normals during shading."
+      },
+      {
+        "id": "cs306-q84",
+        "type": "multiple_choice",
+        "prompt": "What does the clamp wrapping mode do?",
+        "options": [
+          "Uses a specified border color",
+          "Repeats the texture",
+          "Mirrors the texture",
+          "Clamps UV coordinates to [0,1] range"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Clamp mode restricts UV coordinates to [0,1], extending edge pixels infinitely beyond the texture boundary. UVs outside this range sample the nearest edge texel."
+      },
+      {
+        "id": "cs306-q85",
+        "type": "multiple_choice",
+        "prompt": "What is displacement mapping?",
+        "options": [
+          "Changing surface colors",
+          "Filtering texture samples",
+          "Adjusting texture coordinates",
+          "Modifying vertex positions based on a texture"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Displacement mapping actually moves vertex positions based on a heightmap texture, creating real geometric detail. Unlike normal mapping, it changes the silhouette and can produce self-shadowing."
+      }
+    ]
+  },
+  {
+    "id": "cs306-quiz-6-3",
+    "subjectId": "cs306",
+    "topicId": "cs306-topic-6",
+    "title": "Advanced Texturing",
+    "questions": [
+      {
+        "id": "cs306-q86",
+        "type": "multiple_choice",
+        "prompt": "What is a cube map used for?",
+        "options": [
+          "Terrain height mapping",
+          "UI elements",
+          "Character skin textures",
+          "Environment mapping and reflections"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Cube maps consist of six square textures forming a cube around a point, used for environment mapping, reflections, and skyboxes. They're sampled using 3D direction vectors."
+      },
+      {
+        "id": "cs306-q87",
+        "type": "true_false",
+        "prompt": "Parallax mapping creates the illusion of depth without adding geometry.",
+        "correctAnswer": true,
+        "explanation": "Parallax mapping offsets texture coordinates based on view angle and a height map, creating the illusion of surface depth and parallax motion without modifying geometry, more convincing than normal mapping alone."
+      },
+      {
+        "id": "cs306-q88",
+        "type": "multiple_choice",
+        "prompt": "What is texture atlas used for?",
+        "options": [
+          "Filtering textures",
+          "Generating mipmaps",
+          "Compressing texture data",
+          "Combining multiple textures into a single large texture"
+        ],
+        "correctAnswer": 3,
+        "explanation": "A texture atlas packs multiple smaller textures into one large texture, reducing draw calls and texture binding overhead. Each sub-texture is accessed via specific UV coordinate ranges."
+      },
+      {
+        "id": "cs306-q89",
+        "type": "multiple_choice",
+        "prompt": "What does a specular map define?",
+        "options": [
+          "Texture coordinates",
+          "Light positions",
+          "Surface height variation",
+          "Per-pixel shininess or reflectivity"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Specular maps control the intensity and potentially color of specular highlights on a per-pixel basis, allowing different parts of a surface to have varying shininess (e.g., worn vs. polished metal)."
+      },
+      {
+        "id": "cs306-q90",
+        "type": "multiple_choice",
+        "prompt": "What is the primary advantage of texture compression?",
+        "options": [
+          "Faster texture creation",
+          "Simplified UV mapping",
+          "Better visual quality",
+          "Reduced memory usage and bandwidth"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Texture compression (like DXT/BC, ASTC) significantly reduces memory footprint and bandwidth usage, crucial for GPU performance. Modern formats can decompress on-the-fly with minimal quality loss."
+      }
+    ]
+  }
+]

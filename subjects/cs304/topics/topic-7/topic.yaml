@@ -1,0 +1,41 @@
+id: cs304-topic-7
+number: 7
+title: Runtime Systems
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs304
+  - cs.cs304.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-runtime-overview.md
+  - content/topic-7/02-memory-management.md
+  - content/topic-7/03-garbage-collection.md
+  - content/topic-7/04-exception-handling.md
+  - content/topic-7/05-virtual-machines.md
+  - content/topic-7/06-jit-compilation.md
+  - content/topic-7/07-linking-loading.md
+activities:
+  quizzes:
+    - cs304-t7-quiz-1
+    - cs304-t7-quiz-2
+    - cs304-t7-quiz-3
+  exercises:
+    - cs304-t7-ex01
+    - cs304-t7-ex02
+    - cs304-t7-ex03
+    - cs304-t7-ex04
+    - cs304-t7-ex05
+    - cs304-t7-ex06
+    - cs304-t7-ex07
+    - cs304-t7-ex08
+    - cs304-t7-ex09
+    - cs304-t7-ex10
+    - cs304-t7-ex11
+    - cs304-t7-ex12
+    - cs304-t7-ex13
+    - cs304-t7-ex14
+    - cs304-t7-ex15
+    - cs304-t7-ex16
+  decks: []

@@ -1,0 +1,38 @@
+id: cs403
+code: CS403
+title: Advanced Algorithms
+category: cs
+level: advanced
+year: 4
+semester: 1
+estimatedHours: 120
+version: 1
+description: Advanced topics in algorithm design and analysis. This course covers approximation algorithms, randomized algorithms, online algorithms, advanced dynamic programming, network flow, and computational geometry. Students learn sophisticated algorithmic techniques for hard problems.
+prerequisites:
+  subjects:
+    - cs201
+    - cs203
+  concepts: []
+learningObjectives:
+  - Design approximation algorithms with provable guarantees
+  - Apply randomized algorithms and analyze expected performance
+  - Implement online algorithms and understand competitive analysis
+  - Solve complex optimization problems using advanced dynamic programming
+  - Apply network flow algorithms to matching and optimization problems
+  - Implement computational geometry algorithms
+  - Prove algorithm correctness and analyze complexity for advanced algorithms
+conceptTags:
+  - cs.cs403
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - cs403-midterm
+  - cs403-final
+projectIds:
+  - cs403-project-1

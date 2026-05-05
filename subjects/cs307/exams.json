@@ -1,0 +1,1030 @@
+[
+  {
+    "id": "cs307-midterm",
+    "subjectId": "cs307",
+    "title": "CS307 Midterm Exam",
+    "questions": [
+      {
+        "id": "cs307-mid-q1",
+        "type": "multiple_choice",
+        "prompt": "Which component of the CIA triad ensures that data is not modified by unauthorized parties?",
+        "options": [
+          "Integrity",
+          "Confidentiality",
+          "Authentication",
+          "Availability"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Integrity ensures that data remains accurate and unaltered except by authorized parties. Confidentiality prevents unauthorized access, while availability ensures systems remain accessible."
+      },
+      {
+        "id": "cs307-mid-q2",
+        "type": "multiple_choice",
+        "prompt": "What is the primary goal of threat modeling in secure system design?",
+        "options": [
+          "To establish user authentication mechanisms",
+          "To encrypt all data at rest and in transit",
+          "To test the system after deployment for vulnerabilities",
+          "To identify and prioritize potential security threats before implementation"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Threat modeling is a proactive approach used during design phase to identify potential threats, assess risks, and determine appropriate countermeasures before the system is built."
+      },
+      {
+        "id": "cs307-mid-q3",
+        "type": "multiple_choice",
+        "prompt": "Which security principle suggests implementing multiple layers of security controls?",
+        "options": [
+          "Principle of least privilege",
+          "Defense in depth",
+          "Separation of duties",
+          "Fail-safe defaults"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Defense in depth is a layered security approach where multiple independent security controls are implemented so that if one fails, others still provide protection."
+      },
+      {
+        "id": "cs307-mid-q4",
+        "type": "multiple_choice",
+        "prompt": "The principle of least privilege states that users should have:",
+        "options": [
+          "Permission to delegate their access rights to others",
+          "Administrative access to all systems they use",
+          "Only the minimum permissions necessary to perform their job functions",
+          "Maximum permissions to perform their job efficiently"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Least privilege minimizes the potential damage from accidents or malicious actions by granting users only the minimum access required for their legitimate tasks."
+      },
+      {
+        "id": "cs307-mid-q5",
+        "type": "multiple_choice",
+        "prompt": "What is a key benefit of implementing \"fail-safe defaults\" in security design?",
+        "options": [
+          "Systems automatically grant access when authorization servers are unavailable",
+          "Systems deny access by default unless explicitly granted",
+          "Systems maintain functionality even when security controls fail",
+          "Systems revert to backup authentication methods automatically"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Fail-safe defaults ensure that when something goes wrong or is undefined, the system defaults to a secure state (deny access) rather than an insecure one."
+      },
+      {
+        "id": "cs307-mid-q6",
+        "type": "multiple_choice",
+        "prompt": "In a security context, what does the principle of \"complete mediation\" require?",
+        "options": [
+          "All security decisions must be made by a centralized authority",
+          "Every access to every object must be checked for authorization",
+          "Security controls must completely prevent all types of attacks",
+          "All users must complete security training before system access"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Complete mediation requires that all accesses to objects are checked to ensure they are allowed, preventing unauthorized access through cached or outdated permissions."
+      },
+      {
+        "id": "cs307-mid-q7",
+        "type": "multiple_choice",
+        "prompt": "What is the main difference between symmetric and asymmetric encryption?",
+        "options": [
+          "Symmetric encryption is faster but uses the same key for encryption and decryption",
+          "Asymmetric encryption is faster and more secure than symmetric encryption",
+          "Symmetric encryption uses public keys while asymmetric uses private keys",
+          "Asymmetric encryption cannot be used for data confidentiality"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Symmetric encryption uses a single shared key for both operations and is computationally faster. Asymmetric encryption uses a key pair (public and private) and is slower but solves the key distribution problem."
+      },
+      {
+        "id": "cs307-mid-q8",
+        "type": "multiple_choice",
+        "prompt": "Which cryptographic hash function is currently considered secure for most applications?",
+        "options": [
+          "SHA-1",
+          "CRC32",
+          "MD5",
+          "SHA-256"
+        ],
+        "correctAnswer": 3,
+        "explanation": "SHA-256 (part of SHA-2 family) is currently considered secure. MD5 and SHA-1 have known collision vulnerabilities, and CRC32 is not cryptographically secure."
+      },
+      {
+        "id": "cs307-mid-q9",
+        "type": "multiple_choice",
+        "prompt": "What is the primary purpose of a digital signature?",
+        "options": [
+          "To generate random keys for encryption",
+          "To encrypt data for confidentiality",
+          "To compress data for efficient transmission",
+          "To verify the authenticity and integrity of a message"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Digital signatures use asymmetric cryptography to prove that a message came from a specific sender (authenticity) and has not been altered (integrity)."
+      },
+      {
+        "id": "cs307-mid-q10",
+        "type": "multiple_choice",
+        "prompt": "In public key cryptography, which key should be used to encrypt a message intended for Alice?",
+        "options": [
+          "Alice's public key",
+          "A shared symmetric key",
+          "The sender's private key",
+          "Alice's private key"
+        ],
+        "correctAnswer": 0,
+        "explanation": "To send a confidential message to Alice, you encrypt it with her public key. Only Alice can decrypt it using her corresponding private key, ensuring confidentiality."
+      },
+      {
+        "id": "cs307-mid-q11",
+        "type": "multiple_choice",
+        "prompt": "What property of cryptographic hash functions prevents finding two different inputs that produce the same hash output?",
+        "options": [
+          "Second pre-image resistance",
+          "Pre-image resistance",
+          "Collision resistance",
+          "Avalanche effect"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Collision resistance means it should be computationally infeasible to find two different inputs that hash to the same output. This is crucial for digital signatures and integrity verification."
+      },
+      {
+        "id": "cs307-mid-q12",
+        "type": "multiple_choice",
+        "prompt": "Why is salt added to password hashes?",
+        "options": [
+          "To reduce the storage size of the hash",
+          "To make the hash computation faster",
+          "To prevent rainbow table attacks and make each hash unique",
+          "To encrypt the password before hashing"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Salt is random data added to passwords before hashing. This ensures that identical passwords produce different hashes and makes precomputed hash tables (rainbow tables) ineffective."
+      },
+      {
+        "id": "cs307-mid-q13",
+        "type": "multiple_choice",
+        "prompt": "Which authentication factor is \"something you know\"?",
+        "options": [
+          "Password",
+          "Security token",
+          "Fingerprint scan",
+          "Smart card"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Authentication factors are categorized as: something you know (passwords, PINs), something you have (tokens, cards), and something you are (biometrics)."
+      },
+      {
+        "id": "cs307-mid-q14",
+        "type": "multiple_choice",
+        "prompt": "What is the primary security benefit of Multi-Factor Authentication (MFA)?",
+        "options": [
+          "It makes login faster and more convenient",
+          "It provides protection even if one factor is compromised",
+          "It eliminates the need for password complexity requirements",
+          "It allows users to share credentials safely"
+        ],
+        "correctAnswer": 1,
+        "explanation": "MFA requires multiple independent factors, so an attacker who compromises one factor (e.g., steals a password) still cannot authenticate without the other factors."
+      },
+      {
+        "id": "cs307-mid-q15",
+        "type": "multiple_choice",
+        "prompt": "In OAuth 2.0, what is the role of the Authorization Server?",
+        "options": [
+          "To issue access tokens after authenticating the resource owner",
+          "To encrypt all communications between client and server",
+          "To store user passwords and validate login credentials",
+          "To host the protected resources that clients want to access"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The Authorization Server authenticates the resource owner (user) and issues access tokens to clients, which can then be used to access protected resources."
+      },
+      {
+        "id": "cs307-mid-q16",
+        "type": "multiple_choice",
+        "prompt": "What is the main difference between Role-Based Access Control (RBAC) and Attribute-Based Access Control (ABAC)?",
+        "options": [
+          "RBAC requires multi-factor authentication while ABAC does not",
+          "RBAC uses user roles while ABAC uses attributes and policies for access decisions",
+          "ABAC only works with file system permissions",
+          "RBAC is more flexible and scalable than ABAC"
+        ],
+        "correctAnswer": 1,
+        "explanation": "RBAC grants permissions based on assigned roles. ABAC evaluates multiple attributes (user, resource, environment) against policies, providing more fine-grained and flexible access control."
+      },
+      {
+        "id": "cs307-mid-q17",
+        "type": "multiple_choice",
+        "prompt": "What is a session token used for in web applications?",
+        "options": [
+          "To hash user passwords before storage",
+          "To generate one-time passwords for MFA",
+          "To identify and track authenticated user sessions",
+          "To encrypt data transmitted between client and server"
+        ],
+        "correctAnswer": 2,
+        "explanation": "After successful authentication, a session token is issued to maintain the user's authenticated state across multiple requests without requiring re-authentication for each request."
+      },
+      {
+        "id": "cs307-mid-q18",
+        "type": "multiple_choice",
+        "prompt": "Which of the following is a secure practice for password storage?",
+        "options": [
+          "Store passwords hashed with a slow algorithm like bcrypt and a unique salt",
+          "Store passwords encrypted with a symmetric key",
+          "Store passwords using Base64 encoding",
+          "Store passwords in plaintext but in a secure database"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Passwords should be hashed (not encrypted or encoded) using algorithms designed for passwords (bcrypt, scrypt, Argon2) that are intentionally slow to resist brute-force attacks, with unique salts per password."
+      },
+      {
+        "id": "cs307-mid-q19",
+        "type": "multiple_choice",
+        "prompt": "What is SQL injection and how can it be prevented?",
+        "options": [
+          "Injecting SQL commands through user input; prevented by using prepared statements",
+          "Corrupting database files; prevented by regular backups",
+          "Stealing database credentials; prevented by encryption",
+          "Overloading the database; prevented by rate limiting"
+        ],
+        "correctAnswer": 0,
+        "explanation": "SQL injection occurs when attackers insert malicious SQL code through input fields. Prepared statements (parameterized queries) separate SQL code from data, preventing injection."
+      },
+      {
+        "id": "cs307-mid-q20",
+        "type": "multiple_choice",
+        "prompt": "Which of the following best describes Cross-Site Scripting (XSS)?",
+        "options": [
+          "Bypassing same-origin policy restrictions",
+          "Injecting malicious scripts into web pages viewed by other users",
+          "Breaking SSL/TLS encryption on websites",
+          "Forging requests from authenticated users"
+        ],
+        "correctAnswer": 1,
+        "explanation": "XSS allows attackers to inject malicious scripts (usually JavaScript) into web pages. When other users view the page, the script executes in their browser, potentially stealing data or performing actions on their behalf."
+      },
+      {
+        "id": "cs307-mid-q21",
+        "type": "multiple_choice",
+        "prompt": "How does Cross-Site Request Forgery (CSRF) work?",
+        "options": [
+          "It intercepts network traffic between client and server",
+          "It injects malicious scripts into trusted websites",
+          "It steals session cookies from users' browsers",
+          "It tricks authenticated users into executing unwanted actions on a web application"
+        ],
+        "correctAnswer": 3,
+        "explanation": "CSRF exploits the trust a web application has in an authenticated user's browser by tricking the browser into sending unauthorized requests using the user's existing session."
+      },
+      {
+        "id": "cs307-mid-q22",
+        "type": "multiple_choice",
+        "prompt": "What is the primary cause of buffer overflow vulnerabilities?",
+        "options": [
+          "Insufficient network bandwidth",
+          "Writing data beyond the boundaries of allocated memory",
+          "Using weak encryption algorithms",
+          "Failing to validate SSL certificates"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Buffer overflows occur when a program writes more data to a buffer than it can hold, overwriting adjacent memory. This can lead to crashes or arbitrary code execution if exploited."
+      },
+      {
+        "id": "cs307-mid-q23",
+        "type": "multiple_choice",
+        "prompt": "Which vulnerability involves exposing sensitive information through error messages?",
+        "options": [
+          "Privilege escalation",
+          "Denial of service",
+          "Man-in-the-middle",
+          "Information disclosure"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Information disclosure vulnerabilities leak sensitive data (database structure, file paths, system details) through error messages, stack traces, or other outputs, helping attackers plan further attacks."
+      },
+      {
+        "id": "cs307-mid-q24",
+        "type": "multiple_choice",
+        "prompt": "What is broken access control in the context of OWASP Top 10?",
+        "options": [
+          "Network connections that are not encrypted",
+          "Authentication systems that fail to verify passwords",
+          "Firewall rules that are incorrectly configured",
+          "Users able to access resources or perform actions outside their permissions"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Broken access control occurs when applications fail to properly enforce restrictions on what authenticated users can do, allowing unauthorized access to data or functionality."
+      },
+      {
+        "id": "cs307-mid-q25",
+        "type": "multiple_choice",
+        "prompt": "What mitigation technique is most effective against XSS attacks?",
+        "options": [
+          "Using HTTPS for all connections",
+          "Implementing rate limiting on requests",
+          "Output encoding/escaping user-supplied data before rendering",
+          "Requiring multi-factor authentication"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Properly encoding/escaping user-supplied data before outputting it to HTML, JavaScript, or other contexts prevents browsers from interpreting it as executable code."
+      },
+      {
+        "id": "cs307-mid-q26",
+        "type": "multiple_choice",
+        "prompt": "What is the security risk of using components with known vulnerabilities?",
+        "options": [
+          "Higher cloud hosting costs",
+          "Decreased application performance",
+          "Increased development time",
+          "Attackers can exploit publicly disclosed vulnerabilities to compromise the system"
+        ],
+        "correctAnswer": 3,
+        "explanation": "When applications use libraries, frameworks, or components with known vulnerabilities, attackers can use publicly available exploits to compromise the system. Regular updates and dependency scanning are essential."
+      }
+    ]
+  },
+  {
+    "id": "cs307-final",
+    "subjectId": "cs307",
+    "title": "CS307 Final Exam",
+    "questions": [
+      {
+        "id": "cs307-final-q1",
+        "type": "multiple_choice",
+        "prompt": "Which principle ensures that actions can be traced to the individual who performed them?",
+        "options": [
+          "Accountability",
+          "Integrity",
+          "Confidentiality",
+          "Availability"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Accountability (often considered alongside the CIA triad) ensures that actions can be traced to responsible parties through logging, auditing, and non-repudiation mechanisms."
+      },
+      {
+        "id": "cs307-final-q2",
+        "type": "multiple_choice",
+        "prompt": "In threat modeling, what does STRIDE stand for?",
+        "options": [
+          "Secure, Tested, Reliable, Integrated, Defended, Encrypted",
+          "Security, Testing, Risk, Implementation, Defense, Evaluation",
+          "System, Threat, Risk, Impact, Detection, Elimination",
+          "Spoofing, Tampering, Repudiation, Information disclosure, Denial of service, Elevation of privilege"
+        ],
+        "correctAnswer": 3,
+        "explanation": "STRIDE is a threat modeling framework developed by Microsoft that categorizes threats into six types to help identify security vulnerabilities in system design."
+      },
+      {
+        "id": "cs307-final-q3",
+        "type": "multiple_choice",
+        "prompt": "What is the purpose of separation of duties in security design?",
+        "options": [
+          "To prevent any single person from having complete control over critical operations",
+          "To isolate network segments using firewalls",
+          "To separate development and production environments",
+          "To distribute workload evenly across team members"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Separation of duties requires multiple people to complete critical tasks, reducing the risk of fraud, errors, or malicious actions by ensuring no single individual has end-to-end control."
+      },
+      {
+        "id": "cs307-final-q4",
+        "type": "multiple_choice",
+        "prompt": "Which encryption mode requires an initialization vector (IV) to ensure identical plaintexts produce different ciphertexts?",
+        "options": [
+          "Hash-based encryption",
+          "ECB (Electronic Codebook)",
+          "RSA encryption",
+          "CBC (Cipher Block Chaining)"
+        ],
+        "correctAnswer": 3,
+        "explanation": "CBC mode uses an IV to XOR with the first plaintext block, and each subsequent block is XORed with the previous ciphertext block. This ensures identical plaintexts produce different ciphertexts. ECB does not use an IV and has this weakness."
+      },
+      {
+        "id": "cs307-final-q5",
+        "type": "multiple_choice",
+        "prompt": "What is a key exchange protocol used to securely establish shared keys over an insecure channel?",
+        "options": [
+          "MD5",
+          "SHA-256",
+          "AES",
+          "Diffie-Hellman"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Diffie-Hellman is a cryptographic protocol that allows two parties to establish a shared secret key over an insecure channel without ever transmitting the key itself."
+      },
+      {
+        "id": "cs307-final-q6",
+        "type": "multiple_choice",
+        "prompt": "What attack does using a pepper (secret salt) in addition to per-password salts help prevent?",
+        "options": [
+          "SQL injection",
+          "Man-in-the-middle attacks",
+          "XSS attacks",
+          "Offline brute-force attacks if the database is compromised"
+        ],
+        "correctAnswer": 3,
+        "explanation": "A pepper is a secret value added to all passwords before hashing (in addition to unique salts). If the database is stolen but the pepper is stored separately, attackers cannot effectively brute-force the hashes without the pepper."
+      },
+      {
+        "id": "cs307-final-q7",
+        "type": "multiple_choice",
+        "prompt": "In the context of OAuth 2.0, what is the purpose of the refresh token?",
+        "options": [
+          "To obtain new access tokens without requiring user re-authentication",
+          "To encrypt data during transmission",
+          "To validate user credentials",
+          "To access protected resources directly"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Refresh tokens are long-lived credentials used to obtain new access tokens when they expire, without requiring the user to re-authenticate. Access tokens are short-lived for security."
+      },
+      {
+        "id": "cs307-final-q8",
+        "type": "multiple_choice",
+        "prompt": "What is privilege escalation?",
+        "options": [
+          "Exploiting vulnerabilities to gain higher access privileges than intended",
+          "Promoting users to administrator roles through proper authorization",
+          "Increasing server capacity to handle more users",
+          "Upgrading user accounts to premium tiers"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Privilege escalation occurs when attackers exploit bugs or misconfigurations to gain elevated access rights, either horizontally (accessing other users' resources) or vertically (gaining admin rights)."
+      },
+      {
+        "id": "cs307-final-q9",
+        "type": "multiple_choice",
+        "prompt": "Which HTTP header can help prevent clickjacking attacks?",
+        "options": [
+          "Content-Type",
+          "Accept-Encoding",
+          "User-Agent",
+          "X-Frame-Options"
+        ],
+        "correctAnswer": 3,
+        "explanation": "X-Frame-Options (or newer Content-Security-Policy frame-ancestors) prevents clickjacking by controlling whether a page can be embedded in frames/iframes, preventing attackers from overlaying invisible frames."
+      },
+      {
+        "id": "cs307-final-q10",
+        "type": "multiple_choice",
+        "prompt": "What is the primary defense against CSRF attacks?",
+        "options": [
+          "Implementing anti-CSRF tokens that are validated on state-changing requests",
+          "Using HTTPS for all connections",
+          "Encrypting all form data",
+          "Requiring strong passwords"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Anti-CSRF tokens are unique, unpredictable values embedded in forms and validated server-side. Since attackers cannot access these tokens due to same-origin policy, they cannot forge valid requests."
+      },
+      {
+        "id": "cs307-final-q11",
+        "type": "multiple_choice",
+        "prompt": "What type of XSS occurs when malicious scripts are permanently stored on the server (e.g., in a database)?",
+        "options": [
+          "Reflected XSS",
+          "Stored XSS",
+          "DOM-based XSS",
+          "Server-side XSS"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Stored (or persistent) XSS occurs when malicious scripts are saved on the server and later served to users. This is more dangerous than reflected XSS as it affects all users who view the compromised content."
+      },
+      {
+        "id": "cs307-final-q12",
+        "type": "multiple_choice",
+        "prompt": "What is XML External Entity (XXE) injection?",
+        "options": [
+          "Injecting SQL commands through XML documents",
+          "Exploiting XML parsers to access local files or internal systems",
+          "Cross-site scripting using XML data",
+          "Denying service by sending large XML files"
+        ],
+        "correctAnswer": 1,
+        "explanation": "XXE attacks exploit XML parsers that process external entity references, allowing attackers to read local files, perform SSRF attacks, or cause denial of service."
+      },
+      {
+        "id": "cs307-final-q13",
+        "type": "multiple_choice",
+        "prompt": "What is insecure deserialization?",
+        "options": [
+          "Processing untrusted serialized objects that can lead to remote code execution",
+          "Converting data between incompatible formats",
+          "Transmitting serialized data without encryption",
+          "Storing data in inefficient formats"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Insecure deserialization occurs when applications deserialize untrusted data without proper validation. Attackers can craft malicious serialized objects that execute arbitrary code when deserialized."
+      },
+      {
+        "id": "cs307-final-q14",
+        "type": "multiple_choice",
+        "prompt": "What is the principle of \"input validation\"?",
+        "options": [
+          "Encrypting user input before storage",
+          "Logging all user inputs for audit purposes",
+          "Verifying that all input data meets expected criteria before processing",
+          "Checking that user inputs are formatted correctly for display"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Input validation ensures that data conforms to expected format, type, length, and range before processing. This is a fundamental defense against injection attacks and other vulnerabilities."
+      },
+      {
+        "id": "cs307-final-q15",
+        "type": "multiple_choice",
+        "prompt": "Which approach is more secure for input validation?",
+        "options": [
+          "Removing suspicious characters",
+          "Blacklisting known bad inputs",
+          "Converting all inputs to lowercase",
+          "Whitelisting known good inputs"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Whitelisting (allowing only known good inputs) is more secure than blacklisting because it's impossible to enumerate all bad inputs. Whitelisting defines what is acceptable and rejects everything else."
+      },
+      {
+        "id": "cs307-final-q16",
+        "type": "multiple_choice",
+        "prompt": "What is output encoding and why is it important?",
+        "options": [
+          "Compressing output data to save bandwidth",
+          "Converting output to appropriate format to prevent interpretation as code",
+          "Encrypting data before transmission",
+          "Formatting output for better readability"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Output encoding transforms special characters into safe representations for the output context (HTML, JavaScript, SQL, etc.), preventing data from being interpreted as executable code."
+      },
+      {
+        "id": "cs307-final-q17",
+        "type": "multiple_choice",
+        "prompt": "What should be included in error messages shown to users?",
+        "options": [
+          "Detailed technical information to help diagnose issues",
+          "Stack traces showing the exact line where errors occurred",
+          "Database query details that failed",
+          "Generic messages that don't reveal system internals"
+        ],
+        "correctAnswer": 3,
+        "explanation": "User-facing error messages should be generic to avoid information disclosure. Detailed errors should be logged securely for administrators while users see only what they need to know."
+      },
+      {
+        "id": "cs307-final-q18",
+        "type": "multiple_choice",
+        "prompt": "What is the secure approach to handling secrets (API keys, passwords) in code?",
+        "options": [
+          "Hardcode them in source code for easy access",
+          "Encrypt them with a key stored in the same repository",
+          "Include them in configuration files committed to version control",
+          "Store them in environment variables or secure secret management systems"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Secrets should never be hardcoded or committed to version control. Use environment variables, secret management systems (like HashiCorp Vault), or cloud provider secret services."
+      },
+      {
+        "id": "cs307-final-q19",
+        "type": "multiple_choice",
+        "prompt": "What is the purpose of Content Security Policy (CSP)?",
+        "options": [
+          "To encrypt content during transmission",
+          "To cache content on CDN servers",
+          "To compress content for faster delivery",
+          "To specify which sources of content browsers should allow to load"
+        ],
+        "correctAnswer": 3,
+        "explanation": "CSP is a security header that controls which sources can load scripts, styles, images, etc. This helps prevent XSS attacks by blocking inline scripts and unauthorized external sources."
+      },
+      {
+        "id": "cs307-final-q20",
+        "type": "multiple_choice",
+        "prompt": "Why should applications use parameterized queries instead of string concatenation for database operations?",
+        "options": [
+          "They use less memory",
+          "Parameterized queries execute faster",
+          "They prevent SQL injection by separating SQL code from data",
+          "They automatically create database indexes"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Parameterized queries (prepared statements) treat user input as data, not executable code. The database knows which parts are SQL structure and which are data, preventing injection."
+      },
+      {
+        "id": "cs307-final-q21",
+        "type": "multiple_choice",
+        "prompt": "What is the principle of \"secure by default\"?",
+        "options": [
+          "Security features should be disabled by default for performance",
+          "Default passwords should be complex and random",
+          "All systems should have maximum security settings enabled",
+          "Systems should be configured securely out of the box without requiring user action"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Secure by default means systems ship with secure configurations enabled, rather than requiring users to manually enable security features. This reduces the risk of insecure deployments."
+      },
+      {
+        "id": "cs307-final-q22",
+        "type": "multiple_choice",
+        "prompt": "What is the security benefit of using an ORM (Object-Relational Mapping) framework?",
+        "options": [
+          "ORMs typically use parameterized queries, reducing SQL injection risk",
+          "ORMs prevent all types of database attacks",
+          "ORMs automatically encrypt all database data",
+          "ORMs eliminate the need for input validation"
+        ],
+        "correctAnswer": 0,
+        "explanation": "ORMs generally use parameterized queries internally, which helps prevent SQL injection. However, they don't eliminate all risks - raw queries and other vulnerabilities can still exist."
+      },
+      {
+        "id": "cs307-final-q23",
+        "type": "multiple_choice",
+        "prompt": "What is race condition vulnerability in secure coding?",
+        "options": [
+          "When code runs too slowly and times out",
+          "When network latency causes delays",
+          "When database queries compete for resources",
+          "When multiple threads access shared resources in an uncontrolled way, causing security issues"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Race conditions occur when multiple threads/processes access shared data concurrently without proper synchronization. This can lead to security vulnerabilities like privilege escalation or data corruption."
+      },
+      {
+        "id": "cs307-final-q24",
+        "type": "multiple_choice",
+        "prompt": "Why is it important to validate file uploads on both client and server side?",
+        "options": [
+          "Client-side validation is sufficient for security",
+          "Both are equally important for security",
+          "Client-side validation improves UX; server-side validation provides security",
+          "Server-side validation is only needed for performance"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Client-side validation can be bypassed by attackers, so it only improves user experience. Server-side validation is essential for security as it cannot be bypassed and enforces security policies."
+      },
+      {
+        "id": "cs307-final-q25",
+        "type": "multiple_choice",
+        "prompt": "What security measures should be implemented for file uploads?",
+        "options": [
+          "Store all uploads in the public web directory",
+          "Only check file extensions",
+          "Accept any file type to maximize flexibility",
+          "Validate file type, size, scan for malware, and store outside web root"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Secure file upload requires: validating actual file content (not just extension), limiting size, scanning for malware, storing outside the web root, and generating random filenames to prevent path traversal."
+      },
+      {
+        "id": "cs307-final-q26",
+        "type": "multiple_choice",
+        "prompt": "What is the primary purpose of TLS/SSL?",
+        "options": [
+          "To compress data for faster transmission",
+          "To block malicious IP addresses",
+          "To route traffic through multiple servers",
+          "To provide encryption, authentication, and integrity for network communications"
+        ],
+        "correctAnswer": 3,
+        "explanation": "TLS (Transport Layer Security) provides confidentiality through encryption, authentication via certificates, and integrity through message authentication codes to secure network communications."
+      },
+      {
+        "id": "cs307-final-q27",
+        "type": "multiple_choice",
+        "prompt": "What does a firewall primarily do?",
+        "options": [
+          "Backs up network data",
+          "Scans files for viruses",
+          "Filters network traffic based on security rules",
+          "Encrypts all network traffic"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Firewalls monitor and control network traffic based on predetermined security rules, allowing or blocking traffic between trusted and untrusted networks."
+      },
+      {
+        "id": "cs307-final-q28",
+        "type": "multiple_choice",
+        "prompt": "What is the difference between IDS and IPS?",
+        "options": [
+          "IDS monitors internal networks while IPS monitors external networks",
+          "IDS is hardware-based while IPS is software-based",
+          "IDS detects threats while IPS detects and actively prevents/blocks threats",
+          "There is no difference; they are the same thing"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Intrusion Detection Systems (IDS) monitor and alert on suspicious activity. Intrusion Prevention Systems (IPS) also actively block or prevent detected threats from causing harm."
+      },
+      {
+        "id": "cs307-final-q29",
+        "type": "multiple_choice",
+        "prompt": "What is the primary security benefit of a VPN (Virtual Private Network)?",
+        "options": [
+          "Encrypted tunnel for secure communication over untrusted networks",
+          "Free access to premium content",
+          "Faster internet connection speeds",
+          "Automatic malware scanning"
+        ],
+        "correctAnswer": 0,
+        "explanation": "VPNs create encrypted tunnels between endpoints, protecting data confidentiality and integrity when communicating over untrusted networks like public WiFi or the internet."
+      },
+      {
+        "id": "cs307-final-q30",
+        "type": "multiple_choice",
+        "prompt": "What is DNS poisoning (DNS spoofing)?",
+        "options": [
+          "Stealing DNS server credentials",
+          "Encrypting DNS records",
+          "Corrupting DNS cache to redirect users to malicious sites",
+          "Overloading DNS servers with requests"
+        ],
+        "correctAnswer": 2,
+        "explanation": "DNS poisoning involves inserting false DNS records into cache, causing DNS queries to return incorrect IP addresses and redirecting users to malicious sites instead of legitimate ones."
+      },
+      {
+        "id": "cs307-final-q31",
+        "type": "multiple_choice",
+        "prompt": "What does DNSSEC provide?",
+        "options": [
+          "Authentication and integrity of DNS responses",
+          "Automatic DNS caching",
+          "Encryption of DNS queries",
+          "Faster DNS resolution"
+        ],
+        "correctAnswer": 0,
+        "explanation": "DNSSEC (DNS Security Extensions) uses digital signatures to verify that DNS responses are authentic and have not been tampered with. It does not provide confidentiality (encryption)."
+      },
+      {
+        "id": "cs307-final-q32",
+        "type": "multiple_choice",
+        "prompt": "What is a man-in-the-middle (MITM) attack?",
+        "options": [
+          "An attacker floods a server with requests",
+          "An attacker injects code into web applications",
+          "An attacker intercepts and potentially alters communications between two parties",
+          "An attacker guesses passwords through brute force"
+        ],
+        "correctAnswer": 2,
+        "explanation": "In MITM attacks, attackers position themselves between two communicating parties to intercept, read, or modify data. TLS/SSL with proper certificate validation helps prevent these attacks."
+      },
+      {
+        "id": "cs307-final-q33",
+        "type": "multiple_choice",
+        "prompt": "What is the purpose of network segmentation in security?",
+        "options": [
+          "To isolate different parts of the network and limit breach impact",
+          "To reduce hardware costs",
+          "To simplify network management",
+          "To increase network speed"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Network segmentation divides networks into isolated zones, limiting lateral movement during breaches. If one segment is compromised, attackers cannot easily access other segments."
+      },
+      {
+        "id": "cs307-final-q34",
+        "type": "multiple_choice",
+        "prompt": "What is a DDoS (Distributed Denial of Service) attack?",
+        "options": [
+          "Injecting malicious code into multiple websites",
+          "Encrypting files and demanding ransom",
+          "Stealing data from distributed databases",
+          "Overwhelming a target with traffic from multiple sources to make it unavailable"
+        ],
+        "correctAnswer": 3,
+        "explanation": "DDoS attacks use multiple compromised systems to flood a target with traffic, exhausting resources and making the service unavailable to legitimate users."
+      },
+      {
+        "id": "cs307-final-q35",
+        "type": "multiple_choice",
+        "prompt": "What security control does HTTPS provide over HTTP?",
+        "options": [
+          "Encryption and authentication using TLS/SSL",
+          "Faster page loading",
+          "Automatic content compression",
+          "Better search engine rankings"
+        ],
+        "correctAnswer": 0,
+        "explanation": "HTTPS uses TLS/SSL to encrypt data in transit, authenticate the server (via certificates), and ensure data integrity, protecting against eavesdropping and tampering."
+      },
+      {
+        "id": "cs307-final-q36",
+        "type": "multiple_choice",
+        "prompt": "What is certificate pinning?",
+        "options": [
+          "Hardcoding or caching expected certificates to prevent MITM attacks",
+          "Rotating certificates frequently",
+          "Storing certificates on physical devices",
+          "Using self-signed certificates"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Certificate pinning involves embedding or caching the expected certificate or public key in the application. This prevents MITM attacks using fraudulent certificates, even from compromised CAs."
+      },
+      {
+        "id": "cs307-final-q37",
+        "type": "multiple_choice",
+        "prompt": "What is the purpose of a WAF (Web Application Firewall)?",
+        "options": [
+          "To filter and monitor HTTP/HTTPS traffic to protect web applications",
+          "To block all web traffic",
+          "To encrypt web application data",
+          "To cache web application content"
+        ],
+        "correctAnswer": 0,
+        "explanation": "WAFs inspect HTTP/HTTPS traffic to web applications, filtering malicious requests and protecting against attacks like SQL injection, XSS, and other OWASP Top 10 vulnerabilities."
+      },
+      {
+        "id": "cs307-final-q38",
+        "type": "multiple_choice",
+        "prompt": "What is the difference between vulnerability scanning and penetration testing?",
+        "options": [
+          "Vulnerability scanning is automated detection; penetration testing is manual exploitation",
+          "They are the same thing with different names",
+          "Vulnerability scanning is only for networks; penetration testing is only for applications",
+          "Penetration testing is automated while vulnerability scanning is manual"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Vulnerability scanning uses automated tools to identify potential vulnerabilities. Penetration testing involves manual exploitation attempts to validate vulnerabilities and assess real-world impact."
+      },
+      {
+        "id": "cs307-final-q39",
+        "type": "multiple_choice",
+        "prompt": "What is Static Application Security Testing (SAST)?",
+        "options": [
+          "Testing applications while they are running",
+          "Analyzing source code for security vulnerabilities without executing it",
+          "Testing network security configurations",
+          "Scanning for malware in deployed applications"
+        ],
+        "correctAnswer": 1,
+        "explanation": "SAST analyzes source code, bytecode, or binaries without executing the program to identify potential security vulnerabilities like SQL injection, buffer overflows, or insecure cryptography."
+      },
+      {
+        "id": "cs307-final-q40",
+        "type": "multiple_choice",
+        "prompt": "What is Dynamic Application Security Testing (DAST)?",
+        "options": [
+          "Analyzing source code without execution",
+          "Testing running applications by simulating attacks",
+          "Reviewing code during development",
+          "Static analysis of configuration files"
+        ],
+        "correctAnswer": 1,
+        "explanation": "DAST tests running applications from the outside by sending various inputs and analyzing responses, similar to how an attacker would probe for vulnerabilities without access to source code."
+      },
+      {
+        "id": "cs307-final-q41",
+        "type": "multiple_choice",
+        "prompt": "What is fuzzing in security testing?",
+        "options": [
+          "Encrypting test data for security",
+          "Obfuscating code to prevent reverse engineering",
+          "Providing invalid, unexpected, or random data as input to find vulnerabilities",
+          "Testing with incomplete or partial data"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Fuzzing involves automatically generating and submitting malformed, unexpected, or random data to applications to discover crashes, memory leaks, or security vulnerabilities."
+      },
+      {
+        "id": "cs307-final-q42",
+        "type": "multiple_choice",
+        "prompt": "What is the purpose of security code review?",
+        "options": [
+          "To manually examine code for security vulnerabilities and insecure practices",
+          "To document code functionality",
+          "To optimize code performance",
+          "To check code formatting and style"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Security code review involves manual inspection of source code by security experts to identify vulnerabilities, insecure patterns, and violations of secure coding practices that automated tools might miss."
+      },
+      {
+        "id": "cs307-final-q43",
+        "type": "multiple_choice",
+        "prompt": "What is a bug bounty program?",
+        "options": [
+          "An internal program to track software bugs",
+          "A program that rewards external researchers for finding and reporting vulnerabilities",
+          "Automated bug detection software",
+          "A training program for security testers"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Bug bounty programs incentivize external security researchers to find and responsibly disclose vulnerabilities in exchange for rewards, leveraging the broader security community."
+      },
+      {
+        "id": "cs307-final-q44",
+        "type": "multiple_choice",
+        "prompt": "What is the principle of \"responsible disclosure\" in security research?",
+        "options": [
+          "Selling vulnerability information to the highest bidder",
+          "Immediately publishing all vulnerabilities found",
+          "Reporting vulnerabilities to vendors privately and allowing time to fix before public disclosure",
+          "Never disclosing vulnerabilities publicly"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Responsible disclosure involves privately informing vendors of vulnerabilities and giving them reasonable time to develop and deploy fixes before making the vulnerability public."
+      },
+      {
+        "id": "cs307-final-q45",
+        "type": "multiple_choice",
+        "prompt": "What is the OWASP Testing Guide used for?",
+        "options": [
+          "Automating security scans",
+          "Training developers in secure coding",
+          "Certifying security professionals",
+          "Providing a comprehensive framework for web application security testing"
+        ],
+        "correctAnswer": 3,
+        "explanation": "The OWASP Testing Guide is a comprehensive resource that provides methodologies, techniques, and best practices for testing web application security across various vulnerability categories."
+      },
+      {
+        "id": "cs307-final-q46",
+        "type": "multiple_choice",
+        "prompt": "What is regression testing in the context of security?",
+        "options": [
+          "Testing older versions of software",
+          "Verifying that security fixes don't introduce new vulnerabilities or break functionality",
+          "Testing for performance degradation",
+          "Reverting to previous software versions"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Security regression testing ensures that security patches and updates don't introduce new vulnerabilities or break existing functionality, and that previously fixed vulnerabilities remain fixed."
+      },
+      {
+        "id": "cs307-final-q47",
+        "type": "multiple_choice",
+        "prompt": "What is the purpose of threat intelligence in security testing?",
+        "options": [
+          "To encrypt sensitive test data",
+          "To automate security scans",
+          "To inform testing strategies with knowledge of current threats and attack techniques",
+          "To generate test cases automatically"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Threat intelligence provides information about current threats, attack patterns, and vulnerabilities in the wild, allowing security testing to focus on the most relevant and likely attack vectors."
+      },
+      {
+        "id": "cs307-final-q48",
+        "type": "multiple_choice",
+        "prompt": "What is security orchestration in the context of security testing and response?",
+        "options": [
+          "Coordinating multiple security tools and processes to work together efficiently",
+          "Organizing security team members",
+          "Scheduling security tests",
+          "Prioritizing vulnerability fixes"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Security orchestration involves integrating and coordinating various security tools, processes, and workflows to automate responses and improve efficiency in detecting, analyzing, and responding to threats."
+      },
+      {
+        "id": "cs307-final-q49",
+        "type": "multiple_choice",
+        "prompt": "What is the primary goal of red team exercises?",
+        "options": [
+          "To train new security staff",
+          "To simulate real-world attacks and test an organization's detection and response capabilities",
+          "To develop new security tools",
+          "To audit compliance requirements"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Red team exercises involve skilled security professionals simulating sophisticated attacks to test how well an organization can detect, respond to, and recover from real-world threats."
+      },
+      {
+        "id": "cs307-final-q50",
+        "type": "multiple_choice",
+        "prompt": "What is the role of a blue team in security exercises?",
+        "options": [
+          "To attack the organization's systems",
+          "To develop new applications",
+          "To defend against attacks and improve security posture",
+          "To manage security budgets"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Blue teams are responsible for defending the organization's systems, detecting attacks (including red team exercises), responding to incidents, and continuously improving security controls."
+      },
+      {
+        "id": "cs307-final-q51",
+        "type": "multiple_choice",
+        "prompt": "What is the main advantage of integrating security testing into CI/CD pipelines?",
+        "options": [
+          "Faster deployment times",
+          "Early detection of vulnerabilities before production deployment",
+          "Reduced infrastructure costs",
+          "Simplified code review process"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Integrating security testing into CI/CD (DevSecOps) catches vulnerabilities early in the development cycle when they're cheaper and easier to fix, preventing insecure code from reaching production."
+      },
+      {
+        "id": "cs307-final-q52",
+        "type": "multiple_choice",
+        "prompt": "What is the purpose of security baseline testing?",
+        "options": [
+          "To optimize application performance",
+          "To establish minimum acceptable security configurations and verify compliance",
+          "To test the fastest possible deployment",
+          "To determine maximum system capacity"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Security baseline testing verifies that systems meet minimum security configuration standards (hardening guides, CIS benchmarks) and helps maintain consistent security posture across the organization."
+      }
+    ]
+  }
+]

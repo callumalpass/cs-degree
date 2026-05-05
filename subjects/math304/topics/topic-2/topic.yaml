@@ -1,0 +1,41 @@
+id: math304-topic-2
+number: 2
+title: Cyclic Groups and Generators
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math304
+  - math.math304.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-cyclic-groups-def.md
+  - content/topic-2/02-generators.md
+  - content/topic-2/03-fundamental-theorem-cyclic.md
+  - content/topic-2/04-subgroups-cyclic.md
+  - content/topic-2/05-direct-products.md
+  - content/topic-2/06-classification.md
+  - content/topic-2/07-applications-cyclic.md
+activities:
+  quizzes:
+    - math304-quiz-2-1
+    - math304-quiz-2-2
+    - math304-quiz-2-3
+  exercises:
+    - math304-t2-ex01
+    - math304-t2-ex02
+    - math304-t2-ex03
+    - math304-t2-ex04
+    - math304-t2-ex05
+    - math304-t2-ex06
+    - math304-t2-ex07
+    - math304-t2-ex08
+    - math304-t2-ex09
+    - math304-t2-ex10
+    - math304-t2-ex11
+    - math304-t2-ex12
+    - math304-t2-ex13
+    - math304-t2-ex14
+    - math304-t2-ex15
+    - math304-t2-ex16
+  decks: []

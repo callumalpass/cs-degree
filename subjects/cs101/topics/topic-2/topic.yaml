@@ -1,0 +1,41 @@
+id: cs101-topic-2
+number: 2
+title: Control Flow (if/else, loops)
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs101
+  - cs.cs101.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-introduction.md
+  - content/topic-2/02-boolean-expressions.md
+  - content/topic-2/03-if-elif-else.md
+  - content/topic-2/04-for-loops-and-range.md
+  - content/topic-2/05-while-loops.md
+  - content/topic-2/06-loop-patterns.md
+  - content/topic-2/07-common-mistakes-best-practices.md
+activities:
+  quizzes:
+    - cs101-quiz-2
+    - cs101-quiz-2b
+    - cs101-quiz-2c
+  exercises:
+    - cs101-exercise-2
+    - cs101-t2-ex02
+    - cs101-t2-ex03
+    - cs101-t2-ex04
+    - cs101-t2-ex05
+    - cs101-t2-ex06
+    - cs101-t2-ex07
+    - cs101-t2-ex08
+    - cs101-t2-ex09
+    - cs101-t2-ex10
+    - cs101-t2-ex11
+    - cs101-t2-ex12
+    - cs101-t2-ex13
+    - cs101-t2-ex14
+    - cs101-t2-ex15
+    - cs101-t2-ex16
+  decks: []

@@ -1,0 +1,38 @@
+id: math402
+code: MATH402
+title: Numerical Methods
+category: math
+level: advanced
+year: 4
+semester: 1
+estimatedHours: 110
+version: 1
+description: Computational methods for solving mathematical problems that cannot be solved analytically. This course covers numerical solutions of equations, interpolation, numerical integration and differentiation, and numerical solutions of differential equations. Students implement algorithms and analyze error bounds and convergence.
+prerequisites:
+  subjects:
+    - math201
+    - math302
+    - cs101
+  concepts: []
+learningObjectives:
+  - Analyze numerical errors including truncation and round-off errors
+  - Implement root-finding algorithms including bisection, Newton's method, and secant method
+  - Apply interpolation methods including Lagrange and Newton polynomials
+  - Compute numerical derivatives and integrals using various quadrature rules
+  - Solve systems of linear equations using direct and iterative methods
+  - Implement numerical methods for ordinary differential equations
+  - Analyze convergence and stability of numerical algorithms
+conceptTags:
+  - math.math402
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - math402-midterm
+  - math402-final
+projectIds: []

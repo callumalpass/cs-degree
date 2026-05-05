@@ -1,0 +1,38 @@
+id: cs307
+code: CS307
+title: Security Fundamentals
+category: cs
+level: advanced
+year: 3
+semester: 2
+estimatedHours: 110
+version: 1
+description: Comprehensive introduction to computer security principles and practices. This course covers cryptography, authentication mechanisms, common vulnerabilities, secure coding practices, network security, and security testing. Students learn to identify and mitigate security risks in software systems.
+prerequisites:
+  subjects:
+    - cs302
+    - cs301
+  concepts: []
+learningObjectives:
+  - Understand fundamental cryptographic algorithms including symmetric and asymmetric encryption
+  - Implement authentication and authorization mechanisms
+  - Identify common vulnerabilities such as SQL injection, XSS, and buffer overflows
+  - Apply secure coding practices to prevent security flaws
+  - Understand network security protocols including TLS/SSL
+  - Perform security testing and vulnerability assessment
+  - Apply security principles to system design
+conceptTags:
+  - cs.cs307
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - cs307-midterm
+  - cs307-final
+projectIds:
+  - cs307-project-1

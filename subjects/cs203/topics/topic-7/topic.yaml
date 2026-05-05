@@ -1,0 +1,41 @@
+id: cs203-topic-7
+number: 7
+title: Computational Complexity
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs203
+  - cs.cs203.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-time-complexity.md
+  - content/topic-7/02-class-p.md
+  - content/topic-7/03-class-np.md
+  - content/topic-7/04-p-vs-np.md
+  - content/topic-7/05-np-completeness.md
+  - content/topic-7/06-polynomial-reductions.md
+  - content/topic-7/07-space-complexity.md
+activities:
+  quizzes:
+    - cs203-topic-7-quiz-1
+    - cs203-topic-7-quiz-2
+    - cs203-topic-7-quiz-3
+  exercises:
+    - cs203-t7-ex1
+    - cs203-t7-ex2
+    - cs203-t7-ex3
+    - cs203-t7-ex4
+    - cs203-t7-ex5
+    - cs203-t7-ex6
+    - cs203-t7-ex7
+    - cs203-t7-ex8
+    - cs203-t7-ex9
+    - cs203-t7-ex10
+    - cs203-t7-ex11
+    - cs203-t7-ex12
+    - cs203-t7-ex13
+    - cs203-t7-ex14
+    - cs203-t7-ex15
+    - cs203-t7-ex16
+  decks: []

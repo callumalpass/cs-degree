@@ -1,0 +1,38 @@
+id: cs405
+code: CS405
+title: Cloud Computing
+category: cs
+level: advanced
+year: 4
+semester: 1
+estimatedHours: 120
+version: 1
+description: Comprehensive study of cloud computing technologies and architectures. This course covers virtualization, containerization, serverless computing, cloud storage, cloud-native design patterns, and major cloud platforms (AWS, Azure, GCP). Students learn to build and deploy scalable cloud applications.
+prerequisites:
+  subjects:
+    - cs301
+    - cs302
+  concepts: []
+learningObjectives:
+  - Understand virtualization technologies and hypervisors
+  - Build and deploy containerized applications using Docker and Kubernetes
+  - Implement serverless functions and event-driven architectures
+  - Design cloud storage solutions and understand CAP theorem tradeoffs
+  - Apply cloud-native design patterns for scalability and resilience
+  - Use Infrastructure as Code for cloud resource management
+  - Optimize cloud costs and performance
+conceptTags:
+  - cs.cs405
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - cs405-exam-midterm
+  - cs405-exam-final
+projectIds:
+  - cs405-project-1

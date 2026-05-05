@@ -1,0 +1,41 @@
+id: math202-topic-6
+number: 6
+title: Regression Analysis
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math202
+  - math.math202.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-simple-linear-regression.md
+  - content/topic-6/02-regression-inference.md
+  - content/topic-6/03-model-diagnostics.md
+  - content/topic-6/04-correlation-determination.md
+  - content/topic-6/05-multiple-regression.md
+  - content/topic-6/06-model-selection.md
+  - content/topic-6/07-regression-applications.md
+activities:
+  quizzes:
+    - math202-quiz-6a
+    - math202-quiz-6b
+    - math202-quiz-6c
+  exercises:
+    - math202-t6-ex01
+    - math202-t6-ex02
+    - math202-t6-ex03
+    - math202-t6-ex04
+    - math202-t6-ex05
+    - math202-t6-ex06
+    - math202-t6-ex07
+    - math202-t6-ex08
+    - math202-t6-ex09
+    - math202-t6-ex10
+    - math202-t6-ex11
+    - math202-t6-ex12
+    - math202-t6-ex13
+    - math202-t6-ex14
+    - math202-t6-ex15
+    - math202-t6-ex16
+  decks: []

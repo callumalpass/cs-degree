@@ -1,0 +1,37 @@
+id: math301
+code: MATH301
+title: Multivariable Calculus
+category: math
+level: advanced
+year: 3
+semester: 1
+estimatedHours: 120
+version: 1
+description: Extension of calculus to functions of several variables. This course covers partial derivatives, multiple integrals, vector calculus, and the fundamental theorems of vector analysis. Students learn to analyze surfaces, optimize multivariable functions, and apply vector calculus to physics and engineering problems.
+prerequisites:
+  subjects:
+    - math204
+    - math201
+  concepts: []
+learningObjectives:
+  - Compute partial derivatives and directional derivatives of multivariable functions
+  - Apply the gradient, divergence, and curl operators to vector fields
+  - Optimize functions of several variables using Lagrange multipliers
+  - Evaluate double and triple integrals in various coordinate systems
+  - Compute line integrals and surface integrals
+  - Apply Green's Theorem, Stokes' Theorem, and the Divergence Theorem
+  - Model physical phenomena using multivariable calculus
+conceptTags:
+  - math.math301
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - math301-midterm
+  - math301-final
+projectIds: []

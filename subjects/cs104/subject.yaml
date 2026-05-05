@@ -1,0 +1,37 @@
+id: cs104
+code: CS104
+title: Data Structures
+category: cs
+level: introductory
+year: 1
+semester: 2
+estimatedHours: 120
+version: 1
+description: Comprehensive study of fundamental data structures and their implementations. Topics include arrays, linked lists, stacks, queues, trees, heaps, hash tables, and graphs. Students learn to choose appropriate data structures for different problems and analyze their time and space complexity.
+prerequisites:
+  subjects:
+    - cs103
+  concepts: []
+learningObjectives:
+  - Implement and analyze arrays, dynamic arrays, and linked lists
+  - Design and implement stack and queue data structures with various backing stores
+  - Build and traverse binary trees, binary search trees, and balanced trees
+  - Implement heap data structures and understand priority queues
+  - Design hash tables with different collision resolution strategies
+  - Represent and traverse graphs using adjacency matrices and adjacency lists
+  - Analyze time and space complexity of data structure operations
+conceptTags:
+  - cs.cs104
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - cs104-exam-midterm
+  - cs104-exam-final
+projectIds:
+  - cs104-project-1

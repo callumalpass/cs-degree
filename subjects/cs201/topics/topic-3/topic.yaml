@@ -1,0 +1,41 @@
+id: cs201-topic-3
+number: 3
+title: Searching Algorithms
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs201
+  - cs.cs201.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-binary-search.md
+  - content/topic-3/02-hash-based-search.md
+  - content/topic-3/03-search-trees.md
+  - content/topic-3/04-string-search.md
+  - content/topic-3/05-interpolation-exponential.md
+  - content/topic-3/06-bloom-filters.md
+  - content/topic-3/07-order-statistics.md
+activities:
+  quizzes:
+    - cs201-quiz-3-1
+    - cs201-quiz-3-2
+    - cs201-quiz-3-3
+  exercises:
+    - cs201-ex-3-1
+    - cs201-ex-3-2
+    - cs201-ex-3-3
+    - cs201-ex-3-4
+    - cs201-ex-3-5
+    - cs201-ex-3-6
+    - cs201-ex-3-7
+    - cs201-ex-3-8
+    - cs201-ex-3-9
+    - cs201-ex-3-10
+    - cs201-ex-3-11
+    - cs201-ex-3-12
+    - cs201-ex-3-13
+    - cs201-ex-3-14
+    - cs201-ex-3-15
+    - cs201-ex-3-16
+  decks: []

@@ -1,0 +1,36 @@
+id: cs102
+code: CS102
+title: Computer Systems Fundamentals
+category: cs
+level: introductory
+year: 1
+semester: 1
+estimatedHours: 90
+version: 1
+description: Explore how computers represent and process information at the hardware level. This course covers number systems, binary arithmetic, data representation, Boolean logic, basic computer architecture, and memory organization. Students gain foundational knowledge of how software interacts with hardware.
+prerequisites:
+  subjects: []
+  concepts: []
+learningObjectives:
+  - Convert numbers between binary, octal, decimal, and hexadecimal systems
+  - Perform binary arithmetic operations including addition, subtraction, and two's complement
+  - Understand data representation for integers, floating-point numbers, and characters
+  - Apply Boolean algebra and design simple logic circuits
+  - Describe basic computer architecture including CPU, memory, and I/O
+  - Explain memory hierarchy and the role of cache memory
+  - Understand the fetch-decode-execute cycle and instruction execution
+conceptTags:
+  - cs.cs102
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - cs102-midterm
+  - cs102-final
+projectIds:
+  - cs102-project-3

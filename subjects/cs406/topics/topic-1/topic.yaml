@@ -1,0 +1,41 @@
+id: cs406-topic-1
+number: 1
+title: AI Fundamentals
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs406
+  - cs.cs406.topic1
+content:
+  - content/topic-1.md
+  - content/topic-1/01-ai-introduction.md
+  - content/topic-1/02-intelligent-agents.md
+  - content/topic-1/03-environments.md
+  - content/topic-1/04-agent-architectures.md
+  - content/topic-1/05-problem-solving.md
+  - content/topic-1/06-ai-ethics.md
+  - content/topic-1/07-ai-applications.md
+activities:
+  quizzes:
+    - cs406-quiz-1a
+    - cs406-quiz-1b
+    - cs406-quiz-1c
+  exercises:
+    - cs406-t1-ex01
+    - cs406-t1-ex02
+    - cs406-t1-ex03
+    - cs406-t1-ex04
+    - cs406-t1-ex05
+    - cs406-t1-ex06
+    - cs406-t1-ex07
+    - cs406-t1-ex08
+    - cs406-t1-ex09
+    - cs406-t1-ex10
+    - cs406-t1-ex11
+    - cs406-t1-ex12
+    - cs406-t1-ex13
+    - cs406-t1-ex14
+    - cs406-t1-ex15
+    - cs406-t1-ex16
+  decks: []

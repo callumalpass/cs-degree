@@ -1,0 +1,41 @@
+id: math301-topic-3
+number: 3
+title: Gradient, Directional Derivatives, and Tangent Planes
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math301
+  - math.math301.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-gradient-vector.md
+  - content/topic-3/02-directional-derivatives.md
+  - content/topic-3/03-tangent-planes.md
+  - content/topic-3/04-linear-approximation.md
+  - content/topic-3/05-level-curves-surfaces.md
+  - content/topic-3/06-normal-vectors.md
+  - content/topic-3/07-applications-gradient.md
+activities:
+  quizzes:
+    - math301-quiz-3-1
+    - math301-quiz-3-2
+    - math301-quiz-3-3
+  exercises:
+    - math301-t3-ex01
+    - math301-t3-ex02
+    - math301-t3-ex03
+    - math301-t3-ex04
+    - math301-t3-ex05
+    - math301-t3-ex06
+    - math301-t3-ex07
+    - math301-t3-ex08
+    - math301-t3-ex09
+    - math301-t3-ex10
+    - math301-t3-ex11
+    - math301-t3-ex12
+    - math301-t3-ex13
+    - math301-t3-ex14
+    - math301-t3-ex15
+    - math301-t3-ex16
+  decks: []

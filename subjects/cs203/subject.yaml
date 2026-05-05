@@ -1,0 +1,40 @@
+id: cs203
+code: CS203
+title: Theory of Computation
+category: cs
+level: intermediate
+year: 2
+semester: 1
+estimatedHours: 100
+version: 1
+description: Theoretical foundations of computer science including formal languages, automata theory, computability, and complexity. This course covers finite automata, regular languages, context-free grammars, Turing machines, and decidability. Students explore the fundamental limits of computation.
+prerequisites:
+  subjects:
+    - math101
+    - cs104
+  concepts: []
+learningObjectives:
+  - Design finite automata (DFA, NFA) and prove language recognition
+  - Construct regular expressions and convert between representations
+  - Design context-free grammars and pushdown automata
+  - Understand Turing machines and their computational power
+  - Prove decidability and undecidability of problems
+  - Apply the Church-Turing thesis to computational problems
+  - Classify problems by computational complexity
+conceptTags:
+  - cs.cs203
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - cs203-midterm
+  - cs203-final
+projectIds:
+  - cs203-project-1
+  - cs203-project-2
+  - cs203-project-3

@@ -1,0 +1,36 @@
+id: math403
+code: MATH403
+title: Introduction to Topology
+category: math
+level: advanced
+year: 4
+semester: 2
+estimatedHours: 110
+version: 1
+description: Introduction to point-set topology and its applications. This course covers topological spaces, continuity, connectedness, compactness, and metric spaces. Topology provides a foundation for advanced mathematics and has applications in data analysis, robotics, and theoretical computer science.
+prerequisites:
+  subjects:
+    - math303
+  concepts: []
+learningObjectives:
+  - Define and work with topological spaces and their basic properties
+  - Understand bases, subbases, and methods for generating topologies
+  - Characterize continuous functions in topological terms
+  - Analyze connectedness and path-connectedness of spaces
+  - Apply compactness and understand its consequences
+  - Work with metric spaces and understand the relationship to topological spaces
+  - Explore applications of topology to computer science and data analysis
+conceptTags:
+  - math.math403
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - math403-exam-midterm
+  - math403-exam-final
+projectIds: []

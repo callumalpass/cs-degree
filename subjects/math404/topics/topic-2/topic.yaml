@@ -1,0 +1,41 @@
+id: math404-topic-2
+number: 2
+title: Linear Programming
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math404
+  - math.math404.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-lp-formulation.md
+  - content/topic-2/02-graphical-method.md
+  - content/topic-2/03-simplex-algorithm.md
+  - content/topic-2/04-simplex-tableau.md
+  - content/topic-2/05-degeneracy.md
+  - content/topic-2/06-sensitivity-analysis.md
+  - content/topic-2/07-interior-point.md
+activities:
+  quizzes:
+    - math404-quiz-2a
+    - math404-quiz-2b
+    - math404-quiz-2c
+  exercises:
+    - math404-t2-ex01
+    - math404-t2-ex02
+    - math404-t2-ex03
+    - math404-t2-ex04
+    - math404-t2-ex05
+    - math404-t2-ex06
+    - math404-t2-ex07
+    - math404-t2-ex08
+    - math404-t2-ex09
+    - math404-t2-ex10
+    - math404-t2-ex11
+    - math404-t2-ex12
+    - math404-t2-ex13
+    - math404-t2-ex14
+    - math404-t2-ex15
+    - math404-t2-ex16
+  decks: []

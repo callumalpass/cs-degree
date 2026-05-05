@@ -1,0 +1,41 @@
+id: math102-topic-2
+number: 2
+title: Recurrence Relations
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math102
+  - math.math102.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-recurrence-basics.md
+  - content/topic-2/02-linear-homogeneous.md
+  - content/topic-2/03-non-homogeneous.md
+  - content/topic-2/04-master-theorem.md
+  - content/topic-2/05-generating-functions.md
+  - content/topic-2/06-solving-techniques.md
+  - content/topic-2/07-applications.md
+activities:
+  quizzes:
+    - math102-q2
+    - math102-q2b
+    - math102-q2c
+  exercises:
+    - math102-e2
+    - math102-t2-ex02
+    - math102-t2-ex03
+    - math102-t2-ex04
+    - math102-t2-ex05
+    - math102-t2-ex06
+    - math102-t2-ex07
+    - math102-t2-ex08
+    - math102-t2-ex09
+    - math102-t2-ex10
+    - math102-t2-ex11
+    - math102-t2-ex12
+    - math102-t2-ex13
+    - math102-t2-ex14
+    - math102-t2-ex15
+    - math102-t2-ex16
+  decks: []

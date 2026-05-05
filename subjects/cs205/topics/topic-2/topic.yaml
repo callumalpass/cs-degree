@@ -1,0 +1,41 @@
+id: cs205-topic-2
+number: 2
+title: SQL Fundamentals
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs205
+  - cs.cs205.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-ddl-fundamentals.md
+  - content/topic-2/02-select-queries.md
+  - content/topic-2/03-data-manipulation.md
+  - content/topic-2/04-aggregation-grouping.md
+  - content/topic-2/05-views-stored-procedures.md
+  - content/topic-2/06-constraints-triggers.md
+  - content/topic-2/07-sql-functions-expressions.md
+activities:
+  quizzes:
+    - cs205-quiz-2-1
+    - cs205-quiz-2-2
+    - cs205-quiz-2-3
+  exercises:
+    - cs205-ex-2-1
+    - cs205-ex-2-2
+    - cs205-ex-2-3
+    - cs205-ex-2-4
+    - cs205-ex-2-5
+    - cs205-ex-2-6
+    - cs205-ex-2-7
+    - cs205-ex-2-8
+    - cs205-ex-2-9
+    - cs205-ex-2-10
+    - cs205-ex-2-11
+    - cs205-ex-2-12
+    - cs205-ex-2-13
+    - cs205-ex-2-14
+    - cs205-ex-2-15
+    - cs205-ex-2-16
+  decks: []

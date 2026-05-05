@@ -1,0 +1,41 @@
+id: cs202-topic-4
+number: 4
+title: Pipelining
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs202
+  - cs.cs202.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-introduction.md
+  - content/topic-4/02-hazards.md
+  - content/topic-4/03-forwarding.md
+  - content/topic-4/04-branch-prediction.md
+  - content/topic-4/05-exceptions.md
+  - content/topic-4/06-advanced.md
+  - content/topic-4/07-performance.md
+activities:
+  quizzes:
+    - cs202-topic4-quiz1
+    - cs202-topic4-quiz2
+    - cs202-topic4-quiz3
+  exercises:
+    - cs202-t4-ex1
+    - cs202-t4-ex2
+    - cs202-t4-ex3
+    - cs202-t4-ex4
+    - cs202-t4-ex5
+    - cs202-t4-ex6
+    - cs202-t4-ex7
+    - cs202-t4-ex8
+    - cs202-t4-ex9
+    - cs202-t4-ex10
+    - cs202-t4-ex11
+    - cs202-t4-ex12
+    - cs202-t4-ex13
+    - cs202-t4-ex14
+    - cs202-t4-ex15
+    - cs202-t4-ex16
+  decks: []

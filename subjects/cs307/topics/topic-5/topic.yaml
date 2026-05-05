@@ -1,0 +1,41 @@
+id: cs307-topic-5
+number: 5
+title: Secure Coding Practices
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs307
+  - cs.cs307.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-secure-coding-principles.md
+  - content/topic-5/02-input-validation.md
+  - content/topic-5/03-output-encoding.md
+  - content/topic-5/04-error-handling.md
+  - content/topic-5/05-memory-safety.md
+  - content/topic-5/06-secure-dependencies.md
+  - content/topic-5/07-code-review-analysis.md
+activities:
+  quizzes:
+    - cs307-quiz-5-1
+    - cs307-quiz-5-2
+    - cs307-quiz-5-3
+  exercises:
+    - cs307-t5-ex01
+    - cs307-t5-ex02
+    - cs307-t5-ex03
+    - cs307-t5-ex04
+    - cs307-t5-ex05
+    - cs307-t5-ex06
+    - cs307-t5-ex07
+    - cs307-t5-ex08
+    - cs307-t5-ex09
+    - cs307-t5-ex10
+    - cs307-t5-ex11
+    - cs307-t5-ex12
+    - cs307-t5-ex13
+    - cs307-t5-ex14
+    - cs307-t5-ex15
+    - cs307-t5-ex16
+  decks: []

@@ -1,0 +1,41 @@
+id: cs302-topic-1
+number: 1
+title: Network Architecture and OSI Model
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs302
+  - cs.cs302.topic1
+content:
+  - content/topic-1.md
+  - content/topic-1/01-introduction.md
+  - content/topic-1/02-osi-model.md
+  - content/topic-1/03-tcp-ip-model.md
+  - content/topic-1/04-network-types.md
+  - content/topic-1/05-network-devices.md
+  - content/topic-1/06-addressing-fundamentals.md
+  - content/topic-1/07-standards-organizations.md
+activities:
+  quizzes:
+    - cs302-quiz-1a
+    - cs302-quiz-1b
+    - cs302-quiz-1c
+  exercises:
+    - cs302-t1-ex01
+    - cs302-t1-ex02
+    - cs302-t1-ex03
+    - cs302-t1-ex04
+    - cs302-t1-ex05
+    - cs302-t1-ex06
+    - cs302-t1-ex07
+    - cs302-t1-ex08
+    - cs302-t1-ex09
+    - cs302-t1-ex10
+    - cs302-t1-ex11
+    - cs302-t1-ex12
+    - cs302-t1-ex13
+    - cs302-t1-ex14
+    - cs302-t1-ex15
+    - cs302-t1-ex16
+  decks: []

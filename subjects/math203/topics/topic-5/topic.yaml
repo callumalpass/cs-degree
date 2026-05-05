@@ -1,0 +1,45 @@
+id: math203-topic-5
+number: 5
+title: Optimization Problems
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math203
+  - math.math203.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-optimization-introduction.md
+  - content/topic-5/02-geometric-optimization.md
+  - content/topic-5/03-distance-optimization.md
+  - content/topic-5/04-applied-optimization.md
+  - content/topic-5/05-optimization-strategies.md
+  - content/topic-5/06-business-optimization.md
+  - content/topic-5/07-optimization-summary.md
+activities:
+  quizzes:
+    - math203-quiz-5a
+    - math203-quiz-5b
+    - math203-quiz-5c
+  exercises:
+    - math203-t5-drill-1
+    - math203-t5-drill-2
+    - math203-t5-drill-3
+    - math203-t5-drill-4
+    - math203-t5-ex01
+    - math203-t5-ex02
+    - math203-t5-ex03
+    - math203-t5-ex04
+    - math203-t5-ex05
+    - math203-t5-ex06
+    - math203-t5-ex07
+    - math203-t5-ex08
+    - math203-t5-ex09
+    - math203-t5-ex10
+    - math203-t5-ex11
+    - math203-t5-ex12
+    - math203-t5-ex13
+    - math203-t5-ex14
+    - math203-t5-ex15
+    - math203-t5-ex16
+  decks: []

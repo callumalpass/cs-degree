@@ -1,0 +1,41 @@
+id: math301-topic-1
+number: 1
+title: Vectors and Vector-Valued Functions
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math301
+  - math.math301.topic1
+content:
+  - content/topic-1.md
+  - content/topic-1/01-vectors-introduction.md
+  - content/topic-1/02-vector-operations.md
+  - content/topic-1/03-dot-product.md
+  - content/topic-1/04-cross-product.md
+  - content/topic-1/05-lines-planes.md
+  - content/topic-1/06-vector-valued-functions.md
+  - content/topic-1/07-arc-length-curvature.md
+activities:
+  quizzes:
+    - math301-quiz-1-1
+    - math301-quiz-1-2
+    - math301-quiz-1-3
+  exercises:
+    - math301-t1-ex01
+    - math301-t1-ex02
+    - math301-t1-ex03
+    - math301-t1-ex04
+    - math301-t1-ex05
+    - math301-t1-ex06
+    - math301-t1-ex07
+    - math301-t1-ex08
+    - math301-t1-ex09
+    - math301-t1-ex10
+    - math301-t1-ex11
+    - math301-t1-ex12
+    - math301-t1-ex13
+    - math301-t1-ex14
+    - math301-t1-ex15
+    - math301-t1-ex16
+  decks: []

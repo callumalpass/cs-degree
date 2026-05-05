@@ -1,0 +1,41 @@
+id: cs105-topic-3
+number: 3
+title: Memory Management
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs105
+  - cs.cs105.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-stack-vs-heap.md
+  - content/topic-3/02-malloc-free.md
+  - content/topic-3/03-calloc-realloc.md
+  - content/topic-3/04-memory-debugging.md
+  - content/topic-3/05-common-errors.md
+  - content/topic-3/06-memory-pools.md
+  - content/topic-3/07-memory-best-practices.md
+activities:
+  quizzes:
+    - cs105-quiz-3
+    - cs105-quiz-3b
+    - cs105-quiz-3c
+  exercises:
+    - cs105-exercise-3
+    - cs105-t3-ex02
+    - cs105-t3-ex03
+    - cs105-t3-ex04
+    - cs105-t3-ex05
+    - cs105-t3-ex06
+    - cs105-t3-ex07
+    - cs105-t3-ex08
+    - cs105-t3-ex09
+    - cs105-t3-ex10
+    - cs105-t3-ex11
+    - cs105-t3-ex12
+    - cs105-t3-ex13
+    - cs105-t3-ex14
+    - cs105-t3-ex15
+    - cs105-t3-ex16
+  decks: []

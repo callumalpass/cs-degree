@@ -1,0 +1,41 @@
+id: math301-topic-5
+number: 5
+title: Multiple Integrals
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math301
+  - math.math301.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-double-integrals-rectangles.md
+  - content/topic-5/02-iterated-integrals.md
+  - content/topic-5/03-double-integrals-general.md
+  - content/topic-5/04-polar-coordinates.md
+  - content/topic-5/05-triple-integrals.md
+  - content/topic-5/06-cylindrical-spherical.md
+  - content/topic-5/07-change-of-variables.md
+activities:
+  quizzes:
+    - math301-quiz-5-1
+    - math301-quiz-5-2
+    - math301-quiz-5-3
+  exercises:
+    - math301-t5-ex01
+    - math301-t5-ex02
+    - math301-t5-ex03
+    - math301-t5-ex04
+    - math301-t5-ex05
+    - math301-t5-ex06
+    - math301-t5-ex07
+    - math301-t5-ex08
+    - math301-t5-ex09
+    - math301-t5-ex10
+    - math301-t5-ex11
+    - math301-t5-ex12
+    - math301-t5-ex13
+    - math301-t5-ex14
+    - math301-t5-ex15
+    - math301-t5-ex16
+  decks: []

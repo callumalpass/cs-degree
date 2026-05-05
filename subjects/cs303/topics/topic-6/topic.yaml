@@ -1,0 +1,41 @@
+id: cs303-topic-6
+number: 6
+title: Memory Management
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs303
+  - cs.cs303.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-memory-overview.md
+  - content/topic-6/02-manual-management.md
+  - content/topic-6/03-reference-counting.md
+  - content/topic-6/04-garbage-collection.md
+  - content/topic-6/05-generational-gc.md
+  - content/topic-6/06-region-based.md
+  - content/topic-6/07-modern-approaches.md
+activities:
+  quizzes:
+    - cs303-t6-quiz-1
+    - cs303-t6-quiz-2
+    - cs303-t6-quiz-3
+  exercises:
+    - cs303-ex-6-1
+    - cs303-ex-6-2
+    - cs303-ex-6-3
+    - cs303-ex-6-4
+    - cs303-ex-6-5
+    - cs303-ex-6-6
+    - cs303-ex-6-7
+    - cs303-ex-6-8
+    - cs303-ex-6-9
+    - cs303-ex-6-10
+    - cs303-ex-6-11
+    - cs303-ex-6-12
+    - cs303-ex-6-13
+    - cs303-ex-6-14
+    - cs303-ex-6-15
+    - cs303-ex-6-16
+  decks: []

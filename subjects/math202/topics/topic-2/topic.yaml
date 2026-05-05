@@ -1,0 +1,41 @@
+id: math202-topic-2
+number: 2
+title: Random Variables
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math202
+  - math.math202.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-discrete-random-variables.md
+  - content/topic-2/02-continuous-random-variables.md
+  - content/topic-2/03-expected-value.md
+  - content/topic-2/04-variance-standard-deviation.md
+  - content/topic-2/05-moments-mgf.md
+  - content/topic-2/06-joint-distributions.md
+  - content/topic-2/07-covariance-correlation.md
+activities:
+  quizzes:
+    - math202-quiz-2a
+    - math202-quiz-2b
+    - math202-quiz-2c
+  exercises:
+    - math202-t2-ex01
+    - math202-t2-ex02
+    - math202-t2-ex03
+    - math202-t2-ex04
+    - math202-t2-ex05
+    - math202-t2-ex06
+    - math202-t2-ex07
+    - math202-t2-ex08
+    - math202-t2-ex09
+    - math202-t2-ex10
+    - math202-t2-ex11
+    - math202-t2-ex12
+    - math202-t2-ex13
+    - math202-t2-ex14
+    - math202-t2-ex15
+    - math202-t2-ex16
+  decks: []

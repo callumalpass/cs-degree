@@ -1,0 +1,41 @@
+id: cs301-topic-6
+number: 6
+title: Memory Management
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs301
+  - cs.cs301.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-memory-basics.md
+  - content/topic-6/02-contiguous-allocation.md
+  - content/topic-6/03-paging.md
+  - content/topic-6/04-page-tables.md
+  - content/topic-6/05-tlb.md
+  - content/topic-6/06-segmentation.md
+  - content/topic-6/07-swapping.md
+activities:
+  quizzes:
+    - cs301-q6-1
+    - cs301-q6-2
+    - cs301-q6-3
+  exercises:
+    - cs301-ex-6-1
+    - cs301-ex-6-2
+    - cs301-ex-6-3
+    - cs301-ex-6-4
+    - cs301-ex-6-5
+    - cs301-ex-6-6
+    - cs301-ex-6-7
+    - cs301-ex-6-8
+    - cs301-ex-6-9
+    - cs301-ex-6-10
+    - cs301-ex-6-11
+    - cs301-ex-6-12
+    - cs301-ex-6-13
+    - cs301-ex-6-14
+    - cs301-ex-6-15
+    - cs301-ex-6-16
+  decks: []

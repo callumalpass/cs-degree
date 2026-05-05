@@ -1,0 +1,41 @@
+id: cs103-topic-5
+number: 5
+title: Design Patterns Intro
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs103
+  - cs.cs103.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-introduction.md
+  - content/topic-5/02-singleton.md
+  - content/topic-5/03-factory.md
+  - content/topic-5/04-observer.md
+  - content/topic-5/05-strategy.md
+  - content/topic-5/06-decorator-pattern.md
+  - content/topic-5/07-when-not-to-use.md
+activities:
+  quizzes:
+    - cs103-quiz-5
+    - cs103-quiz-5b
+    - cs103-quiz-5c
+  exercises:
+    - cs103-ex-5
+    - cs103-t5-ex02
+    - cs103-t5-ex03
+    - cs103-t5-ex04
+    - cs103-t5-ex05
+    - cs103-t5-ex06
+    - cs103-t5-ex07
+    - cs103-t5-ex08
+    - cs103-t5-ex09
+    - cs103-t5-ex10
+    - cs103-t5-ex11
+    - cs103-t5-ex12
+    - cs103-t5-ex13
+    - cs103-t5-ex14
+    - cs103-t5-drill-1
+    - cs103-t5-drill-2
+  decks: []

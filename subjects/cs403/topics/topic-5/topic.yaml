@@ -1,0 +1,41 @@
+id: cs403-topic-5
+number: 5
+title: Advanced Dynamic Programming
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs403
+  - cs.cs403.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-max-flow-intro.md
+  - content/topic-5/02-push-relabel.md
+  - content/topic-5/03-bipartite-matching.md
+  - content/topic-5/04-min-cost-flow.md
+  - content/topic-5/05-circulation.md
+  - content/topic-5/06-multi-commodity-flow.md
+  - content/topic-5/07-flow-applications.md
+activities:
+  quizzes:
+    - cs403-quiz-5-1
+    - cs403-quiz-5-2
+    - cs403-quiz-5-3
+  exercises:
+    - cs403-t5-ex01
+    - cs403-t5-ex02
+    - cs403-t5-ex03
+    - cs403-t5-ex04
+    - cs403-t5-ex05
+    - cs403-t5-ex06
+    - cs403-t5-ex07
+    - cs403-t5-ex08
+    - cs403-t5-ex09
+    - cs403-t5-ex10
+    - cs403-t5-ex11
+    - cs403-t5-ex12
+    - cs403-t5-ex13
+    - cs403-t5-ex14
+    - cs403-t5-ex15
+    - cs403-t5-ex16
+  decks: []

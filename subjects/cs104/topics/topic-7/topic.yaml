@@ -1,0 +1,41 @@
+id: cs104-topic-7
+number: 7
+title: Heaps and Priority Queues
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs104
+  - cs.cs104.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-heap-fundamentals.md
+  - content/topic-7/02-heap-operations.md
+  - content/topic-7/03-priority-queues.md
+  - content/topic-7/04-heap-applications.md
+  - content/topic-7/05-heap-variants.md
+  - content/topic-7/06-heap-advanced.md
+  - content/topic-7/07-heap-problems.md
+activities:
+  quizzes:
+    - cs104-quiz-7a
+    - cs104-quiz-7b
+    - cs104-quiz-7c
+  exercises:
+    - cs104-t7-ex01
+    - cs104-t7-ex02
+    - cs104-t7-ex03
+    - cs104-t7-ex04
+    - cs104-t7-ex05
+    - cs104-t7-ex06
+    - cs104-t7-ex07
+    - cs104-t7-ex08
+    - cs104-t7-ex09
+    - cs104-t7-ex10
+    - cs104-t7-ex11
+    - cs104-t7-ex12
+    - cs104-t7-ex13
+    - cs104-t7-ex14
+    - cs104-t7-ex15
+    - cs104-t7-ex16
+  decks: []

@@ -1,0 +1,41 @@
+id: cs103-topic-2
+number: 2
+title: Encapsulation
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs103
+  - cs.cs103.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-introduction.md
+  - content/topic-2/02-unprotected-data.md
+  - content/topic-2/03-access-conventions.md
+  - content/topic-2/04-properties.md
+  - content/topic-2/05-validation-patterns.md
+  - content/topic-2/06-advanced-properties.md
+  - content/topic-2/07-mistakes-best-practices.md
+activities:
+  quizzes:
+    - cs103-quiz-2
+    - cs103-quiz-2b
+    - cs103-quiz-2c
+  exercises:
+    - cs103-ex-2
+    - cs103-t2-ex02
+    - cs103-t2-ex03
+    - cs103-t2-ex04
+    - cs103-t2-ex05
+    - cs103-t2-ex06
+    - cs103-t2-ex07
+    - cs103-t2-ex08
+    - cs103-t2-ex09
+    - cs103-t2-ex10
+    - cs103-t2-ex11
+    - cs103-t2-ex12
+    - cs103-t2-ex13
+    - cs103-t2-ex14
+    - cs103-t2-drill-1
+    - cs103-t2-drill-2
+  decks: []

@@ -1,0 +1,41 @@
+id: cs302-topic-4
+number: 4
+title: Routing Algorithms
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs302
+  - cs.cs302.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-routing-concepts.md
+  - content/topic-4/02-distance-vector.md
+  - content/topic-4/03-link-state.md
+  - content/topic-4/04-dijkstra.md
+  - content/topic-4/05-ospf.md
+  - content/topic-4/06-bgp.md
+  - content/topic-4/07-routing-practice.md
+activities:
+  quizzes:
+    - cs302-quiz-4a
+    - cs302-quiz-4b
+    - cs302-quiz-4c
+  exercises:
+    - cs302-t4-ex01
+    - cs302-t4-ex02
+    - cs302-t4-ex03
+    - cs302-t4-ex04
+    - cs302-t4-ex05
+    - cs302-t4-ex06
+    - cs302-t4-ex07
+    - cs302-t4-ex08
+    - cs302-t4-ex09
+    - cs302-t4-ex10
+    - cs302-t4-ex11
+    - cs302-t4-ex12
+    - cs302-t4-ex13
+    - cs302-t4-ex14
+    - cs302-t4-ex15
+    - cs302-t4-ex16
+  decks: []

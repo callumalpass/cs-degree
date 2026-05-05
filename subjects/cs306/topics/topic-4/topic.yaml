@@ -1,0 +1,41 @@
+id: cs306-topic-4
+number: 4
+title: Rasterization
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs306
+  - cs.cs306.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-rasterization-intro.md
+  - content/topic-4/02-line-drawing.md
+  - content/topic-4/03-polygon-filling.md
+  - content/topic-4/04-depth-buffering.md
+  - content/topic-4/05-antialiasing.md
+  - content/topic-4/06-triangle-rasterization.md
+  - content/topic-4/07-fragment-operations.md
+activities:
+  quizzes:
+    - cs306-quiz-4-1
+    - cs306-quiz-4-2
+    - cs306-quiz-4-3
+  exercises:
+    - cs306-t4-ex01
+    - cs306-t4-ex02
+    - cs306-t4-ex03
+    - cs306-t4-ex04
+    - cs306-t4-ex05
+    - cs306-t4-ex06
+    - cs306-t4-ex07
+    - cs306-t4-ex08
+    - cs306-t4-ex09
+    - cs306-t4-ex10
+    - cs306-t4-ex11
+    - cs306-t4-ex12
+    - cs306-t4-ex13
+    - cs306-t4-ex14
+    - cs306-t4-ex15
+    - cs306-t4-ex16
+  decks: []

@@ -1,0 +1,41 @@
+id: cs301-topic-3
+number: 3
+title: CPU Scheduling
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs301
+  - cs.cs301.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-scheduling-concepts.md
+  - content/topic-3/02-fcfs-sjf.md
+  - content/topic-3/03-round-robin.md
+  - content/topic-3/04-priority-scheduling.md
+  - content/topic-3/05-multilevel-queue.md
+  - content/topic-3/06-multiprocessor-scheduling.md
+  - content/topic-3/07-realtime-scheduling.md
+activities:
+  quizzes:
+    - cs301-q3-1
+    - cs301-q3-2
+    - cs301-q3-3
+  exercises:
+    - cs301-ex-3-1
+    - cs301-ex-3-2
+    - cs301-ex-3-3
+    - cs301-ex-3-4
+    - cs301-ex-3-5
+    - cs301-ex-3-6
+    - cs301-ex-3-7
+    - cs301-ex-3-8
+    - cs301-ex-3-9
+    - cs301-ex-3-10
+    - cs301-ex-3-11
+    - cs301-ex-3-12
+    - cs301-ex-3-13
+    - cs301-ex-3-14
+    - cs301-ex-3-15
+    - cs301-ex-3-16
+  decks: []

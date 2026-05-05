@@ -1,0 +1,41 @@
+id: cs406-topic-6
+number: 6
+title: Knowledge Representation
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs406
+  - cs.cs406.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-logic-introduction.md
+  - content/topic-6/02-propositional-logic.md
+  - content/topic-6/03-first-order-logic.md
+  - content/topic-6/04-inference.md
+  - content/topic-6/05-resolution.md
+  - content/topic-6/06-semantic-networks.md
+  - content/topic-6/07-ontologies.md
+activities:
+  quizzes:
+    - cs406-quiz-6a
+    - cs406-quiz-6b
+    - cs406-quiz-6c
+  exercises:
+    - cs406-t6-ex01
+    - cs406-t6-ex02
+    - cs406-t6-ex03
+    - cs406-t6-ex04
+    - cs406-t6-ex05
+    - cs406-t6-ex06
+    - cs406-t6-ex07
+    - cs406-t6-ex08
+    - cs406-t6-ex09
+    - cs406-t6-ex10
+    - cs406-t6-ex11
+    - cs406-t6-ex12
+    - cs406-t6-ex13
+    - cs406-t6-ex14
+    - cs406-t6-ex15
+    - cs406-t6-ex16
+  decks: []

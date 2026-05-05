@@ -1,0 +1,41 @@
+id: cs404-topic-2
+number: 2
+title: Architecture & Design
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs404
+  - cs.cs404.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-system-architecture.md
+  - content/topic-2/02-design-patterns.md
+  - content/topic-2/03-database-design.md
+  - content/topic-2/04-api-design.md
+  - content/topic-2/05-security-design.md
+  - content/topic-2/06-scalability.md
+  - content/topic-2/07-tech-stack.md
+activities:
+  quizzes:
+    - cs404-quiz-2-1
+    - cs404-quiz-2-2
+    - cs404-quiz-2-3
+  exercises:
+    - cs404-ex-2-1
+    - cs404-ex-2-2
+    - cs404-t2-ex03
+    - cs404-t2-ex04
+    - cs404-t2-ex05
+    - cs404-t2-ex06
+    - cs404-t2-ex07
+    - cs404-t2-ex08
+    - cs404-t2-ex09
+    - cs404-t2-ex10
+    - cs404-t2-ex11
+    - cs404-t2-ex12
+    - cs404-t2-ex13
+    - cs404-t2-ex14
+    - cs404-t2-ex15
+    - cs404-t2-ex16
+  decks: []

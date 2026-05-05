@@ -1,0 +1,41 @@
+id: cs201-topic-6
+number: 6
+title: Greedy Algorithms
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs201
+  - cs.cs201.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-greedy-algorithms.md
+  - content/topic-6/02-greedy-proofs.md
+  - content/topic-6/03-greedy-scheduling.md
+  - content/topic-6/04-huffman-coding.md
+  - content/topic-6/05-mst-greedy.md
+  - content/topic-6/06-dijkstra-greedy.md
+  - content/topic-6/07-greedy-vs-dp.md
+activities:
+  quizzes:
+    - cs201-quiz-6-1
+    - cs201-quiz-6-2
+    - cs201-quiz-6-3
+  exercises:
+    - cs201-ex-6-1
+    - cs201-ex-6-2
+    - cs201-ex-6-3
+    - cs201-ex-6-4
+    - cs201-ex-6-5
+    - cs201-ex-6-6
+    - cs201-ex-6-7
+    - cs201-ex-6-8
+    - cs201-ex-6-9
+    - cs201-ex-6-10
+    - cs201-ex-6-11
+    - cs201-ex-6-12
+    - cs201-ex-6-13
+    - cs201-ex-6-14
+    - cs201-ex-6-15
+    - cs201-ex-6-16
+  decks: []

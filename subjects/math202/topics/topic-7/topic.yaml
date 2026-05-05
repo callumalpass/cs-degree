@@ -1,0 +1,41 @@
+id: math202-topic-7
+number: 7
+title: Bayesian Inference
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math202
+  - math.math202.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-bayesian-framework.md
+  - content/topic-7/02-prior-distributions.md
+  - content/topic-7/03-posterior-inference.md
+  - content/topic-7/04-bayesian-estimation.md
+  - content/topic-7/05-bayesian-hypothesis.md
+  - content/topic-7/06-computational-methods.md
+  - content/topic-7/07-bayesian-applications.md
+activities:
+  quizzes:
+    - math202-quiz-7a
+    - math202-quiz-7b
+    - math202-quiz-7c
+  exercises:
+    - math202-t7-ex01
+    - math202-t7-ex02
+    - math202-t7-ex03
+    - math202-t7-ex04
+    - math202-t7-ex05
+    - math202-t7-ex06
+    - math202-t7-ex07
+    - math202-t7-ex08
+    - math202-t7-ex09
+    - math202-t7-ex10
+    - math202-t7-ex11
+    - math202-t7-ex12
+    - math202-t7-ex13
+    - math202-t7-ex14
+    - math202-t7-ex15
+    - math202-t7-ex16
+  decks: []

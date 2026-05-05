@@ -1,0 +1,41 @@
+id: cs302-topic-2
+number: 2
+title: Physical and Data Link Layers
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs302
+  - cs.cs302.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-physical-layer-overview.md
+  - content/topic-2/02-data-link-framing.md
+  - content/topic-2/03-mac-protocols.md
+  - content/topic-2/04-ethernet.md
+  - content/topic-2/05-wireless-lan.md
+  - content/topic-2/06-arp-protocol.md
+  - content/topic-2/07-link-layer-summary.md
+activities:
+  quizzes:
+    - cs302-quiz-2a
+    - cs302-quiz-2b
+    - cs302-quiz-2c
+  exercises:
+    - cs302-t2-ex01
+    - cs302-t2-ex02
+    - cs302-t2-ex03
+    - cs302-t2-ex04
+    - cs302-t2-ex05
+    - cs302-t2-ex06
+    - cs302-t2-ex07
+    - cs302-t2-ex08
+    - cs302-t2-ex09
+    - cs302-t2-ex10
+    - cs302-t2-ex11
+    - cs302-t2-ex12
+    - cs302-t2-ex13
+    - cs302-t2-ex14
+    - cs302-t2-ex15
+    - cs302-t2-ex16
+  decks: []

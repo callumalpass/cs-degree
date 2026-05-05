@@ -1,0 +1,41 @@
+id: cs402-topic-7
+number: 7
+title: Model Evaluation and Selection
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs402
+  - cs.cs402.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-train-test-split.md
+  - content/topic-7/02-cross-validation.md
+  - content/topic-7/03-classification-metrics.md
+  - content/topic-7/04-regression-metrics.md
+  - content/topic-7/05-roc-auc.md
+  - content/topic-7/06-hyperparameter-tuning.md
+  - content/topic-7/07-model-selection.md
+activities:
+  quizzes:
+    - cs402-quiz-7-1
+    - cs402-quiz-7-2
+    - cs402-quiz-7-3
+  exercises:
+    - cs402-t7-ex01
+    - cs402-ex-7-2
+    - cs402-ex-7-3
+    - cs402-ex-7-4
+    - cs402-ex-7-5
+    - cs402-ex-7-6
+    - cs402-ex-7-7
+    - cs402-ex-7-8
+    - cs402-ex-7-9
+    - cs402-ex-7-10
+    - cs402-ex-7-11
+    - cs402-ex-7-12
+    - cs402-ex-7-13
+    - cs402-ex-7-14
+    - cs402-ex-7-15
+    - cs402-ex-7-16
+  decks: []

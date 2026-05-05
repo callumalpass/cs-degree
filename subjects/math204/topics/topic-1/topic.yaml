@@ -1,0 +1,45 @@
+id: math204-topic-1
+number: 1
+title: Antiderivatives and Indefinite Integrals
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math204
+  - math.math204.topic1
+content:
+  - content/topic-1.md
+  - content/topic-1/01-antiderivative-concept.md
+  - content/topic-1/02-basic-integration-rules.md
+  - content/topic-1/03-initial-value-problems.md
+  - content/topic-1/04-substitution-method.md
+  - content/topic-1/05-integration-trigonometric.md
+  - content/topic-1/06-differential-equations-intro.md
+  - content/topic-1/07-antiderivative-applications.md
+activities:
+  quizzes:
+    - math204-quiz-1a
+    - math204-quiz-1b
+    - math204-quiz-1c
+  exercises:
+    - math204-t1-drill-1
+    - math204-t1-drill-2
+    - math204-t1-drill-3
+    - math204-t1-drill-4
+    - math204-t1-ex01
+    - math204-t1-ex02
+    - math204-t1-ex03
+    - math204-t1-ex04
+    - math204-t1-ex05
+    - math204-t1-ex06
+    - math204-t1-ex07
+    - math204-t1-ex08
+    - math204-t1-ex09
+    - math204-t1-ex10
+    - math204-t1-ex11
+    - math204-t1-ex12
+    - math204-t1-ex13
+    - math204-t1-ex14
+    - math204-t1-ex15
+    - math204-t1-ex16
+  decks: []

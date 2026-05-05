@@ -1,0 +1,35 @@
+id: math203
+code: MATH203
+title: Calculus I
+category: math
+level: intermediate
+year: 2
+semester: 1
+estimatedHours: 120
+version: 1
+description: Introduction to single-variable calculus covering limits, continuity, differentiation, and applications of derivatives. This course develops rigorous understanding of differential calculus, including optimization, related rates, and curve sketching. Students learn to apply calculus techniques to solve problems in physics, engineering, and other sciences.
+prerequisites:
+  subjects: []
+  concepts: []
+learningObjectives:
+  - Evaluate limits using algebraic techniques and L'Hôpital's rule
+  - Understand and apply the formal definition of continuity
+  - Compute derivatives using the limit definition and differentiation rules
+  - Apply the chain rule, product rule, and quotient rule
+  - Solve optimization problems using calculus techniques
+  - Analyze functions using derivatives to find extrema, inflection points, and asymptotes
+  - Apply implicit differentiation and related rates to real-world problems
+conceptTags:
+  - math.math203
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - math203-exam-midterm
+  - math203-exam-final
+projectIds: []

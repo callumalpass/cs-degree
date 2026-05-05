@@ -1,0 +1,41 @@
+id: cs304-topic-4
+number: 4
+title: Intermediate Representation
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs304
+  - cs.cs304.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-ir-overview.md
+  - content/topic-4/02-three-address-code.md
+  - content/topic-4/03-control-flow-graphs.md
+  - content/topic-4/04-ssa-form.md
+  - content/topic-4/05-ir-lowering.md
+  - content/topic-4/06-ir-in-practice.md
+  - content/topic-4/07-ir-transformations.md
+activities:
+  quizzes:
+    - cs304-t4-quiz-1
+    - cs304-t4-quiz-2
+    - cs304-t4-quiz-3
+  exercises:
+    - cs304-t4-ex01
+    - cs304-t4-ex02
+    - cs304-t4-ex03
+    - cs304-t4-ex04
+    - cs304-t4-ex05
+    - cs304-t4-ex06
+    - cs304-t4-ex07
+    - cs304-t4-ex08
+    - cs304-t4-ex09
+    - cs304-t4-ex10
+    - cs304-t4-ex11
+    - cs304-t4-ex12
+    - cs304-t4-ex13
+    - cs304-t4-ex14
+    - cs304-t4-ex15
+    - cs304-t4-ex16
+  decks: []

@@ -1,0 +1,37 @@
+id: math102
+code: MATH102
+title: Discrete Mathematics II
+category: math
+level: introductory
+year: 1
+semester: 2
+estimatedHours: 100
+version: 1
+description: Advanced topics in discrete mathematics with focus on combinatorics, probability, graph theory, and number theory. This course builds on Discrete Mathematics I and explores counting principles, graph algorithms, and mathematical structures used extensively in computer science.
+prerequisites:
+  subjects:
+    - math101
+  concepts: []
+learningObjectives:
+  - Apply counting principles including permutations, combinations, and the pigeonhole principle
+  - Calculate probabilities for discrete events and apply basic probability theory
+  - Represent problems using graphs and apply graph terminology
+  - Implement and analyze basic graph algorithms including traversals
+  - Apply number theory concepts including divisibility, modular arithmetic, and GCD
+  - Use generating functions to solve counting problems
+  - Prove properties of mathematical structures using formal methods
+conceptTags:
+  - math.math102
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - math102-exam-midterm
+  - math102-exam-final
+projectIds:
+  - math102-p1

@@ -1,0 +1,41 @@
+id: cs104-topic-1
+number: 1
+title: Arrays and Linked Lists
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs104
+  - cs.cs104.topic1
+content:
+  - content/topic-1.md
+  - content/topic-1/01-array-fundamentals.md
+  - content/topic-1/02-dynamic-arrays.md
+  - content/topic-1/03-singly-linked-lists.md
+  - content/topic-1/04-doubly-linked-lists.md
+  - content/topic-1/05-circular-lists.md
+  - content/topic-1/06-arrays-vs-lists.md
+  - content/topic-1/07-practical-applications.md
+activities:
+  quizzes:
+    - cs104-quiz-1a
+    - cs104-quiz-1b
+    - cs104-quiz-1c
+  exercises:
+    - cs104-exercise-1
+    - cs104-t1-ex02
+    - cs104-t1-ex03
+    - cs104-t1-ex04
+    - cs104-t1-ex05
+    - cs104-t1-ex06
+    - cs104-t1-ex07
+    - cs104-t1-ex08
+    - cs104-t1-ex09
+    - cs104-t1-ex10
+    - cs104-t1-ex11
+    - cs104-t1-ex12
+    - cs104-t1-ex13
+    - cs104-t1-ex14
+    - cs104-t1-ex15
+    - cs104-t1-ex16
+  decks: []

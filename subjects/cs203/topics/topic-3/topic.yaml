@@ -1,0 +1,41 @@
+id: cs203-topic-3
+number: 3
+title: Context-Free Grammars
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs203
+  - cs.cs203.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-grammar-definition.md
+  - content/topic-3/02-derivations.md
+  - content/topic-3/03-parse-trees.md
+  - content/topic-3/04-ambiguity.md
+  - content/topic-3/05-normal-forms.md
+  - content/topic-3/06-pumping-lemma-cfl.md
+  - content/topic-3/07-closure-properties-cfl.md
+activities:
+  quizzes:
+    - cs203-topic-3-quiz-1
+    - cs203-topic-3-quiz-2
+    - cs203-topic-3-quiz-3
+  exercises:
+    - cs203-t3-ex1
+    - cs203-t3-ex2
+    - cs203-t3-ex3
+    - cs203-t3-ex4
+    - cs203-t3-ex5
+    - cs203-t3-ex6
+    - cs203-t3-ex7
+    - cs203-t3-ex8
+    - cs203-t3-ex9
+    - cs203-t3-ex10
+    - cs203-t3-ex11
+    - cs203-t3-ex12
+    - cs203-t3-ex13
+    - cs203-t3-ex14
+    - cs203-t3-ex15
+    - cs203-t3-ex16
+  decks: []

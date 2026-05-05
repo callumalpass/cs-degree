@@ -1,0 +1,41 @@
+id: cs204-topic-2
+number: 2
+title: Requirements Engineering
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs204
+  - cs.cs204.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-requirements-types.md
+  - content/topic-2/02-elicitation-techniques.md
+  - content/topic-2/03-documentation.md
+  - content/topic-2/04-validation.md
+  - content/topic-2/05-management.md
+  - content/topic-2/06-tools.md
+  - content/topic-2/07-best-practices.md
+activities:
+  quizzes:
+    - cs204-topic-2-quiz-1
+    - cs204-topic-2-quiz-2
+    - cs204-topic-2-quiz-3
+  exercises:
+    - cs204-t2-ex1
+    - cs204-t2-ex2
+    - cs204-t2-ex3
+    - cs204-t2-ex4
+    - cs204-t2-ex5
+    - cs204-t2-ex6
+    - cs204-t2-ex7
+    - cs204-t2-ex8
+    - cs204-t2-ex9
+    - cs204-t2-ex10
+    - cs204-t2-ex11
+    - cs204-t2-ex12
+    - cs204-t2-ex13
+    - cs204-t2-ex14
+    - cs204-t2-ex15
+    - cs204-t2-ex16
+  decks: []

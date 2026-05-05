@@ -1,0 +1,41 @@
+id: math302-topic-4
+number: 4
+title: Systems of Differential Equations
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math302
+  - math.math302.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-systems-introduction.md
+  - content/topic-4/02-matrix-methods.md
+  - content/topic-4/03-eigenvalue-method.md
+  - content/topic-4/04-complex-eigenvalues.md
+  - content/topic-4/05-repeated-eigenvalues.md
+  - content/topic-4/06-phase-portraits.md
+  - content/topic-4/07-nonhomogeneous-systems.md
+activities:
+  quizzes:
+    - math302-quiz-4-1
+    - math302-quiz-4-2
+    - math302-quiz-4-3
+  exercises:
+    - math302-t4-ex01
+    - math302-t4-ex02
+    - math302-t4-ex03
+    - math302-t4-ex04
+    - math302-t4-ex05
+    - math302-t4-ex06
+    - math302-t4-ex07
+    - math302-t4-ex08
+    - math302-t4-ex09
+    - math302-t4-ex10
+    - math302-t4-ex11
+    - math302-t4-ex12
+    - math302-t4-ex13
+    - math302-t4-ex14
+    - math302-t4-ex15
+    - math302-t4-ex16
+  decks: []

@@ -1,0 +1,41 @@
+id: math202-topic-4
+number: 4
+title: Statistical Inference
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math202
+  - math.math202.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-sampling-distributions.md
+  - content/topic-4/02-point-estimation.md
+  - content/topic-4/03-method-of-moments.md
+  - content/topic-4/04-maximum-likelihood.md
+  - content/topic-4/05-confidence-intervals.md
+  - content/topic-4/06-confidence-intervals-variance.md
+  - content/topic-4/07-sample-size-determination.md
+activities:
+  quizzes:
+    - math202-quiz-4a
+    - math202-quiz-4b
+    - math202-quiz-4c
+  exercises:
+    - math202-t4-ex01
+    - math202-t4-ex02
+    - math202-t4-ex03
+    - math202-t4-ex04
+    - math202-t4-ex05
+    - math202-t4-ex06
+    - math202-t4-ex07
+    - math202-t4-ex08
+    - math202-t4-ex09
+    - math202-t4-ex10
+    - math202-t4-ex11
+    - math202-t4-ex12
+    - math202-t4-ex13
+    - math202-t4-ex14
+    - math202-t4-ex15
+    - math202-t4-ex16
+  decks: []

@@ -1,0 +1,41 @@
+id: math303-topic-1
+number: 1
+title: The Real Number System
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math303
+  - math.math303.topic1
+content:
+  - content/topic-1.md
+  - content/topic-1/01-real-numbers-intro.md
+  - content/topic-1/02-completeness-axiom.md
+  - content/topic-1/03-supremum-infimum.md
+  - content/topic-1/04-archimedean-property.md
+  - content/topic-1/05-nested-intervals.md
+  - content/topic-1/06-countability.md
+  - content/topic-1/07-open-closed-sets.md
+activities:
+  quizzes:
+    - math303-quiz-1-1
+    - math303-quiz-1-2
+    - math303-quiz-1-3
+  exercises:
+    - math303-t1-ex01
+    - math303-t1-ex02
+    - math303-t1-ex03
+    - math303-t1-ex04
+    - math303-t1-ex05
+    - math303-t1-ex06
+    - math303-t1-ex07
+    - math303-t1-ex08
+    - math303-t1-ex09
+    - math303-t1-ex10
+    - math303-t1-ex11
+    - math303-t1-ex12
+    - math303-t1-ex13
+    - math303-t1-ex14
+    - math303-t1-ex15
+    - math303-t1-ex16
+  decks: []

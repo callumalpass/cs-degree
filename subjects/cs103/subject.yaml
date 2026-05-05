@@ -1,0 +1,38 @@
+id: cs103
+code: CS103
+title: Object-Oriented Programming
+category: cs
+level: introductory
+year: 1
+semester: 1
+estimatedHours: 110
+version: 1
+description: Master object-oriented programming concepts and design principles. This course covers classes, objects, inheritance, polymorphism, encapsulation, and introduces design patterns. Students learn to design and implement well-structured, maintainable software using OOP principles.
+prerequisites:
+  subjects:
+    - cs101
+  concepts: []
+learningObjectives:
+  - Design and implement classes with proper encapsulation and data hiding
+  - Apply inheritance to create class hierarchies and promote code reuse
+  - Implement polymorphism through method overriding and interfaces
+  - Use abstract classes and interfaces to define contracts
+  - Apply composition and understand when to favor it over inheritance
+  - Implement common design patterns such as Singleton, Factory, and Observer
+  - Write unit tests for object-oriented code
+conceptTags:
+  - cs.cs103
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - cs103-exam-midterm
+  - cs103-exam-final
+projectIds:
+  - cs103-project-1
+  - cs103-project-2

@@ -1,0 +1,41 @@
+id: math302-topic-5
+number: 5
+title: Laplace Transforms
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math302
+  - math.math302.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-laplace-definition.md
+  - content/topic-5/02-laplace-properties.md
+  - content/topic-5/03-inverse-laplace.md
+  - content/topic-5/04-solving-ivps.md
+  - content/topic-5/05-step-functions.md
+  - content/topic-5/06-convolution.md
+  - content/topic-5/07-delta-functions.md
+activities:
+  quizzes:
+    - math302-quiz-5-1
+    - math302-quiz-5-2
+    - math302-quiz-5-3
+  exercises:
+    - math302-t5-ex01
+    - math302-t5-ex02
+    - math302-t5-ex03
+    - math302-t5-ex04
+    - math302-t5-ex05
+    - math302-t5-ex06
+    - math302-t5-ex07
+    - math302-t5-ex08
+    - math302-t5-ex09
+    - math302-t5-ex10
+    - math302-t5-ex11
+    - math302-t5-ex12
+    - math302-t5-ex13
+    - math302-t5-ex14
+    - math302-t5-ex15
+    - math302-t5-ex16
+  decks: []

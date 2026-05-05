@@ -1,0 +1,41 @@
+id: cs102-topic-2
+number: 2
+title: Binary Arithmetic
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs102
+  - cs.cs102.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-addition-and-subtraction.md
+  - content/topic-2/02-twos-complement-arithmetic.md
+  - content/topic-2/03-overflow-carry-and-sign.md
+  - content/topic-2/04-shifts-multiplication-and-division.md
+  - content/topic-2/05-worked-examples-and-checks.md
+  - content/topic-2/06-multiplication-and-division.md
+  - content/topic-2/07-comparison-and-conditionals.md
+activities:
+  quizzes:
+    - cs102-quiz-2
+    - cs102-quiz-2-b
+    - cs102-quiz-2-c
+  exercises:
+    - cs102-ex-2
+    - cs102-t2-ex02
+    - cs102-t2-ex03
+    - cs102-t2-ex04
+    - cs102-t2-ex05
+    - cs102-t2-ex06
+    - cs102-t2-ex07
+    - cs102-t2-ex08
+    - cs102-t2-ex09
+    - cs102-t2-ex10
+    - cs102-t2-drill-1
+    - cs102-t2-drill-2
+    - cs102-t2-ex13
+    - cs102-t2-ex14
+    - cs102-t2-ex15
+    - cs102-t2-ex16
+  decks: []

@@ -1,0 +1,39 @@
+id: cs201
+code: CS201
+title: Algorithms
+category: cs
+level: intermediate
+year: 2
+semester: 1
+estimatedHours: 130
+version: 1
+description: Comprehensive study of algorithm design and analysis techniques. This course covers sorting and searching algorithms, divide-and-conquer, dynamic programming, greedy algorithms, graph algorithms, and complexity analysis. Students learn to design efficient algorithms and analyze their performance.
+prerequisites:
+  subjects:
+    - cs104
+    - math102
+  concepts: []
+learningObjectives:
+  - Analyze algorithm time and space complexity using Big-O notation
+  - Implement and compare classical sorting and searching algorithms
+  - Design algorithms using divide-and-conquer strategy
+  - Solve optimization problems using dynamic programming
+  - Apply greedy algorithms to appropriate problem domains
+  - Implement graph algorithms including shortest path and minimum spanning tree
+  - Prove algorithm correctness and analyze worst-case, average-case, and best-case scenarios
+conceptTags:
+  - cs.cs201
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+  - topics/topic-8/topic.yaml
+examIds:
+  - cs201-exam-midterm
+  - cs201-exam-final
+projectIds:
+  - cs201-project-maze

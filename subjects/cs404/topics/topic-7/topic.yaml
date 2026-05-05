@@ -1,0 +1,41 @@
+id: cs404-topic-7
+number: 7
+title: Documentation & Delivery
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs404
+  - cs.cs404.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-user-documentation.md
+  - content/topic-7/02-technical-docs.md
+  - content/topic-7/03-api-documentation.md
+  - content/topic-7/04-readme-writing.md
+  - content/topic-7/05-presentation-skills.md
+  - content/topic-7/06-demo-preparation.md
+  - content/topic-7/07-reflection.md
+activities:
+  quizzes:
+    - cs404-quiz-7-1
+    - cs404-quiz-7-2
+    - cs404-quiz-7-3
+  exercises:
+    - cs404-ex-7-1
+    - cs404-ex-7-2
+    - cs404-ex-7-3
+    - cs404-ex-7-4
+    - cs404-ex-7-5
+    - cs404-ex-7-6
+    - cs404-ex-7-7
+    - cs404-ex-7-8
+    - cs404-ex-7-9
+    - cs404-ex-7-10
+    - cs404-ex-7-11
+    - cs404-ex-7-12
+    - cs404-ex-7-13
+    - cs404-ex-7-14
+    - cs404-ex-7-15
+    - cs404-ex-7-16
+  decks: []

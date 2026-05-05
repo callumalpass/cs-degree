@@ -1,0 +1,41 @@
+id: math303-topic-2
+number: 2
+title: Sequences and Limits
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math303
+  - math.math303.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-sequences-definition.md
+  - content/topic-2/02-convergence-definition.md
+  - content/topic-2/03-limit-theorems.md
+  - content/topic-2/04-monotone-sequences.md
+  - content/topic-2/05-subsequences.md
+  - content/topic-2/06-cauchy-sequences.md
+  - content/topic-2/07-limsup-liminf.md
+activities:
+  quizzes:
+    - math303-quiz-2-1
+    - math303-quiz-2-2
+    - math303-quiz-2-3
+  exercises:
+    - math303-t2-ex01
+    - math303-t2-ex02
+    - math303-t2-ex03
+    - math303-t2-ex04
+    - math303-t2-ex05
+    - math303-t2-ex06
+    - math303-t2-ex07
+    - math303-t2-ex08
+    - math303-t2-ex09
+    - math303-t2-ex10
+    - math303-t2-ex11
+    - math303-t2-ex12
+    - math303-t2-ex13
+    - math303-t2-ex14
+    - math303-t2-ex15
+    - math303-t2-ex16
+  decks: []

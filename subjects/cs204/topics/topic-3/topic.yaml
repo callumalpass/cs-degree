@@ -1,0 +1,41 @@
+id: cs204-topic-3
+number: 3
+title: Software Design and UML
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs204
+  - cs.cs204.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-design-principles.md
+  - content/topic-3/02-architectural-patterns.md
+  - content/topic-3/03-uml-overview.md
+  - content/topic-3/04-class-diagrams.md
+  - content/topic-3/05-sequence-diagrams.md
+  - content/topic-3/06-state-activity-diagrams.md
+  - content/topic-3/07-design-documentation.md
+activities:
+  quizzes:
+    - cs204-topic-3-quiz-1
+    - cs204-topic-3-quiz-2
+    - cs204-topic-3-quiz-3
+  exercises:
+    - cs204-t3-ex1
+    - cs204-t3-ex2
+    - cs204-t3-ex3
+    - cs204-t3-ex4
+    - cs204-t3-ex5
+    - cs204-t3-ex6
+    - cs204-t3-ex7
+    - cs204-t3-ex8
+    - cs204-t3-ex9
+    - cs204-t3-ex10
+    - cs204-t3-ex11
+    - cs204-t3-ex12
+    - cs204-t3-ex13
+    - cs204-t3-ex14
+    - cs204-t3-ex15
+    - cs204-t3-ex16
+  decks: []

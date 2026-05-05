@@ -1,0 +1,45 @@
+id: math101-topic-3
+number: 3
+title: Sets and Set Operations
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math101
+  - math.math101.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-introduction.md
+  - content/topic-3/02-set-builder-notation.md
+  - content/topic-3/03-basic-operations.md
+  - content/topic-3/04-complement-symmetric-difference.md
+  - content/topic-3/05-power-sets-cartesian-products.md
+  - content/topic-3/06-set-identities.md
+  - content/topic-3/07-applications-best-practices.md
+activities:
+  quizzes:
+    - math101-quiz-3a
+    - math101-quiz-3b
+    - math101-quiz-3c
+  exercises:
+    - math101-t3-drill-1
+    - math101-t3-drill-2
+    - math101-t3-drill-3
+    - math101-t3-drill-4
+    - math101-ex-3
+    - math101-t3-ex02
+    - math101-t3-ex03
+    - math101-t3-ex04
+    - math101-t3-ex05
+    - math101-t3-ex06
+    - math101-t3-ex07
+    - math101-t3-ex08
+    - math101-t3-ex09
+    - math101-t3-ex10
+    - math101-t3-ex11
+    - math101-t3-ex12
+    - math101-t3-ex13
+    - math101-t3-ex14
+    - math101-t3-ex15
+    - math101-t3-ex16
+  decks: []

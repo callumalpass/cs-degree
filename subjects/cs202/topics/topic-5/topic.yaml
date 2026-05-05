@@ -1,0 +1,41 @@
+id: cs202-topic-5
+number: 5
+title: Cache Memory
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs202
+  - cs.cs202.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-introduction.md
+  - content/topic-5/02-organization.md
+  - content/topic-5/03-write-policies.md
+  - content/topic-5/04-miss-types.md
+  - content/topic-5/05-multi-level.md
+  - content/topic-5/06-optimization.md
+  - content/topic-5/07-virtual-memory.md
+activities:
+  quizzes:
+    - cs202-topic5-quiz1
+    - cs202-topic5-quiz2
+    - cs202-topic5-quiz3
+  exercises:
+    - cs202-t5-ex1
+    - cs202-t5-ex2
+    - cs202-t5-ex3
+    - cs202-t5-ex4
+    - cs202-t5-ex5
+    - cs202-t5-ex6
+    - cs202-t5-ex7
+    - cs202-t5-ex8
+    - cs202-t5-ex9
+    - cs202-t5-ex10
+    - cs202-t5-ex11
+    - cs202-t5-ex12
+    - cs202-t5-ex13
+    - cs202-t5-ex14
+    - cs202-t5-ex15
+    - cs202-t5-ex16
+  decks: []

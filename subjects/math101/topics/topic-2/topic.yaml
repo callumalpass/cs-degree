@@ -1,0 +1,45 @@
+id: math101-topic-2
+number: 2
+title: Proof Techniques
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math101
+  - math.math101.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-introduction.md
+  - content/topic-2/02-direct-proofs.md
+  - content/topic-2/03-contrapositive-proofs.md
+  - content/topic-2/04-proof-by-contradiction.md
+  - content/topic-2/05-mathematical-induction.md
+  - content/topic-2/06-strong-induction.md
+  - content/topic-2/07-proof-strategies.md
+activities:
+  quizzes:
+    - math101-quiz-2a
+    - math101-quiz-2b
+    - math101-quiz-2c
+  exercises:
+    - math101-t2-drill-1
+    - math101-t2-drill-2
+    - math101-t2-drill-3
+    - math101-t2-drill-4
+    - math101-ex-2
+    - math101-t2-ex02
+    - math101-t2-ex03
+    - math101-t2-ex04
+    - math101-t2-ex05
+    - math101-t2-ex06
+    - math101-t2-ex07
+    - math101-t2-ex08
+    - math101-t2-ex09
+    - math101-t2-ex10
+    - math101-t2-ex11
+    - math101-t2-ex12
+    - math101-t2-ex13
+    - math101-t2-ex14
+    - math101-t2-ex15
+    - math101-t2-ex16
+  decks: []

@@ -1,0 +1,41 @@
+id: math102-topic-5
+number: 5
+title: Number Theory
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math102
+  - math.math102.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-divisibility-primes.md
+  - content/topic-5/02-modular-arithmetic.md
+  - content/topic-5/03-gcd-euclidean.md
+  - content/topic-5/04-prime-factorization.md
+  - content/topic-5/05-fermats-eulers.md
+  - content/topic-5/06-cryptographic-applications.md
+  - content/topic-5/07-number-theory-problems.md
+activities:
+  quizzes:
+    - math102-q5
+    - math102-q5b
+    - math102-q5c
+  exercises:
+    - math102-e5
+    - math102-t5-ex02
+    - math102-t5-ex03
+    - math102-t5-ex04
+    - math102-t5-ex05
+    - math102-t5-ex06
+    - math102-t5-ex07
+    - math102-t5-ex08
+    - math102-t5-ex09
+    - math102-t5-ex10
+    - math102-t5-ex11
+    - math102-t5-ex12
+    - math102-t5-ex13
+    - math102-t5-ex14
+    - math102-t5-ex15
+    - math102-t5-ex16
+  decks: []

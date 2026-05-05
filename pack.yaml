@@ -1,0 +1,13 @@
+id: cs-degree
+title: Computer Science Degree
+version: 1.0.0
+schemaVersion: 1
+runtimeCompatibility: ">=2.0.0 <3.0.0"
+author: Callum Alpass
+license: MIT
+description: A four-year computer science and mathematics curriculum.
+exports:
+  subjects: true
+  concepts: true
+  tracks: true
+dependencies: []

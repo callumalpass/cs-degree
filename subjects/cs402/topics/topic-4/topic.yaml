@@ -1,0 +1,41 @@
+id: cs402-topic-4
+number: 4
+title: Neural Networks
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs402
+  - cs.cs402.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-perceptron.md
+  - content/topic-4/02-multilayer-perceptron.md
+  - content/topic-4/03-backpropagation.md
+  - content/topic-4/04-activation-functions.md
+  - content/topic-4/05-optimization.md
+  - content/topic-4/06-regularization-nn.md
+  - content/topic-4/07-practical-training.md
+activities:
+  quizzes:
+    - cs402-quiz-4-1
+    - cs402-quiz-4-2
+    - cs402-quiz-4-3
+  exercises:
+    - cs402-t4-ex01
+    - cs402-t4-ex02
+    - cs402-t4-ex03
+    - cs402-t4-ex04
+    - cs402-t4-ex05
+    - cs402-t4-ex06
+    - cs402-t4-ex07
+    - cs402-t4-ex08
+    - cs402-t4-ex09
+    - cs402-t4-ex10
+    - cs402-t4-ex11
+    - cs402-t4-ex12
+    - cs402-t4-ex13
+    - cs402-t4-ex14
+    - cs402-t4-ex15
+    - cs402-t4-ex16
+  decks: []

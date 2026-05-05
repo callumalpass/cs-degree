@@ -1,0 +1,41 @@
+id: math301-topic-7
+number: 7
+title: Vector Calculus Theorems
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math301
+  - math.math301.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-curl-divergence.md
+  - content/topic-7/02-greens-theorem.md
+  - content/topic-7/03-stokes-theorem.md
+  - content/topic-7/04-divergence-theorem.md
+  - content/topic-7/05-applications-physics.md
+  - content/topic-7/06-differential-forms.md
+  - content/topic-7/07-generalizations.md
+activities:
+  quizzes:
+    - math301-quiz-7-1
+    - math301-quiz-7-2
+    - math301-quiz-7-3
+  exercises:
+    - math301-t7-ex01
+    - math301-t7-ex02
+    - math301-t7-ex03
+    - math301-t7-ex04
+    - math301-t7-ex05
+    - math301-t7-ex06
+    - math301-t7-ex07
+    - math301-t7-ex08
+    - math301-t7-ex09
+    - math301-t7-ex10
+    - math301-t7-ex11
+    - math301-t7-ex12
+    - math301-t7-ex13
+    - math301-t7-ex14
+    - math301-t7-ex15
+    - math301-t7-ex16
+  decks: []

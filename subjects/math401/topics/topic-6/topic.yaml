@@ -1,0 +1,41 @@
+id: math401-topic-6
+number: 6
+title: Laurent Series and Residue Theory
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math401
+  - math.math401.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-residue-theorem.md
+  - content/topic-6/02-calculating-residues.md
+  - content/topic-6/03-real-integrals.md
+  - content/topic-6/04-improper-integrals.md
+  - content/topic-6/05-trigonometric-integrals.md
+  - content/topic-6/06-jordans-lemma.md
+  - content/topic-6/07-applications-residues.md
+activities:
+  quizzes:
+    - math401-quiz-6-1
+    - math401-quiz-6-2
+    - math401-quiz-6-3
+  exercises:
+    - math401-t6-ex01
+    - math401-t6-ex02
+    - math401-t6-ex03
+    - math401-t6-ex04
+    - math401-t6-ex05
+    - math401-t6-ex06
+    - math401-t6-ex07
+    - math401-t6-ex08
+    - math401-t6-ex09
+    - math401-t6-ex10
+    - math401-t6-ex11
+    - math401-t6-ex12
+    - math401-t6-ex13
+    - math401-t6-ex14
+    - math401-t6-ex15
+    - math401-t6-ex16
+  decks: []

@@ -1,0 +1,41 @@
+id: cs205-topic-3
+number: 3
+title: Advanced SQL Queries
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs205
+  - cs.cs205.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-join-operations.md
+  - content/topic-3/02-subqueries.md
+  - content/topic-3/03-set-operations.md
+  - content/topic-3/04-window-functions.md
+  - content/topic-3/05-common-table-expressions.md
+  - content/topic-3/06-advanced-aggregation.md
+  - content/topic-3/07-query-patterns.md
+activities:
+  quizzes:
+    - cs205-quiz-3-1
+    - cs205-quiz-3-2
+    - cs205-quiz-3-3
+  exercises:
+    - cs205-ex-3-1
+    - cs205-ex-3-2
+    - cs205-ex-3-3
+    - cs205-ex-3-4
+    - cs205-ex-3-5
+    - cs205-ex-3-6
+    - cs205-ex-3-7
+    - cs205-ex-3-8
+    - cs205-ex-3-9
+    - cs205-ex-3-10
+    - cs205-ex-3-11
+    - cs205-ex-3-12
+    - cs205-ex-3-13
+    - cs205-ex-3-14
+    - cs205-ex-3-15
+    - cs205-ex-3-16
+  decks: []

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "math402-quiz-2a",
+    "subjectId": "math402",
+    "topicId": "math402-topic-2",
+    "title": "Root-Finding Methods - Fundamentals",
+    "questions": [
+      {
+        "id": "q1",
+        "type": "multiple_choice",
+        "prompt": "The bisection method requires which condition to guarantee convergence?",
+        "options": [
+          "f must be continuous and f(a)·f(b) < 0",
+          "f must be differentiable",
+          "The initial guess must be close to the root",
+          "f must be monotonic"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The bisection method requires a continuous function and an interval [a,b] where f(a) and f(b) have opposite signs (Intermediate Value Theorem)."
+      },
+      {
+        "id": "q2",
+        "type": "multiple_choice",
+        "prompt": "What is the convergence order of the bisection method?",
+        "options": [
+          "Quadratic",
+          "Linear with rate 1/2",
+          "No guaranteed convergence",
+          "Superlinear"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Bisection has linear convergence with rate 1/2, as the error is reduced by half in each iteration: |e_{n+1}| ≤ (1/2)|e_n|."
+      },
+      {
+        "id": "q3",
+        "type": "code_output",
+        "prompt": "What is the output of this bisection method iteration?",
+        "codeSnippet": "a, b = 1.0, 2.0\nf = lambda x: x**2 - 2\nfor i in range(3):\n    c = (a + b) / 2\n    if f(a) * f(c) < 0:\n        b = c\n    else:\n        a = c\nprint(f'{c:.4f}')",
+        "correctAnswer": "1.3750",
+        "explanation": "After 3 iterations of bisection on [1,2] for f(x) = x² - 2: [1,2]→[1,1.5]→[1.25,1.5]→[1.25,1.375], giving c = 1.375."
+      },
+      {
+        "id": "q4",
+        "type": "true_false",
+        "prompt": "The fixed-point iteration x_{n+1} = g(x_n) converges if |g'(x)| < 1 near the fixed point.",
+        "correctAnswer": true,
+        "explanation": "True. By the Fixed-Point Theorem, if |g'(x)| < 1 in a neighborhood of the fixed point x*, the iteration converges for x_0 sufficiently close to x*."
+      },
+      {
+        "id": "q5",
+        "type": "fill_blank",
+        "prompt": "Newton's method iteration formula is x_{n+1} = x_n - ____.",
+        "correctAnswer": "f(x_n)/f'(x_n)",
+        "explanation": "Newton's method: x_{n+1} = x_n - f(x_n)/f'(x_n), derived from the tangent line approximation."
+      }
+    ]
+  },
+  {
+    "id": "math402-quiz-2b",
+    "subjectId": "math402",
+    "topicId": "math402-topic-2",
+    "title": "Root-Finding Methods - Application",
+    "questions": [
+      {
+        "id": "q1",
+        "type": "multiple_choice",
+        "prompt": "What is the convergence order of Newton's method for a simple root?",
+        "options": [
+          "Linear",
+          "Superlinear (≈1.618)",
+          "Quadratic",
+          "Cubic"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Newton's method has quadratic convergence (order 2) for simple roots: |e_{n+1}| ≈ C|e_n|^2, meaning the number of correct digits approximately doubles each iteration."
+      },
+      {
+        "id": "q2",
+        "type": "code_output",
+        "prompt": "What value is printed after one Newton iteration?",
+        "codeSnippet": "import math\nx = 1.0  # initial guess\nf = lambda x: x**2 - 2\ndf = lambda x: 2*x\nx_new = x - f(x) / df(x)\nprint(f'{x_new:.6f}')",
+        "correctAnswer": "1.500000",
+        "explanation": "Newton iteration: x_new = 1 - (1² - 2)/(2·1) = 1 - (-1)/2 = 1.5. This is the classic Babylonian method for computing √2."
+      },
+      {
+        "id": "q3",
+        "type": "multiple_choice",
+        "prompt": "Which method requires two initial guesses?",
+        "options": [
+          "Newton's method",
+          "Secant method",
+          "Fixed-point iteration",
+          "Bisection method"
+        ],
+        "correctAnswer": 1,
+        "explanation": "The secant method needs two initial guesses x_0 and x_1 to approximate the derivative: f'(x_n) ≈ (f(x_n) - f(x_{n-1}))/(x_n - x_{n-1})."
+      },
+      {
+        "id": "q4",
+        "type": "true_false",
+        "prompt": "The secant method always converges faster than the bisection method.",
+        "correctAnswer": false,
+        "explanation": "False. While the secant method has superlinear convergence (order ≈1.618) which is faster than bisection's linear convergence, the secant method is not guaranteed to converge—it can diverge with poor initial guesses."
+      },
+      {
+        "id": "q5",
+        "type": "fill_blank",
+        "prompt": "If Newton's method is applied to a root of multiplicity m > 1, the convergence is only ____.",
+        "correctAnswer": "linear",
+        "explanation": "At multiple roots, Newton's method degrades from quadratic to linear convergence. Modified Newton's method x_{n+1} = x_n - m·f(x_n)/f'(x_n) restores quadratic convergence."
+      }
+    ]
+  },
+  {
+    "id": "math402-quiz-2c",
+    "subjectId": "math402",
+    "topicId": "math402-topic-2",
+    "title": "Root-Finding Methods - Mastery",
+    "questions": [
+      {
+        "id": "q1",
+        "type": "multiple_choice",
+        "prompt": "For a root of multiplicity m > 1, what is the convergence order of standard Newton's method?",
+        "options": [
+          "Linear",
+          "Quadratic",
+          "No convergence",
+          "Cubic"
+        ],
+        "correctAnswer": 0,
+        "explanation": "For a root with multiplicity m > 1, Newton's method degrades to linear convergence. The modified Newton's method x_{n+1} = x_n - m·f(x_n)/f'(x_n) restores quadratic convergence."
+      },
+      {
+        "id": "q2",
+        "type": "multiple_choice",
+        "prompt": "The order of convergence of the secant method is:",
+        "options": [
+          "2 (quadratic)",
+          "3 (cubic)",
+          "1 (linear)",
+          "φ = (1 + √5)/2 ≈ 1.618 (golden ratio)"
+        ],
+        "correctAnswer": 3,
+        "explanation": "The secant method has superlinear convergence with order φ = (1 + √5)/2 ≈ 1.618, the golden ratio. It's faster than linear but slower than quadratic."
+      },
+      {
+        "id": "q3",
+        "type": "code_output",
+        "prompt": "What is the output of this fixed-point iteration?",
+        "codeSnippet": "g = lambda x: (x + 2/x) / 2  # for sqrt(2)\nx = 1.0\nfor _ in range(2):\n    x = g(x)\nprint(f'{x:.8f}')",
+        "correctAnswer": "1.41421356",
+        "explanation": "This is Newton's method for √2 written as fixed-point: g(x) = (x + 2/x)/2. Iteration 1: (1 + 2)/2 = 1.5. Iteration 2: (1.5 + 2/1.5)/2 ≈ 1.41666667. After convergence: ≈1.41421356."
+      },
+      {
+        "id": "q4",
+        "type": "true_false",
+        "prompt": "If g'(x*) = 0 at a fixed point x*, then fixed-point iteration has at least quadratic convergence.",
+        "correctAnswer": true,
+        "explanation": "True. When g'(x*) = 0, the convergence is at least quadratic. If g'(x*) = g''(x*) = ... = g^(p-1)(x*) = 0 and g^(p)(x*) ≠ 0, the order is p."
+      },
+      {
+        "id": "q5",
+        "type": "fill_blank",
+        "prompt": "The optimal relaxation parameter for the modified fixed-point iteration to achieve quadratic convergence is λ = ____.",
+        "correctAnswer": "1/(1 - g'(x*))",
+        "explanation": "Choosing λ = 1/(1 - g'(x*)) makes the effective g'(x*) = 0 for the relaxed iteration x_{n+1} = x_n + λ(g(x_n) - x_n), achieving quadratic convergence."
+      }
+    ]
+  }
+]

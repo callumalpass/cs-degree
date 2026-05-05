@@ -1,0 +1,41 @@
+id: cs104-topic-4
+number: 4
+title: Hash Tables
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs104
+  - cs.cs104.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-hash-fundamentals.md
+  - content/topic-4/02-hash-functions.md
+  - content/topic-4/03-collision-chaining.md
+  - content/topic-4/04-collision-open-addressing.md
+  - content/topic-4/05-load-factor-resizing.md
+  - content/topic-4/06-hash-applications.md
+  - content/topic-4/07-hash-problems.md
+activities:
+  quizzes:
+    - cs104-quiz-4a
+    - cs104-quiz-4b
+    - cs104-quiz-4c
+  exercises:
+    - cs104-exercise-4
+    - cs104-t4-ex02
+    - cs104-t4-ex03
+    - cs104-t4-ex04
+    - cs104-t4-ex05
+    - cs104-t4-ex06
+    - cs104-t4-ex07
+    - cs104-t4-ex08
+    - cs104-t4-ex09
+    - cs104-t4-ex10
+    - cs104-t4-ex11
+    - cs104-t4-ex12
+    - cs104-t4-ex13
+    - cs104-t4-ex14
+    - cs104-t4-ex15
+    - cs104-t4-ex16
+  decks: []

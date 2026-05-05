@@ -1,0 +1,41 @@
+id: math304-topic-1
+number: 1
+title: Groups and Subgroups
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math304
+  - math.math304.topic1
+content:
+  - content/topic-1.md
+  - content/topic-1/01-groups-introduction.md
+  - content/topic-1/02-group-axioms.md
+  - content/topic-1/03-basic-properties.md
+  - content/topic-1/04-subgroups.md
+  - content/topic-1/05-subgroup-tests.md
+  - content/topic-1/06-examples-groups.md
+  - content/topic-1/07-order-elements.md
+activities:
+  quizzes:
+    - math304-quiz-1-1
+    - math304-quiz-1-2
+    - math304-quiz-1-3
+  exercises:
+    - math304-t1-ex01
+    - math304-t1-ex02
+    - math304-t1-ex03
+    - math304-t1-ex04
+    - math304-t1-ex05
+    - math304-t1-ex06
+    - math304-t1-ex07
+    - math304-t1-ex08
+    - math304-t1-ex09
+    - math304-t1-ex10
+    - math304-t1-ex11
+    - math304-t1-ex12
+    - math304-t1-ex13
+    - math304-t1-ex14
+    - math304-t1-ex15
+    - math304-t1-ex16
+  decks: []

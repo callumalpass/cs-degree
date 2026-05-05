@@ -1,0 +1,41 @@
+id: math402-topic-7
+number: 7
+title: Numerical Solutions of ODEs
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math402
+  - math.math402.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-euler-method.md
+  - content/topic-7/02-runge-kutta.md
+  - content/topic-7/03-multistep-methods.md
+  - content/topic-7/04-stiffness.md
+  - content/topic-7/05-boundary-value.md
+  - content/topic-7/06-shooting-method.md
+  - content/topic-7/07-finite-differences-ode.md
+activities:
+  quizzes:
+    - math402-quiz-7a
+    - math402-quiz-7b
+    - math402-quiz-7c
+  exercises:
+    - math402-t7-ex01
+    - math402-t7-ex02
+    - math402-t7-ex03
+    - math402-t7-ex04
+    - math402-t7-ex05
+    - math402-t7-ex06
+    - math402-t7-ex07
+    - math402-t7-ex08
+    - math402-t7-ex09
+    - math402-t7-ex10
+    - math402-t7-ex11
+    - math402-t7-ex12
+    - math402-t7-ex13
+    - math402-t7-ex14
+    - math402-t7-ex15
+    - math402-t7-ex16
+  decks: []

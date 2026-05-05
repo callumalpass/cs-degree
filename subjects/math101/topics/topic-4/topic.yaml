@@ -1,0 +1,45 @@
+id: math101-topic-4
+number: 4
+title: Relations
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math101
+  - math.math101.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-introduction.md
+  - content/topic-4/02-properties.md
+  - content/topic-4/03-representations.md
+  - content/topic-4/04-equivalence-relations.md
+  - content/topic-4/05-partial-orders.md
+  - content/topic-4/06-closures.md
+  - content/topic-4/07-applications.md
+activities:
+  quizzes:
+    - math101-quiz-4a
+    - math101-quiz-4b
+    - math101-quiz-4c
+  exercises:
+    - math101-t4-drill-1
+    - math101-t4-drill-2
+    - math101-t4-drill-3
+    - math101-t4-drill-4
+    - math101-ex-4
+    - math101-t4-ex02
+    - math101-t4-ex03
+    - math101-t4-ex04
+    - math101-t4-ex05
+    - math101-t4-ex06
+    - math101-t4-ex07
+    - math101-t4-ex08
+    - math101-t4-ex09
+    - math101-t4-ex10
+    - math101-t4-ex11
+    - math101-t4-ex12
+    - math101-t4-ex13
+    - math101-t4-ex14
+    - math101-t4-ex15
+    - math101-t4-ex16
+  decks: []

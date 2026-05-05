@@ -1,0 +1,41 @@
+id: math201-topic-3
+number: 3
+title: Vector Spaces
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math201
+  - math.math201.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-vectors-in-rn.md
+  - content/topic-3/02-vector-space-axioms.md
+  - content/topic-3/03-examples-vector-spaces.md
+  - content/topic-3/04-subspaces.md
+  - content/topic-3/05-span-spanning-sets.md
+  - content/topic-3/06-null-space-column-space.md
+  - content/topic-3/07-coordinate-systems.md
+activities:
+  quizzes:
+    - math201-quiz-3a
+    - math201-quiz-3b
+    - math201-quiz-3c
+  exercises:
+    - math201-t3-ex01
+    - math201-t3-ex02
+    - math201-t3-ex03
+    - math201-t3-ex04
+    - math201-t3-ex05
+    - math201-t3-ex06
+    - math201-t3-ex07
+    - math201-t3-ex08
+    - math201-t3-ex09
+    - math201-t3-ex10
+    - math201-t3-ex11
+    - math201-t3-ex12
+    - math201-t3-ex13
+    - math201-t3-ex14
+    - math201-t3-ex15
+    - math201-t3-ex16
+  decks: []

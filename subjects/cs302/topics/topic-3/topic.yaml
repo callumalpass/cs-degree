@@ -1,0 +1,41 @@
+id: cs302-topic-3
+number: 3
+title: Network Layer and IP
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs302
+  - cs.cs302.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-network-layer-intro.md
+  - content/topic-3/02-ipv4-addressing.md
+  - content/topic-3/03-subnetting.md
+  - content/topic-3/04-ipv4-header.md
+  - content/topic-3/05-icmp.md
+  - content/topic-3/06-ipv6.md
+  - content/topic-3/07-nat.md
+activities:
+  quizzes:
+    - cs302-quiz-3a
+    - cs302-quiz-3b
+    - cs302-quiz-3c
+  exercises:
+    - cs302-t3-ex01
+    - cs302-t3-ex02
+    - cs302-t3-ex03
+    - cs302-t3-ex04
+    - cs302-t3-ex05
+    - cs302-t3-ex06
+    - cs302-t3-ex07
+    - cs302-t3-ex08
+    - cs302-t3-ex09
+    - cs302-t3-ex10
+    - cs302-t3-ex11
+    - cs302-t3-ex12
+    - cs302-t3-ex13
+    - cs302-t3-ex14
+    - cs302-t3-ex15
+    - cs302-t3-ex16
+  decks: []

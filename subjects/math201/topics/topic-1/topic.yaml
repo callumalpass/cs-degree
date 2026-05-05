@@ -1,0 +1,41 @@
+id: math201-topic-1
+number: 1
+title: Systems of Linear Equations
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math201
+  - math.math201.topic1
+content:
+  - content/topic-1.md
+  - content/topic-1/01-introduction-to-linear-systems.md
+  - content/topic-1/02-gaussian-elimination.md
+  - content/topic-1/03-gauss-jordan-elimination.md
+  - content/topic-1/04-solution-analysis.md
+  - content/topic-1/05-homogeneous-systems.md
+  - content/topic-1/06-matrix-representation.md
+  - content/topic-1/07-applications-linear-systems.md
+activities:
+  quizzes:
+    - math201-quiz-1a
+    - math201-quiz-1b
+    - math201-quiz-1c
+  exercises:
+    - math201-t1-ex01
+    - math201-t1-ex02
+    - math201-t1-ex03
+    - math201-t1-ex04
+    - math201-t1-ex05
+    - math201-t1-ex06
+    - math201-t1-ex07
+    - math201-t1-ex08
+    - math201-t1-ex09
+    - math201-t1-ex10
+    - math201-t1-ex11
+    - math201-t1-ex12
+    - math201-t1-ex13
+    - math201-t1-ex14
+    - math201-t1-ex15
+    - math201-t1-ex16
+  decks: []

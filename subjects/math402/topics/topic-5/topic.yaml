@@ -1,0 +1,41 @@
+id: math402-topic-5
+number: 5
+title: Direct Methods for Linear Systems
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math402
+  - math.math402.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-gaussian-elimination.md
+  - content/topic-5/02-lu-decomposition.md
+  - content/topic-5/03-pivoting.md
+  - content/topic-5/04-cholesky.md
+  - content/topic-5/05-qr-factorization.md
+  - content/topic-5/06-svd.md
+  - content/topic-5/07-condition-numbers.md
+activities:
+  quizzes:
+    - math402-quiz-5a
+    - math402-quiz-5b
+    - math402-quiz-5c
+  exercises:
+    - math402-ex-5-1
+    - math402-ex-5-2
+    - math402-ex-5-3
+    - math402-ex-5-4
+    - math402-ex-5-5
+    - math402-ex-5-6
+    - math402-ex-5-7
+    - math402-ex-5-8
+    - math402-ex-5-9
+    - math402-ex-5-10
+    - math402-ex-5-11
+    - math402-ex-5-12
+    - math402-ex-5-13
+    - math402-ex-5-14
+    - math402-ex-5-15
+    - math402-ex-5-16
+  decks: []

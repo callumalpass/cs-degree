@@ -1,0 +1,41 @@
+id: math403-topic-6
+number: 6
+title: Metric Spaces
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math403
+  - math.math403.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-metric-spaces-intro.md
+  - content/topic-6/02-metric-topology.md
+  - content/topic-6/03-convergence-sequences.md
+  - content/topic-6/04-completeness.md
+  - content/topic-6/05-contraction-mapping.md
+  - content/topic-6/06-baire-category.md
+  - content/topic-6/07-metrization.md
+activities:
+  quizzes:
+    - math403-quiz-6-1
+    - math403-quiz-6-2
+    - math403-quiz-6-3
+  exercises:
+    - math403-t6-ex01
+    - math403-t6-ex02
+    - math403-t6-ex03
+    - math403-t6-ex04
+    - math403-t6-ex05
+    - math403-t6-ex06
+    - math403-t6-ex07
+    - math403-t6-ex08
+    - math403-t6-ex09
+    - math403-t6-ex10
+    - math403-t6-ex11
+    - math403-t6-ex12
+    - math403-t6-ex13
+    - math403-t6-ex14
+    - math403-t6-ex15
+    - math403-t6-ex16
+  decks: []

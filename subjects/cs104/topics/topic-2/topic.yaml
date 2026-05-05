@@ -1,0 +1,41 @@
+id: cs104-topic-2
+number: 2
+title: Stacks and Queues
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs104
+  - cs.cs104.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-stack-concept.md
+  - content/topic-2/02-stack-implementations.md
+  - content/topic-2/03-stack-applications.md
+  - content/topic-2/04-queue-concept.md
+  - content/topic-2/05-queue-implementations.md
+  - content/topic-2/06-deques.md
+  - content/topic-2/07-queue-applications.md
+activities:
+  quizzes:
+    - cs104-quiz-2a
+    - cs104-quiz-2b
+    - cs104-quiz-2c
+  exercises:
+    - cs104-exercise-2
+    - cs104-t2-ex02
+    - cs104-t2-ex03
+    - cs104-t2-ex04
+    - cs104-t2-ex05
+    - cs104-t2-ex06
+    - cs104-t2-ex07
+    - cs104-t2-ex08
+    - cs104-t2-ex09
+    - cs104-t2-ex10
+    - cs104-t2-ex11
+    - cs104-t2-ex12
+    - cs104-t2-ex13
+    - cs104-t2-ex14
+    - cs104-t2-ex15
+    - cs104-t2-ex16
+  decks: []

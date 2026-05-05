@@ -1,0 +1,41 @@
+id: cs105-topic-2
+number: 2
+title: Pointers
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs105
+  - cs.cs105.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-pointer-basics.md
+  - content/topic-2/02-pointer-arithmetic.md
+  - content/topic-2/03-pointers-functions.md
+  - content/topic-2/04-pointer-pitfalls.md
+  - content/topic-2/05-double-pointers.md
+  - content/topic-2/06-function-pointers.md
+  - content/topic-2/07-const-pointers.md
+activities:
+  quizzes:
+    - cs105-quiz-2
+    - cs105-quiz-2b
+    - cs105-quiz-2c
+  exercises:
+    - cs105-exercise-2
+    - cs105-t2-ex02
+    - cs105-t2-ex03
+    - cs105-t2-ex04
+    - cs105-t2-ex05
+    - cs105-t2-ex06
+    - cs105-t2-ex07
+    - cs105-t2-ex08
+    - cs105-t2-ex09
+    - cs105-t2-ex10
+    - cs105-t2-ex11
+    - cs105-t2-ex12
+    - cs105-t2-ex13
+    - cs105-t2-ex14
+    - cs105-t2-ex15
+    - cs105-t2-ex16
+  decks: []

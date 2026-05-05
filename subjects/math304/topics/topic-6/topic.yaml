@@ -1,0 +1,41 @@
+id: math304-topic-6
+number: 6
+title: Rings and Fields
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math304
+  - math.math304.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-rings-definition.md
+  - content/topic-6/02-ring-properties.md
+  - content/topic-6/03-integral-domains.md
+  - content/topic-6/04-fields.md
+  - content/topic-6/05-ideals.md
+  - content/topic-6/06-quotient-rings.md
+  - content/topic-6/07-polynomial-rings.md
+activities:
+  quizzes:
+    - math304-quiz-6-1
+    - math304-quiz-6-2
+    - math304-quiz-6-3
+  exercises:
+    - math304-t6-ex01
+    - math304-t6-ex02
+    - math304-t6-ex03
+    - math304-t6-ex04
+    - math304-t6-ex05
+    - math304-t6-ex06
+    - math304-t6-ex07
+    - math304-t6-ex08
+    - math304-t6-ex09
+    - math304-t6-ex10
+    - math304-t6-ex11
+    - math304-t6-ex12
+    - math304-t6-ex13
+    - math304-t6-ex14
+    - math304-t6-ex15
+    - math304-t6-ex16
+  decks: []

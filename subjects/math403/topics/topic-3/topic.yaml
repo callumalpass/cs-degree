@@ -1,0 +1,41 @@
+id: math403-topic-3
+number: 3
+title: Continuity and Homeomorphisms
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math403
+  - math.math403.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-continuous-maps.md
+  - content/topic-3/02-homeomorphisms.md
+  - content/topic-3/03-topological-properties.md
+  - content/topic-3/04-embedding.md
+  - content/topic-3/05-quotient-maps.md
+  - content/topic-3/06-open-closed-maps.md
+  - content/topic-3/07-continuous-examples.md
+activities:
+  quizzes:
+    - math403-quiz-3-1
+    - math403-quiz-3-2
+    - math403-quiz-3-3
+  exercises:
+    - math403-t3-ex01
+    - math403-t3-ex02
+    - math403-t3-ex03
+    - math403-t3-ex04
+    - math403-t3-ex05
+    - math403-t3-ex06
+    - math403-t3-ex07
+    - math403-t3-ex08
+    - math403-t3-ex09
+    - math403-t3-ex10
+    - math403-t3-ex11
+    - math403-t3-ex12
+    - math403-t3-ex13
+    - math403-t3-ex14
+    - math403-t3-ex15
+    - math403-t3-ex16
+  decks: []

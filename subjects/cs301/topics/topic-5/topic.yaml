@@ -1,0 +1,41 @@
+id: cs301-topic-5
+number: 5
+title: Deadlock
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs301
+  - cs.cs301.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-deadlock-concepts.md
+  - content/topic-5/02-deadlock-prevention.md
+  - content/topic-5/03-deadlock-avoidance.md
+  - content/topic-5/04-deadlock-detection.md
+  - content/topic-5/05-deadlock-recovery.md
+  - content/topic-5/06-practical-deadlock.md
+  - content/topic-5/07-deadlock-examples.md
+activities:
+  quizzes:
+    - cs301-q5-1
+    - cs301-q5-2
+    - cs301-q5-3
+  exercises:
+    - cs301-ex-5-1
+    - cs301-ex-5-2
+    - cs301-ex-5-3
+    - cs301-ex-5-4
+    - cs301-ex-5-5
+    - cs301-ex-5-6
+    - cs301-ex-5-7
+    - cs301-ex-5-8
+    - cs301-ex-5-9
+    - cs301-ex-5-10
+    - cs301-ex-5-11
+    - cs301-ex-5-12
+    - cs301-ex-5-13
+    - cs301-ex-5-14
+    - cs301-ex-5-15
+    - cs301-ex-5-16
+  decks: []

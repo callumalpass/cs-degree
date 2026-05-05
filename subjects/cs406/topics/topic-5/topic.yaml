@@ -1,0 +1,41 @@
+id: cs406-topic-5
+number: 5
+title: Planning
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs406
+  - cs.cs406.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-planning-introduction.md
+  - content/topic-5/02-strips-planning.md
+  - content/topic-5/03-forward-backward-search.md
+  - content/topic-5/04-heuristics-planning.md
+  - content/topic-5/05-hierarchical-planning.md
+  - content/topic-5/06-planning-graphs.md
+  - content/topic-5/07-planning-applications.md
+activities:
+  quizzes:
+    - cs406-quiz-5a
+    - cs406-quiz-5b
+    - cs406-quiz-5c
+  exercises:
+    - cs406-t5-ex01
+    - cs406-t5-ex02
+    - cs406-t5-ex03
+    - cs406-t5-ex04
+    - cs406-t5-ex05
+    - cs406-t5-ex06
+    - cs406-t5-ex07
+    - cs406-t5-ex08
+    - cs406-t5-ex09
+    - cs406-t5-ex10
+    - cs406-t5-ex11
+    - cs406-t5-ex12
+    - cs406-t5-ex13
+    - cs406-t5-ex14
+    - cs406-t5-ex15
+    - cs406-t5-ex16
+  decks: []

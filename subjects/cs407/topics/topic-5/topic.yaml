@@ -1,0 +1,41 @@
+id: cs407-topic-5
+number: 5
+title: Data Visualization
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs407
+  - cs.cs407.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-visualization-principles.md
+  - content/topic-5/02-matplotlib-seaborn.md
+  - content/topic-5/03-interactive-viz.md
+  - content/topic-5/04-dashboards.md
+  - content/topic-5/05-storytelling.md
+  - content/topic-5/06-geospatial-viz.md
+  - content/topic-5/07-advanced-viz.md
+activities:
+  quizzes:
+    - cs407-quiz-5-1
+    - cs407-quiz-5-2
+    - cs407-quiz-5-3
+  exercises:
+    - cs407-ex-5-1
+    - cs407-ex-5-2
+    - cs407-ex-5-3
+    - cs407-ex-5-4
+    - cs407-ex-5-5
+    - cs407-ex-5-6
+    - cs407-ex-5-7
+    - cs407-ex-5-8
+    - cs407-ex-5-9
+    - cs407-ex-5-10
+    - cs407-ex-5-11
+    - cs407-ex-5-12
+    - cs407-ex-5-13
+    - cs407-ex-5-14
+    - cs407-ex-5-15
+    - cs407-ex-5-16
+  decks: []

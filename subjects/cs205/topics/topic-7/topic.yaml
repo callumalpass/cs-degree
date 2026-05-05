@@ -1,0 +1,41 @@
+id: cs205-topic-7
+number: 7
+title: Query Optimization
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs205
+  - cs.cs205.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-query-processing.md
+  - content/topic-7/02-execution-plans.md
+  - content/topic-7/03-cost-estimation.md
+  - content/topic-7/04-query-rewriting.md
+  - content/topic-7/05-performance-tuning.md
+  - content/topic-7/06-join-algorithms.md
+  - content/topic-7/07-optimizer-internals.md
+activities:
+  quizzes:
+    - cs205-quiz-7-1
+    - cs205-quiz-7-2
+    - cs205-quiz-7-3
+  exercises:
+    - cs205-ex-7-1
+    - cs205-ex-7-2
+    - cs205-ex-7-3
+    - cs205-ex-7-4
+    - cs205-ex-7-5
+    - cs205-ex-7-6
+    - cs205-ex-7-7
+    - cs205-ex-7-8
+    - cs205-ex-7-9
+    - cs205-ex-7-10
+    - cs205-ex-7-11
+    - cs205-ex-7-12
+    - cs205-ex-7-13
+    - cs205-ex-7-14
+    - cs205-ex-7-15
+    - cs205-ex-7-16
+  decks: []

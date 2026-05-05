@@ -1,0 +1,41 @@
+id: cs201-topic-7
+number: 7
+title: Graph Algorithms
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs201
+  - cs.cs201.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-graph-traversal-algorithms.md
+  - content/topic-7/02-mst-algorithms.md
+  - content/topic-7/03-shortest-paths.md
+  - content/topic-7/04-topological-sort.md
+  - content/topic-7/05-strongly-connected.md
+  - content/topic-7/06-network-flow.md
+  - content/topic-7/07-advanced-shortest-paths.md
+activities:
+  quizzes:
+    - cs201-quiz-7-1
+    - cs201-quiz-7-2
+    - cs201-quiz-7-3
+  exercises:
+    - cs201-ex-7-1
+    - cs201-ex-7-2
+    - cs201-ex-7-3
+    - cs201-ex-7-4
+    - cs201-ex-7-5
+    - cs201-ex-7-6
+    - cs201-ex-7-7
+    - cs201-ex-7-8
+    - cs201-ex-7-9
+    - cs201-ex-7-10
+    - cs201-ex-7-11
+    - cs201-ex-7-12
+    - cs201-ex-7-13
+    - cs201-ex-7-14
+    - cs201-ex-7-15
+    - cs201-ex-7-16
+  decks: []

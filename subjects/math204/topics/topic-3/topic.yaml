@@ -1,0 +1,45 @@
+id: math204-topic-3
+number: 3
+title: Integration Techniques
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math204
+  - math.math204.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-integration-by-parts.md
+  - content/topic-3/02-trigonometric-integrals.md
+  - content/topic-3/03-trigonometric-substitution.md
+  - content/topic-3/04-partial-fractions.md
+  - content/topic-3/05-rational-functions.md
+  - content/topic-3/06-integration-strategy.md
+  - content/topic-3/07-tables-computers.md
+activities:
+  quizzes:
+    - math204-quiz-3a
+    - math204-quiz-3b
+    - math204-quiz-3c
+  exercises:
+    - math204-t3-drill-1
+    - math204-t3-drill-2
+    - math204-t3-drill-3
+    - math204-t3-drill-4
+    - math204-t3-ex01
+    - math204-t3-ex02
+    - math204-t3-ex03
+    - math204-t3-ex04
+    - math204-t3-ex05
+    - math204-t3-ex06
+    - math204-t3-ex07
+    - math204-t3-ex08
+    - math204-t3-ex09
+    - math204-t3-ex10
+    - math204-t3-ex11
+    - math204-t3-ex12
+    - math204-t3-ex13
+    - math204-t3-ex14
+    - math204-t3-ex15
+    - math204-t3-ex16
+  decks: []

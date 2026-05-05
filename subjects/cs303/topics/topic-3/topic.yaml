@@ -1,0 +1,41 @@
+id: cs303-topic-3
+number: 3
+title: Functional Programming
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs303
+  - cs.cs303.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-fp-fundamentals.md
+  - content/topic-3/02-higher-order-functions.md
+  - content/topic-3/03-recursion-patterns.md
+  - content/topic-3/04-lambda-calculus.md
+  - content/topic-3/05-lazy-evaluation.md
+  - content/topic-3/06-monads-functors.md
+  - content/topic-3/07-fp-in-practice.md
+activities:
+  quizzes:
+    - cs303-t3-quiz-1
+    - cs303-t3-quiz-2
+    - cs303-t3-quiz-3
+  exercises:
+    - cs303-ex-3-1
+    - cs303-ex-3-2
+    - cs303-ex-3-3
+    - cs303-ex-3-4
+    - cs303-ex-3-5
+    - cs303-ex-3-6
+    - cs303-ex-3-7
+    - cs303-ex-3-8
+    - cs303-ex-3-9
+    - cs303-ex-3-10
+    - cs303-ex-3-11
+    - cs303-ex-3-12
+    - cs303-ex-3-13
+    - cs303-ex-3-14
+    - cs303-ex-3-15
+    - cs303-ex-3-16
+  decks: []

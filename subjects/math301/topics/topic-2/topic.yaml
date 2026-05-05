@@ -1,0 +1,41 @@
+id: math301-topic-2
+number: 2
+title: Partial Derivatives
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math301
+  - math.math301.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-functions-several-variables.md
+  - content/topic-2/02-limits-continuity.md
+  - content/topic-2/03-partial-derivatives-intro.md
+  - content/topic-2/04-higher-order-partials.md
+  - content/topic-2/05-chain-rule.md
+  - content/topic-2/06-implicit-differentiation.md
+  - content/topic-2/07-differentiability.md
+activities:
+  quizzes:
+    - math301-quiz-2-1
+    - math301-quiz-2-2
+    - math301-quiz-2-3
+  exercises:
+    - math301-t2-ex01
+    - math301-t2-ex02
+    - math301-t2-ex03
+    - math301-t2-ex04
+    - math301-t2-ex05
+    - math301-t2-ex06
+    - math301-t2-ex07
+    - math301-t2-ex08
+    - math301-t2-ex09
+    - math301-t2-ex10
+    - math301-t2-ex11
+    - math301-t2-ex12
+    - math301-t2-ex13
+    - math301-t2-ex14
+    - math301-t2-ex15
+    - math301-t2-ex16
+  decks: []

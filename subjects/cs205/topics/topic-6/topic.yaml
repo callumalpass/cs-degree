@@ -1,0 +1,41 @@
+id: cs205-topic-6
+number: 6
+title: Indexing and B-Trees
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs205
+  - cs.cs205.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-index-fundamentals.md
+  - content/topic-6/02-btree-structure.md
+  - content/topic-6/03-index-types.md
+  - content/topic-6/04-index-selection.md
+  - content/topic-6/05-index-maintenance.md
+  - content/topic-6/06-specialized-indexes.md
+  - content/topic-6/07-index-design-strategies.md
+activities:
+  quizzes:
+    - cs205-quiz-6-1
+    - cs205-quiz-6-2
+    - cs205-quiz-6-3
+  exercises:
+    - cs205-ex-6-1
+    - cs205-ex-6-2
+    - cs205-ex-6-3
+    - cs205-ex-6-4
+    - cs205-ex-6-5
+    - cs205-ex-6-6
+    - cs205-ex-6-7
+    - cs205-ex-6-8
+    - cs205-ex-6-9
+    - cs205-ex-6-10
+    - cs205-ex-6-11
+    - cs205-ex-6-12
+    - cs205-ex-6-13
+    - cs205-ex-6-14
+    - cs205-ex-6-15
+    - cs205-ex-6-16
+  decks: []

@@ -1,0 +1,41 @@
+id: cs203-topic-2
+number: 2
+title: Regular Languages and Expressions
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs203
+  - cs.cs203.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-regex-syntax.md
+  - content/topic-2/02-regex-semantics.md
+  - content/topic-2/03-fa-to-regex.md
+  - content/topic-2/04-regex-to-nfa.md
+  - content/topic-2/05-algebraic-properties.md
+  - content/topic-2/06-closure-properties.md
+  - content/topic-2/07-decision-problems.md
+activities:
+  quizzes:
+    - cs203-topic-2-quiz-1
+    - cs203-topic-2-quiz-2
+    - cs203-topic-2-quiz-3
+  exercises:
+    - cs203-t2-ex1
+    - cs203-t2-ex2
+    - cs203-t2-ex3
+    - cs203-t2-ex4
+    - cs203-t2-ex5
+    - cs203-t2-ex6
+    - cs203-t2-ex7
+    - cs203-t2-ex8
+    - cs203-t2-ex9
+    - cs203-t2-ex10
+    - cs203-t2-ex11
+    - cs203-t2-ex12
+    - cs203-t2-ex13
+    - cs203-t2-ex14
+    - cs203-t2-ex15
+    - cs203-t2-ex16
+  decks: []

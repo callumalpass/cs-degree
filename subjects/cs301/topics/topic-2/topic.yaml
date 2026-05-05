@@ -1,0 +1,41 @@
+id: cs301-topic-2
+number: 2
+title: Threads and Concurrency
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs301
+  - cs.cs301.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-thread-concept.md
+  - content/topic-2/02-multithreading-models.md
+  - content/topic-2/03-pthreads.md
+  - content/topic-2/04-thread-pools.md
+  - content/topic-2/05-thread-safety.md
+  - content/topic-2/06-thread-scheduling.md
+  - content/topic-2/07-implicit-threading.md
+activities:
+  quizzes:
+    - cs301-q2-1
+    - cs301-q2-2
+    - cs301-q2-3
+  exercises:
+    - cs301-ex-2-1
+    - cs301-ex-2-2
+    - cs301-ex-2-3
+    - cs301-ex-2-4
+    - cs301-ex-2-5
+    - cs301-ex-2-6
+    - cs301-ex-2-7
+    - cs301-ex-2-8
+    - cs301-ex-2-9
+    - cs301-ex-2-10
+    - cs301-ex-2-11
+    - cs301-ex-2-12
+    - cs301-ex-2-13
+    - cs301-ex-2-14
+    - cs301-ex-2-15
+    - cs301-ex-2-16
+  decks: []

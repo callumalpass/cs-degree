@@ -1,0 +1,41 @@
+id: math402-topic-4
+number: 4
+title: Numerical Differentiation and Integration
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math402
+  - math.math402.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-finite-differences.md
+  - content/topic-4/02-richardson.md
+  - content/topic-4/03-newton-cotes.md
+  - content/topic-4/04-gaussian-quadrature.md
+  - content/topic-4/05-adaptive-integration.md
+  - content/topic-4/06-improper-integrals.md
+  - content/topic-4/07-multidimensional.md
+activities:
+  quizzes:
+    - math402-quiz-4a
+    - math402-quiz-4b
+    - math402-quiz-4c
+  exercises:
+    - math402-ex-4-1
+    - math402-ex-4-2
+    - math402-ex-4-3
+    - math402-ex-4-4
+    - math402-ex-4-5
+    - math402-ex-4-6
+    - math402-ex-4-7
+    - math402-ex-4-8
+    - math402-ex-4-9
+    - math402-ex-4-10
+    - math402-ex-4-11
+    - math402-ex-4-12
+    - math402-ex-4-13
+    - math402-ex-4-14
+    - math402-ex-4-15
+    - math402-ex-4-16
+  decks: []

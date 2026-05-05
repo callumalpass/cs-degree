@@ -1,0 +1,41 @@
+id: cs406-topic-3
+number: 3
+title: Adversarial Search
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs406
+  - cs.cs406.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-game-theory-intro.md
+  - content/topic-3/02-minimax.md
+  - content/topic-3/03-alpha-beta.md
+  - content/topic-3/04-evaluation-functions.md
+  - content/topic-3/05-mcts.md
+  - content/topic-3/06-game-playing-history.md
+  - content/topic-3/07-imperfect-information.md
+activities:
+  quizzes:
+    - cs406-quiz-3a
+    - cs406-quiz-3b
+    - cs406-quiz-3c
+  exercises:
+    - cs406-t3-ex01
+    - cs406-t3-ex02
+    - cs406-t3-ex03
+    - cs406-t3-ex04
+    - cs406-t3-ex05
+    - cs406-t3-ex06
+    - cs406-t3-ex07
+    - cs406-t3-ex08
+    - cs406-t3-ex09
+    - cs406-t3-ex10
+    - cs406-t3-ex11
+    - cs406-t3-ex12
+    - cs406-t3-ex13
+    - cs406-t3-ex14
+    - cs406-t3-ex15
+    - cs406-t3-ex16
+  decks: []

@@ -1,0 +1,45 @@
+id: math203-topic-4
+number: 4
+title: Applications of Derivatives
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math203
+  - math.math203.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-critical-points.md
+  - content/topic-4/02-second-derivative-test.md
+  - content/topic-4/03-concavity-inflection.md
+  - content/topic-4/04-mean-value-theorem.md
+  - content/topic-4/05-increasing-decreasing.md
+  - content/topic-4/06-extreme-value-theorem.md
+  - content/topic-4/07-rolles-theorem.md
+activities:
+  quizzes:
+    - math203-quiz-4a
+    - math203-quiz-4b
+    - math203-quiz-4c
+  exercises:
+    - math203-t4-drill-1
+    - math203-t4-drill-2
+    - math203-t4-drill-3
+    - math203-t4-drill-4
+    - math203-t4-ex01
+    - math203-t4-ex02
+    - math203-t4-ex03
+    - math203-t4-ex04
+    - math203-t4-ex05
+    - math203-t4-ex06
+    - math203-t4-ex07
+    - math203-t4-ex08
+    - math203-t4-ex09
+    - math203-t4-ex10
+    - math203-t4-ex11
+    - math203-t4-ex12
+    - math203-t4-ex13
+    - math203-t4-ex14
+    - math203-t4-ex15
+    - math203-t4-ex16
+  decks: []

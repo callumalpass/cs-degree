@@ -1,0 +1,37 @@
+id: math404
+code: MATH404
+title: Optimization Theory
+category: math
+level: advanced
+year: 4
+semester: 2
+estimatedHours: 120
+version: 1
+description: Mathematical foundations of optimization with applications to machine learning, operations research, and engineering. This course covers linear programming, convex optimization, duality theory, and nonlinear optimization methods. Students learn to formulate and solve optimization problems arising in various fields.
+prerequisites:
+  subjects:
+    - math201
+    - math301
+  concepts: []
+learningObjectives:
+  - Formulate real-world problems as mathematical optimization problems
+  - Solve linear programs using the simplex method and understand duality
+  - Recognize and solve convex optimization problems
+  - Apply KKT conditions for constrained optimization
+  - Implement gradient-based methods for unconstrained optimization
+  - Understand convergence properties of optimization algorithms
+  - Apply optimization techniques to machine learning and data science problems
+conceptTags:
+  - math.math404
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - math404-midterm
+  - math404-final
+projectIds: []

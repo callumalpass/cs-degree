@@ -1,0 +1,41 @@
+id: cs401-topic-4
+number: 4
+title: Replication and Consistency
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs401
+  - cs.cs401.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-replication-basics.md
+  - content/topic-4/02-primary-backup.md
+  - content/topic-4/03-chain-replication.md
+  - content/topic-4/04-consistency-models.md
+  - content/topic-4/05-eventual-consistency.md
+  - content/topic-4/06-conflict-resolution.md
+  - content/topic-4/07-crdts.md
+activities:
+  quizzes:
+    - cs401-quiz-4-1
+    - cs401-quiz-4-2
+    - cs401-quiz-4-3
+  exercises:
+    - cs401-t4-ex01
+    - cs401-t4-ex02
+    - cs401-t4-ex03
+    - cs401-t4-ex04
+    - cs401-t4-ex05
+    - cs401-t4-ex06
+    - cs401-t4-ex07
+    - cs401-t4-ex08
+    - cs401-t4-ex09
+    - cs401-t4-ex10
+    - cs401-t4-ex11
+    - cs401-t4-ex12
+    - cs401-t4-ex13
+    - cs401-t4-ex14
+    - cs401-t4-ex15
+    - cs401-t4-ex16
+  decks: []

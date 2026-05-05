@@ -1,0 +1,41 @@
+id: cs307-topic-7
+number: 7
+title: Security Testing
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs307
+  - cs.cs307.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-security-testing-intro.md
+  - content/topic-7/02-vulnerability-scanning.md
+  - content/topic-7/03-penetration-testing.md
+  - content/topic-7/04-static-analysis.md
+  - content/topic-7/05-dynamic-analysis.md
+  - content/topic-7/06-fuzzing.md
+  - content/topic-7/07-incident-response.md
+activities:
+  quizzes:
+    - cs307-quiz-7-1
+    - cs307-quiz-7-2
+    - cs307-quiz-7-3
+  exercises:
+    - cs307-t7-ex01
+    - cs307-t7-ex02
+    - cs307-t7-ex03
+    - cs307-t7-ex04
+    - cs307-t7-ex05
+    - cs307-t7-ex06
+    - cs307-t7-ex07
+    - cs307-t7-ex08
+    - cs307-t7-ex09
+    - cs307-t7-ex10
+    - cs307-t7-ex11
+    - cs307-t7-ex12
+    - cs307-t7-ex13
+    - cs307-t7-ex14
+    - cs307-t7-ex15
+    - cs307-t7-ex16
+  decks: []

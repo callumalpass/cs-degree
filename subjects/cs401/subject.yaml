@@ -1,0 +1,38 @@
+id: cs401
+code: CS401
+title: Distributed Systems
+category: cs
+level: advanced
+year: 4
+semester: 1
+estimatedHours: 130
+version: 1
+description: Study of distributed computing systems and their challenges. Topics include distributed consensus, replication, consistency models, fault tolerance, distributed file systems, MapReduce, and microservices architecture. Students learn to design and build scalable distributed applications.
+prerequisites:
+  subjects:
+    - cs301
+    - cs302
+  concepts: []
+learningObjectives:
+  - Understand fundamental challenges in distributed systems including time, coordination, and failure
+  - Implement distributed consensus algorithms such as Paxos and Raft
+  - Design replication strategies and understand consistency tradeoffs
+  - Build fault-tolerant distributed systems
+  - Implement distributed data processing using MapReduce paradigm
+  - Design microservices architectures with service discovery and communication
+  - Apply distributed systems patterns to real-world problems
+conceptTags:
+  - cs.cs401
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - cs401-midterm
+  - cs401-final
+projectIds:
+  - cs401-project-1

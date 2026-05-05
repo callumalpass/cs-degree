@@ -1,0 +1,41 @@
+id: math102-topic-6
+number: 6
+title: Advanced Counting Techniques
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math102
+  - math.math102.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-advanced-combinatorics.md
+  - content/topic-6/02-generating-functions.md
+  - content/topic-6/03-principle-of-inclusion-exclusion.md
+  - content/topic-6/04-partition-theory.md
+  - content/topic-6/05-stirling-numbers.md
+  - content/topic-6/06-polya-enumeration.md
+  - content/topic-6/07-advanced-counting-problems.md
+activities:
+  quizzes:
+    - math102-q6
+    - math102-q6b
+    - math102-q6c
+  exercises:
+    - math102-t6-ex01
+    - math102-t6-ex02
+    - math102-t6-ex03
+    - math102-t6-ex04
+    - math102-t6-ex05
+    - math102-t6-ex06
+    - math102-t6-ex07
+    - math102-t6-ex08
+    - math102-t6-ex09
+    - math102-t6-ex10
+    - math102-t6-ex11
+    - math102-t6-ex12
+    - math102-t6-ex13
+    - math102-t6-ex14
+    - math102-t6-ex15
+    - math102-t6-ex16
+  decks: []

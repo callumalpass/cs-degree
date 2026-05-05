@@ -1,0 +1,41 @@
+id: cs406-topic-4
+number: 4
+title: Constraint Satisfaction Problems
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs406
+  - cs.cs406.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-csp-introduction.md
+  - content/topic-4/02-backtracking-search.md
+  - content/topic-4/03-constraint-propagation.md
+  - content/topic-4/04-variable-ordering.md
+  - content/topic-4/05-value-ordering.md
+  - content/topic-4/06-local-search-csp.md
+  - content/topic-4/07-csp-applications.md
+activities:
+  quizzes:
+    - cs406-quiz-4a
+    - cs406-quiz-4b
+    - cs406-quiz-4c
+  exercises:
+    - cs406-t4-ex01
+    - cs406-t4-ex02
+    - cs406-t4-ex03
+    - cs406-t4-ex04
+    - cs406-t4-ex05
+    - cs406-t4-ex06
+    - cs406-t4-ex07
+    - cs406-t4-ex08
+    - cs406-t4-ex09
+    - cs406-t4-ex10
+    - cs406-t4-ex11
+    - cs406-t4-ex12
+    - cs406-t4-ex13
+    - cs406-t4-ex14
+    - cs406-t4-ex15
+    - cs406-t4-ex16
+  decks: []

@@ -1,0 +1,41 @@
+id: cs307-topic-4
+number: 4
+title: Common Vulnerabilities
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs307
+  - cs.cs307.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-vulnerability-overview.md
+  - content/topic-4/02-injection-attacks.md
+  - content/topic-4/03-xss-csrf.md
+  - content/topic-4/04-buffer-overflows.md
+  - content/topic-4/05-broken-access-control.md
+  - content/topic-4/06-security-misconfig.md
+  - content/topic-4/07-vulnerable-components.md
+activities:
+  quizzes:
+    - cs307-quiz-4-1
+    - cs307-quiz-4-2
+    - cs307-quiz-4-3
+  exercises:
+    - cs307-t4-ex01
+    - cs307-t4-ex02
+    - cs307-t4-ex03
+    - cs307-t4-ex04
+    - cs307-t4-ex05
+    - cs307-t4-ex06
+    - cs307-t4-ex07
+    - cs307-t4-ex08
+    - cs307-t4-ex09
+    - cs307-t4-ex10
+    - cs307-t4-ex11
+    - cs307-t4-ex12
+    - cs307-t4-ex13
+    - cs307-t4-ex14
+    - cs307-t4-ex15
+    - cs307-t4-ex16
+  decks: []

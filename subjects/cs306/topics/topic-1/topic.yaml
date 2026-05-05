@@ -1,0 +1,41 @@
+id: cs306-topic-1
+number: 1
+title: Graphics Foundations
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs306
+  - cs.cs306.topic1
+content:
+  - content/topic-1.md
+  - content/topic-1/01-graphics-introduction.md
+  - content/topic-1/02-graphics-hardware.md
+  - content/topic-1/03-rendering-pipeline.md
+  - content/topic-1/04-graphics-apis.md
+  - content/topic-1/05-coordinate-systems.md
+  - content/topic-1/06-primitives.md
+  - content/topic-1/07-colors-framebuffers.md
+activities:
+  quizzes:
+    - cs306-quiz-1-1
+    - cs306-quiz-1-2
+    - cs306-quiz-1-3
+  exercises:
+    - cs306-t1-ex01
+    - cs306-t1-ex02
+    - cs306-t1-ex03
+    - cs306-t1-ex04
+    - cs306-t1-ex05
+    - cs306-t1-ex06
+    - cs306-t1-ex07
+    - cs306-t1-ex08
+    - cs306-t1-ex09
+    - cs306-t1-ex10
+    - cs306-t1-ex11
+    - cs306-t1-ex12
+    - cs306-t1-ex13
+    - cs306-t1-ex14
+    - cs306-t1-ex15
+    - cs306-t1-ex16
+  decks: []

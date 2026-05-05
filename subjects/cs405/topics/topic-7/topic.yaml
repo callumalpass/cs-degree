@@ -1,0 +1,41 @@
+id: cs405-topic-7
+number: 7
+title: Cloud-Native Architecture
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs405
+  - cs.cs405.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-cloud-native-principles.md
+  - content/topic-7/02-microservices-architecture.md
+  - content/topic-7/03-service-mesh.md
+  - content/topic-7/04-observability.md
+  - content/topic-7/05-ci-cd-for-cloud-native.md
+  - content/topic-7/06-cloud-native-security.md
+  - content/topic-7/07-cloud-native-patterns.md
+activities:
+  quizzes:
+    - cs405-quiz-7
+    - cs405-quiz-7b
+    - cs405-quiz-7c
+  exercises:
+    - cs405-ex-7-1
+    - cs405-t7-ex02
+    - cs405-t7-ex03
+    - cs405-t7-ex04
+    - cs405-t7-ex05
+    - cs405-t7-ex06
+    - cs405-t7-ex07
+    - cs405-t7-ex08
+    - cs405-t7-ex09
+    - cs405-t7-ex10
+    - cs405-t7-ex11
+    - cs405-t7-ex12
+    - cs405-t7-ex13
+    - cs405-t7-ex14
+    - cs405-t7-ex15
+    - cs405-t7-ex16
+  decks: []

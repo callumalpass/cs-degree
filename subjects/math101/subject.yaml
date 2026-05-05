@@ -1,0 +1,36 @@
+id: math101
+code: MATH101
+title: Discrete Mathematics I
+category: math
+level: introductory
+year: 1
+semester: 1
+estimatedHours: 100
+version: 1
+description: Introduction to discrete mathematical structures essential for computer science. Topics include propositional and predicate logic, proof techniques, set theory, relations, functions, predicate logic with quantifiers, and sequences. This course develops mathematical reasoning skills crucial for algorithm analysis and theoretical computer science.
+prerequisites:
+  subjects: []
+  concepts: []
+learningObjectives:
+  - Construct truth tables and evaluate logical expressions using propositional logic
+  - Apply proof techniques including direct proof, proof by contradiction, and mathematical induction
+  - Perform set operations and understand set notation and properties
+  - Analyze and classify relations including equivalence relations and partial orders
+  - Define and work with functions, including injective, surjective, and bijective functions
+  - Translate statements using predicate logic and quantifiers
+  - Work with sequences, summations, and recurrence relations
+  - Use logical reasoning to solve problems and verify arguments
+conceptTags:
+  - math.math101
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - math101-exam-midterm
+  - math101-exam-final
+projectIds: []

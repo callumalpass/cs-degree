@@ -1,0 +1,41 @@
+id: cs305-topic-1
+number: 1
+title: HTML Fundamentals
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs305
+  - cs.cs305.topic1
+content:
+  - content/topic-1.md
+  - content/topic-1/01-html-introduction.md
+  - content/topic-1/02-document-structure.md
+  - content/topic-1/03-text-elements.md
+  - content/topic-1/04-links-images.md
+  - content/topic-1/05-forms-inputs.md
+  - content/topic-1/06-semantic-html.md
+  - content/topic-1/07-html-best-practices.md
+activities:
+  quizzes:
+    - cs305-quiz-1-1
+    - cs305-quiz-1-2
+    - cs305-quiz-1-3
+  exercises:
+    - cs305-t1-ex01
+    - cs305-t1-ex02
+    - cs305-t1-ex03
+    - cs305-t1-ex04
+    - cs305-t1-ex05
+    - cs305-t1-ex06
+    - cs305-t1-ex07
+    - cs305-t1-ex08
+    - cs305-t1-ex09
+    - cs305-t1-ex10
+    - cs305-t1-ex11
+    - cs305-t1-ex12
+    - cs305-t1-ex13
+    - cs305-t1-ex14
+    - cs305-t1-ex15
+    - cs305-t1-ex16
+  decks: []

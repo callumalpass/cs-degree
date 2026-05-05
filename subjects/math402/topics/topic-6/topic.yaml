@@ -1,0 +1,41 @@
+id: math402-topic-6
+number: 6
+title: Iterative Methods for Linear Systems
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math402
+  - math.math402.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-jacobi.md
+  - content/topic-6/02-gauss-seidel.md
+  - content/topic-6/03-sor.md
+  - content/topic-6/04-conjugate-gradient.md
+  - content/topic-6/05-gmres.md
+  - content/topic-6/06-preconditioning.md
+  - content/topic-6/07-convergence-analysis.md
+activities:
+  quizzes:
+    - math402-quiz-6a
+    - math402-quiz-6b
+    - math402-quiz-6c
+  exercises:
+    - math402-t6-ex01
+    - math402-t6-ex02
+    - math402-t6-ex03
+    - math402-t6-ex04
+    - math402-t6-ex05
+    - math402-t6-ex06
+    - math402-t6-ex07
+    - math402-t6-ex08
+    - math402-t6-ex09
+    - math402-t6-ex10
+    - math402-t6-ex11
+    - math402-t6-ex12
+    - math402-t6-ex13
+    - math402-t6-ex14
+    - math402-t6-ex15
+    - math402-t6-ex16
+  decks: []

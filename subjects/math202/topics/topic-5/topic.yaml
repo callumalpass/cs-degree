@@ -1,0 +1,41 @@
+id: math202-topic-5
+number: 5
+title: Hypothesis Testing
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math202
+  - math.math202.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-hypothesis-testing-framework.md
+  - content/topic-5/02-type-errors-power.md
+  - content/topic-5/03-z-tests.md
+  - content/topic-5/04-t-tests.md
+  - content/topic-5/05-p-values.md
+  - content/topic-5/06-chi-squared-tests.md
+  - content/topic-5/07-anova.md
+activities:
+  quizzes:
+    - math202-quiz-5a
+    - math202-quiz-5b
+    - math202-quiz-5c
+  exercises:
+    - math202-t5-ex01
+    - math202-t5-ex02
+    - math202-t5-ex03
+    - math202-t5-ex04
+    - math202-t5-ex05
+    - math202-t5-ex06
+    - math202-t5-ex07
+    - math202-t5-ex08
+    - math202-t5-ex09
+    - math202-t5-ex10
+    - math202-t5-ex11
+    - math202-t5-ex12
+    - math202-t5-ex13
+    - math202-t5-ex14
+    - math202-t5-ex15
+    - math202-t5-ex16
+  decks: []

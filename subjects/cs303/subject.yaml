@@ -1,0 +1,40 @@
+id: cs303
+code: CS303
+title: Programming Languages
+category: cs
+level: advanced
+year: 3
+semester: 1
+estimatedHours: 110
+version: 1
+description: Study of programming language paradigms, design, and implementation. This course covers functional, imperative, object-oriented, and logic programming paradigms, type systems, formal semantics, and interpreter construction. Students gain deeper understanding of language design choices and their implications.
+prerequisites:
+  subjects:
+    - cs203
+    - cs204
+  concepts: []
+learningObjectives:
+  - Compare and contrast programming paradigms including functional, imperative, and logic
+  - Understand type systems including static vs dynamic and strong vs weak typing
+  - Implement interpreters for simple programming languages
+  - Apply formal semantics to specify language behavior
+  - Analyze language features such as closures, higher-order functions, and lazy evaluation
+  - Understand memory management techniques including garbage collection
+  - Evaluate language design tradeoffs for different application domains
+conceptTags:
+  - cs.cs303
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - cs303-exam-midterm
+  - cs303-exam-final
+projectIds:
+  - cs303-project-1
+  - cs303-project-2
+  - cs303-project-3

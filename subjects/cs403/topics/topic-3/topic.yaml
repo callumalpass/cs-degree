@@ -1,0 +1,41 @@
+id: cs403-topic-3
+number: 3
+title: Randomized Algorithms
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs403
+  - cs.cs403.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-randomization-intro.md
+  - content/topic-3/02-randomized-quicksort.md
+  - content/topic-3/03-kargers-mincut.md
+  - content/topic-3/04-hashing.md
+  - content/topic-3/05-randomized-selection.md
+  - content/topic-3/06-primality-testing.md
+  - content/topic-3/07-streaming-algorithms.md
+activities:
+  quizzes:
+    - cs403-quiz-3-1
+    - cs403-quiz-3-2
+    - cs403-quiz-3-3
+  exercises:
+    - cs403-t3-ex01
+    - cs403-t3-ex02
+    - cs403-t3-ex03
+    - cs403-t3-ex04
+    - cs403-t3-ex05
+    - cs403-t3-ex06
+    - cs403-t3-ex07
+    - cs403-t3-ex08
+    - cs403-t3-ex09
+    - cs403-t3-ex10
+    - cs403-t3-ex11
+    - cs403-t3-ex12
+    - cs403-t3-ex13
+    - cs403-t3-ex14
+    - cs403-t3-ex15
+    - cs403-t3-ex16
+  decks: []

@@ -1,0 +1,41 @@
+id: cs101-topic-6
+number: 6
+title: Error Handling and Debugging
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs101
+  - cs.cs101.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-exceptions-overview.md
+  - content/topic-6/02-try-except-else-finally.md
+  - content/topic-6/03-eafp-vs-lbyl-and-validation.md
+  - content/topic-6/04-raising-and-custom-exceptions.md
+  - content/topic-6/05-reading-tracebacks.md
+  - content/topic-6/06-debugging-techniques.md
+  - content/topic-6/07-common-pitfalls-and-practice.md
+activities:
+  quizzes:
+    - cs101-quiz-6
+    - cs101-quiz-6b
+    - cs101-quiz-6c
+  exercises:
+    - cs101-exercise-6
+    - cs101-t6-ex02
+    - cs101-t6-ex03
+    - cs101-t6-ex04
+    - cs101-t6-ex05
+    - cs101-t6-ex06
+    - cs101-t6-ex07
+    - cs101-t6-ex08
+    - cs101-t6-ex09
+    - cs101-t6-ex10
+    - cs101-t6-ex11
+    - cs101-t6-ex12
+    - cs101-t6-ex13
+    - cs101-t6-ex14
+    - cs101-t6-ex15
+    - cs101-t6-ex16
+  decks: []

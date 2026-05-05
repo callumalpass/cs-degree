@@ -1,0 +1,41 @@
+id: cs105-topic-5
+number: 5
+title: File I/O
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs105
+  - cs.cs105.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-file-basics.md
+  - content/topic-5/02-binary-files.md
+  - content/topic-5/03-error-handling.md
+  - content/topic-5/04-buffering.md
+  - content/topic-5/05-file-positioning.md
+  - content/topic-5/06-formatted-io.md
+  - content/topic-5/07-low-level-io.md
+activities:
+  quizzes:
+    - cs105-quiz-5
+    - cs105-quiz-5b
+    - cs105-quiz-5c
+  exercises:
+    - cs105-exercise-5
+    - cs105-t5-ex02
+    - cs105-t5-ex03
+    - cs105-t5-ex04
+    - cs105-t5-ex05
+    - cs105-t5-ex06
+    - cs105-t5-ex07
+    - cs105-t5-ex08
+    - cs105-t5-ex09
+    - cs105-t5-ex10
+    - cs105-t5-ex11
+    - cs105-t5-ex12
+    - cs105-t5-ex13
+    - cs105-t5-ex14
+    - cs105-t5-ex15
+    - cs105-t5-ex16
+  decks: []

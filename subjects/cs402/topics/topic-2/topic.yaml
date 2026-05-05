@@ -1,0 +1,41 @@
+id: cs402-topic-2
+number: 2
+title: Linear and Logistic Regression
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs402
+  - cs.cs402.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-linear-regression.md
+  - content/topic-2/02-gradient-descent.md
+  - content/topic-2/03-regularization.md
+  - content/topic-2/04-logistic-regression.md
+  - content/topic-2/05-multiclass-classification.md
+  - content/topic-2/06-feature-scaling.md
+  - content/topic-2/07-polynomial-features.md
+activities:
+  quizzes:
+    - cs402-quiz-2-1
+    - cs402-quiz-2-2
+    - cs402-quiz-2-3
+  exercises:
+    - cs402-t2-ex01
+    - cs402-t2-ex02
+    - cs402-t2-ex03
+    - cs402-t2-ex04
+    - cs402-t2-ex05
+    - cs402-t2-ex06
+    - cs402-t2-ex07
+    - cs402-t2-ex08
+    - cs402-t2-ex09
+    - cs402-t2-ex10
+    - cs402-t2-ex11
+    - cs402-t2-ex12
+    - cs402-t2-ex13
+    - cs402-t2-ex14
+    - cs402-t2-ex15
+    - cs402-t2-ex16
+  decks: []

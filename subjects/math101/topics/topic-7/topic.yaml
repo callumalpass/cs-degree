@@ -1,0 +1,45 @@
+id: math101-topic-7
+number: 7
+title: Sequences and Summations
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math101
+  - math.math101.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-introduction.md
+  - content/topic-7/02-arithmetic-sequences.md
+  - content/topic-7/03-geometric-sequences.md
+  - content/topic-7/04-summation-notation.md
+  - content/topic-7/05-summation-formulas.md
+  - content/topic-7/06-summation-techniques.md
+  - content/topic-7/07-recurrence-relations.md
+activities:
+  quizzes:
+    - math101-quiz-7a
+    - math101-quiz-7b
+    - math101-quiz-7c
+  exercises:
+    - math101-t7-drill-1
+    - math101-t7-drill-2
+    - math101-t7-drill-3
+    - math101-t7-drill-4
+    - math101-t7-ex01
+    - math101-t7-ex02
+    - math101-t7-ex03
+    - math101-t7-ex04
+    - math101-t7-ex05
+    - math101-t7-ex06
+    - math101-t7-ex07
+    - math101-t7-ex08
+    - math101-t7-ex09
+    - math101-t7-ex10
+    - math101-t7-ex11
+    - math101-t7-ex12
+    - math101-t7-ex13
+    - math101-t7-ex14
+    - math101-t7-ex15
+    - math101-t7-ex16
+  decks: []

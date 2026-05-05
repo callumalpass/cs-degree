@@ -1,0 +1,41 @@
+id: math201-topic-2
+number: 2
+title: Matrix Operations
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math201
+  - math.math201.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-matrix-fundamentals.md
+  - content/topic-2/02-matrix-addition-scalar.md
+  - content/topic-2/03-matrix-multiplication.md
+  - content/topic-2/04-matrix-transpose.md
+  - content/topic-2/05-matrix-inverse.md
+  - content/topic-2/06-elementary-matrices.md
+  - content/topic-2/07-matrix-applications.md
+activities:
+  quizzes:
+    - math201-quiz-2a
+    - math201-quiz-2b
+    - math201-quiz-2c
+  exercises:
+    - math201-t2-ex01
+    - math201-t2-ex02
+    - math201-t2-ex03
+    - math201-t2-ex04
+    - math201-t2-ex05
+    - math201-t2-ex06
+    - math201-t2-ex07
+    - math201-t2-ex08
+    - math201-t2-ex09
+    - math201-t2-ex10
+    - math201-t2-ex11
+    - math201-t2-ex12
+    - math201-t2-ex13
+    - math201-t2-ex14
+    - math201-t2-ex15
+    - math201-t2-ex16
+  decks: []

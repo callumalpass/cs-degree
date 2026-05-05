@@ -1,0 +1,41 @@
+id: cs405-topic-3
+number: 3
+title: Containers and Docker
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs405
+  - cs.cs405.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-container-introduction.md
+  - content/topic-3/02-docker-basics.md
+  - content/topic-3/03-dockerfile.md
+  - content/topic-3/04-docker-networking.md
+  - content/topic-3/05-docker-storage.md
+  - content/topic-3/06-docker-compose.md
+  - content/topic-3/07-container-security.md
+activities:
+  quizzes:
+    - cs405-quiz-3
+    - cs405-quiz-3b
+    - cs405-quiz-3c
+  exercises:
+    - cs405-ex-3-1
+    - cs405-ex-3-2
+    - cs405-t3-ex03
+    - cs405-t3-ex04
+    - cs405-t3-ex05
+    - cs405-t3-ex06
+    - cs405-t3-ex07
+    - cs405-t3-ex08
+    - cs405-t3-ex09
+    - cs405-t3-ex10
+    - cs405-t3-ex11
+    - cs405-t3-ex12
+    - cs405-t3-ex13
+    - cs405-t3-ex14
+    - cs405-t3-ex15
+    - cs405-t3-ex16
+  decks: []

@@ -1,0 +1,41 @@
+id: cs201-topic-5
+number: 5
+title: Dynamic Programming
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs201
+  - cs.cs201.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-dp-fundamentals.md
+  - content/topic-5/02-classic-dp-problems.md
+  - content/topic-5/03-dp-optimization.md
+  - content/topic-5/04-dp-on-trees.md
+  - content/topic-5/05-sequence-dp.md
+  - content/topic-5/06-knapsack-variants.md
+  - content/topic-5/07-dp-state-reduction.md
+activities:
+  quizzes:
+    - cs201-quiz-5-1
+    - cs201-quiz-5-2
+    - cs201-quiz-5-3
+  exercises:
+    - cs201-ex-5-1
+    - cs201-ex-5-2
+    - cs201-ex-5-3
+    - cs201-ex-5-4
+    - cs201-ex-5-5
+    - cs201-ex-5-6
+    - cs201-ex-5-7
+    - cs201-ex-5-8
+    - cs201-ex-5-9
+    - cs201-ex-5-10
+    - cs201-ex-5-11
+    - cs201-ex-5-12
+    - cs201-ex-5-13
+    - cs201-ex-5-14
+    - cs201-ex-5-15
+    - cs201-ex-5-16
+  decks: []

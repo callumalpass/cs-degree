@@ -1,0 +1,41 @@
+id: math301-topic-6
+number: 6
+title: Line Integrals and Surface Integrals
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math301
+  - math.math301.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-line-integrals-scalar.md
+  - content/topic-6/02-line-integrals-vector.md
+  - content/topic-6/03-fundamental-theorem-line.md
+  - content/topic-6/04-conservative-fields.md
+  - content/topic-6/05-parametric-surfaces.md
+  - content/topic-6/06-surface-integrals.md
+  - content/topic-6/07-flux-integrals.md
+activities:
+  quizzes:
+    - math301-quiz-6-1
+    - math301-quiz-6-2
+    - math301-quiz-6-3
+  exercises:
+    - math301-t6-ex01
+    - math301-t6-ex02
+    - math301-t6-ex03
+    - math301-t6-ex04
+    - math301-t6-ex05
+    - math301-t6-ex06
+    - math301-t6-ex07
+    - math301-t6-ex08
+    - math301-t6-ex09
+    - math301-t6-ex10
+    - math301-t6-ex11
+    - math301-t6-ex12
+    - math301-t6-ex13
+    - math301-t6-ex14
+    - math301-t6-ex15
+    - math301-t6-ex16
+  decks: []

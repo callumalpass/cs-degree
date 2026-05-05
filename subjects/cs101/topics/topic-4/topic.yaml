@@ -1,0 +1,41 @@
+id: cs101-topic-4
+number: 4
+title: Lists and Dictionaries
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs101
+  - cs.cs101.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-lists-basics.md
+  - content/topic-4/02-slicing-and-copying.md
+  - content/topic-4/03-iteration-and-comprehensions.md
+  - content/topic-4/04-dictionaries-basics.md
+  - content/topic-4/05-dict-methods-and-iteration.md
+  - content/topic-4/06-choosing-the-right-structure.md
+  - content/topic-4/07-common-mistakes-and-practice.md
+activities:
+  quizzes:
+    - cs101-quiz-4
+    - cs101-quiz-4b
+    - cs101-quiz-4c
+  exercises:
+    - cs101-exercise-4
+    - cs101-t4-ex02
+    - cs101-t4-ex03
+    - cs101-t4-ex04
+    - cs101-t4-ex05
+    - cs101-t4-ex06
+    - cs101-t4-ex07
+    - cs101-t4-ex08
+    - cs101-t4-ex09
+    - cs101-t4-ex10
+    - cs101-t4-ex11
+    - cs101-t4-ex12
+    - cs101-t4-ex13
+    - cs101-t4-ex14
+    - cs101-t4-ex15
+    - cs101-t4-ex16
+  decks: []

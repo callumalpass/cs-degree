@@ -1,0 +1,41 @@
+id: cs204-topic-1
+number: 1
+title: Software Development Lifecycle
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs204
+  - cs.cs204.topic1
+content:
+  - content/topic-1.md
+  - content/topic-1/01-sdlc-overview.md
+  - content/topic-1/02-waterfall-model.md
+  - content/topic-1/03-iterative-models.md
+  - content/topic-1/04-agile-introduction.md
+  - content/topic-1/05-process-improvement.md
+  - content/topic-1/06-choosing-methodology.md
+  - content/topic-1/07-modern-practices.md
+activities:
+  quizzes:
+    - cs204-topic-1-quiz-1
+    - cs204-topic-1-quiz-2
+    - cs204-topic-1-quiz-3
+  exercises:
+    - cs204-t1-ex1
+    - cs204-t1-ex2
+    - cs204-t1-ex3
+    - cs204-t1-ex4
+    - cs204-t1-ex5
+    - cs204-t1-ex6
+    - cs204-t1-ex7
+    - cs204-t1-ex8
+    - cs204-t1-ex9
+    - cs204-t1-ex10
+    - cs204-t1-ex11
+    - cs204-t1-ex12
+    - cs204-t1-ex13
+    - cs204-t1-ex14
+    - cs204-t1-ex15
+    - cs204-t1-ex16
+  decks: []

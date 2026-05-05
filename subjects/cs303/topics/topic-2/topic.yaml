@@ -1,0 +1,41 @@
+id: cs303-topic-2
+number: 2
+title: Type Systems
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs303
+  - cs.cs303.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-type-basics.md
+  - content/topic-2/02-static-vs-dynamic.md
+  - content/topic-2/03-type-inference.md
+  - content/topic-2/04-polymorphism-types.md
+  - content/topic-2/05-algebraic-types.md
+  - content/topic-2/06-dependent-types.md
+  - content/topic-2/07-type-soundness.md
+activities:
+  quizzes:
+    - cs303-t2-quiz-1
+    - cs303-t2-quiz-2
+    - cs303-t2-quiz-3
+  exercises:
+    - cs303-ex-2-1
+    - cs303-ex-2-2
+    - cs303-ex-2-3
+    - cs303-ex-2-4
+    - cs303-ex-2-5
+    - cs303-ex-2-6
+    - cs303-ex-2-7
+    - cs303-ex-2-8
+    - cs303-ex-2-9
+    - cs303-ex-2-10
+    - cs303-ex-2-11
+    - cs303-ex-2-12
+    - cs303-ex-2-13
+    - cs303-ex-2-14
+    - cs303-ex-2-15
+    - cs303-ex-2-16
+  decks: []

@@ -1,0 +1,39 @@
+id: cs304
+code: CS304
+title: Compilers
+category: cs
+level: advanced
+year: 3
+semester: 1
+estimatedHours: 120
+version: 1
+description: Principles and techniques for compiler construction. This course covers lexical analysis, parsing, semantic analysis, intermediate code generation, code optimization, and target code generation. Students build a working compiler for a small programming language.
+prerequisites:
+  subjects:
+    - cs203
+    - cs303
+  concepts: []
+learningObjectives:
+  - Implement lexical analyzers using regular expressions and finite automata
+  - Build parsers using top-down and bottom-up parsing techniques
+  - Perform semantic analysis including type checking and symbol table management
+  - Generate intermediate representations for code optimization
+  - Apply code optimization techniques to improve program performance
+  - Generate target code for a specific architecture
+  - Design and implement a complete compiler for a small language
+conceptTags:
+  - cs.cs304
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - cs304-exam-midterm
+  - cs304-exam-final
+projectIds:
+  - cs304-project-1
+  - cs304-project-2

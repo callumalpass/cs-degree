@@ -1,0 +1,1532 @@
+concepts:
+  cs:
+    title: Computer science
+    description: Computer science concepts in this pack.
+  cs.cs101:
+    title: Introduction to Programming
+    description: Learn the fundamentals of programming using Python. This course covers basic programming concepts including variables, data types, control structures, functions, and basic debugging techniques. Students will develop problem-solving skills and learn to write clean, efficient code.
+    parents:
+      - cs
+  cs.cs101.topic1:
+    title: Variables and Data Types
+    description: "CS101 topic 1: Variables and Data Types."
+    parents:
+      - cs.cs101
+  cs.cs101.topic2:
+    title: Control Flow (if/else, loops)
+    description: "CS101 topic 2: Control Flow (if/else, loops)."
+    parents:
+      - cs.cs101
+  cs.cs101.topic3:
+    title: Functions
+    description: "CS101 topic 3: Functions."
+    parents:
+      - cs.cs101
+  cs.cs101.topic4:
+    title: Lists and Dictionaries
+    description: "CS101 topic 4: Lists and Dictionaries."
+    parents:
+      - cs.cs101
+  cs.cs101.topic5:
+    title: File I/O
+    description: "CS101 topic 5: File I/O."
+    parents:
+      - cs.cs101
+  cs.cs101.topic6:
+    title: Error Handling and Debugging
+    description: "CS101 topic 6: Error Handling and Debugging."
+    parents:
+      - cs.cs101
+  cs.cs101.topic7:
+    title: Recursion
+    description: "CS101 topic 7: Recursion."
+    parents:
+      - cs.cs101
+  cs.cs102:
+    title: Computer Systems Fundamentals
+    description: Explore how computers represent and process information at the hardware level. This course covers number systems, binary arithmetic, data representation, Boolean logic, basic computer architecture, and memory organization. Students gain foundational knowledge of how software interacts with hardware.
+    parents:
+      - cs
+  cs.cs102.topic1:
+    title: Number Systems and Conversion
+    description: "CS102 topic 1: Number Systems and Conversion."
+    parents:
+      - cs.cs102
+  cs.cs102.topic2:
+    title: Binary Arithmetic
+    description: "CS102 topic 2: Binary Arithmetic."
+    parents:
+      - cs.cs102
+  cs.cs102.topic3:
+    title: Data Representation
+    description: "CS102 topic 3: Data Representation."
+    parents:
+      - cs.cs102
+  cs.cs102.topic4:
+    title: Boolean Algebra and Logic Gates
+    description: "CS102 topic 4: Boolean Algebra and Logic Gates."
+    parents:
+      - cs.cs102
+  cs.cs102.topic5:
+    title: Basic Computer Architecture
+    description: "CS102 topic 5: Basic Computer Architecture."
+    parents:
+      - cs.cs102
+  cs.cs102.topic6:
+    title: Assembly Language Basics
+    description: "CS102 topic 6: Assembly Language Basics."
+    parents:
+      - cs.cs102
+  cs.cs102.topic7:
+    title: Memory Hierarchy and I/O
+    description: "CS102 topic 7: Memory Hierarchy and I/O."
+    parents:
+      - cs.cs102
+  cs.cs103:
+    title: Object-Oriented Programming
+    description: Master object-oriented programming concepts and design principles. This course covers classes, objects, inheritance, polymorphism, encapsulation, and introduces design patterns. Students learn to design and implement well-structured, maintainable software using OOP principles.
+    parents:
+      - cs
+  cs.cs103.topic1:
+    title: Classes and Objects
+    description: "CS103 topic 1: Classes and Objects."
+    parents:
+      - cs.cs103
+  cs.cs103.topic2:
+    title: Encapsulation
+    description: "CS103 topic 2: Encapsulation."
+    parents:
+      - cs.cs103
+  cs.cs103.topic3:
+    title: Inheritance
+    description: "CS103 topic 3: Inheritance."
+    parents:
+      - cs.cs103
+  cs.cs103.topic4:
+    title: Polymorphism
+    description: "CS103 topic 4: Polymorphism."
+    parents:
+      - cs.cs103
+  cs.cs103.topic5:
+    title: Design Patterns Intro
+    description: "CS103 topic 5: Design Patterns Intro."
+    parents:
+      - cs.cs103
+  cs.cs103.topic6:
+    title: Abstraction and Interfaces
+    description: "CS103 topic 6: Abstraction and Interfaces."
+    parents:
+      - cs.cs103
+  cs.cs103.topic7:
+    title: Design Principles and Testing
+    description: "CS103 topic 7: Design Principles and Testing."
+    parents:
+      - cs.cs103
+  cs.cs104:
+    title: Data Structures
+    description: Comprehensive study of fundamental data structures and their implementations. Topics include arrays, linked lists, stacks, queues, trees, heaps, hash tables, and graphs. Students learn to choose appropriate data structures for different problems and analyze their time and space complexity.
+    parents:
+      - cs
+  cs.cs104.topic1:
+    title: Arrays and Linked Lists
+    description: "CS104 topic 1: Arrays and Linked Lists."
+    parents:
+      - cs.cs104
+  cs.cs104.topic2:
+    title: Stacks and Queues
+    description: "CS104 topic 2: Stacks and Queues."
+    parents:
+      - cs.cs104
+  cs.cs104.topic3:
+    title: Trees
+    description: "CS104 topic 3: Trees."
+    parents:
+      - cs.cs104
+  cs.cs104.topic4:
+    title: Hash Tables
+    description: "CS104 topic 4: Hash Tables."
+    parents:
+      - cs.cs104
+  cs.cs104.topic5:
+    title: Graphs
+    description: "CS104 topic 5: Graphs."
+    parents:
+      - cs.cs104
+  cs.cs104.topic6:
+    title: Sorting Algorithms
+    description: "CS104 topic 6: Sorting Algorithms."
+    parents:
+      - cs.cs104
+  cs.cs104.topic7:
+    title: Heaps and Priority Queues
+    description: "CS104 topic 7: Heaps and Priority Queues."
+    parents:
+      - cs.cs104
+  cs.cs105:
+    title: Introduction to C Programming
+    description: Learn systems programming through the C language, focusing on memory management, pointers, and low-level operations. This course covers C syntax, pointer arithmetic, dynamic memory allocation, structures, and file I/O. Students gain understanding of how programs interact with system resources.
+    parents:
+      - cs
+  cs.cs105.topic1:
+    title: C Basics and Syntax
+    description: "CS105 topic 1: C Basics and Syntax."
+    parents:
+      - cs.cs105
+  cs.cs105.topic2:
+    title: Pointers
+    description: "CS105 topic 2: Pointers."
+    parents:
+      - cs.cs105
+  cs.cs105.topic3:
+    title: Memory Management
+    description: "CS105 topic 3: Memory Management."
+    parents:
+      - cs.cs105
+  cs.cs105.topic4:
+    title: Structures
+    description: "CS105 topic 4: Structures."
+    parents:
+      - cs.cs105
+  cs.cs105.topic5:
+    title: File I/O
+    description: "CS105 topic 5: File I/O."
+    parents:
+      - cs.cs105
+  cs.cs105.topic6:
+    title: Preprocessor and Build System
+    description: "CS105 topic 6: Preprocessor and Build System."
+    parents:
+      - cs.cs105
+  cs.cs105.topic7:
+    title: Advanced C Topics
+    description: "CS105 topic 7: Advanced C Topics."
+    parents:
+      - cs.cs105
+  cs.cs201:
+    title: Algorithms
+    description: Comprehensive study of algorithm design and analysis techniques. This course covers sorting and searching algorithms, divide-and-conquer, dynamic programming, greedy algorithms, graph algorithms, and complexity analysis. Students learn to design efficient algorithms and analyze their performance.
+    parents:
+      - cs
+  cs.cs201.topic1:
+    title: Algorithm Analysis and Big-O
+    description: "CS201 topic 1: Algorithm Analysis and Big-O."
+    parents:
+      - cs.cs201
+  cs.cs201.topic2:
+    title: Sorting Algorithms
+    description: "CS201 topic 2: Sorting Algorithms."
+    parents:
+      - cs.cs201
+  cs.cs201.topic3:
+    title: Searching Algorithms
+    description: "CS201 topic 3: Searching Algorithms."
+    parents:
+      - cs.cs201
+  cs.cs201.topic4:
+    title: Divide and Conquer
+    description: "CS201 topic 4: Divide and Conquer."
+    parents:
+      - cs.cs201
+  cs.cs201.topic5:
+    title: Dynamic Programming
+    description: "CS201 topic 5: Dynamic Programming."
+    parents:
+      - cs.cs201
+  cs.cs201.topic6:
+    title: Greedy Algorithms
+    description: "CS201 topic 6: Greedy Algorithms."
+    parents:
+      - cs.cs201
+  cs.cs201.topic7:
+    title: Graph Algorithms
+    description: "CS201 topic 7: Graph Algorithms."
+    parents:
+      - cs.cs201
+  cs.cs201.topic8:
+    title: Algorithm Correctness and Completeness
+    description: "CS201 topic 8: Algorithm Correctness and Completeness."
+    parents:
+      - cs.cs201
+  cs.cs202:
+    title: Computer Architecture
+    description: In-depth exploration of computer organization and architecture. Topics include CPU design, instruction sets, pipelining, memory hierarchy, cache design, and assembly language programming. Students learn how hardware executes instructions and optimizes performance.
+    parents:
+      - cs
+  cs.cs202.topic1:
+    title: Instruction Set Architecture
+    description: "CS202 topic 1: Instruction Set Architecture."
+    parents:
+      - cs.cs202
+  cs.cs202.topic2:
+    title: Assembly Language Programming
+    description: "CS202 topic 2: Assembly Language Programming."
+    parents:
+      - cs.cs202
+  cs.cs202.topic3:
+    title: CPU Datapath and Control
+    description: "CS202 topic 3: CPU Datapath and Control."
+    parents:
+      - cs.cs202
+  cs.cs202.topic4:
+    title: Pipelining
+    description: "CS202 topic 4: Pipelining."
+    parents:
+      - cs.cs202
+  cs.cs202.topic5:
+    title: Cache Memory
+    description: "CS202 topic 5: Cache Memory."
+    parents:
+      - cs.cs202
+  cs.cs202.topic6:
+    title: Memory Hierarchy
+    description: "CS202 topic 6: Memory Hierarchy."
+    parents:
+      - cs.cs202
+  cs.cs202.topic7:
+    title: Instruction-Level Parallelism
+    description: "CS202 topic 7: Instruction-Level Parallelism."
+    parents:
+      - cs.cs202
+  cs.cs203:
+    title: Theory of Computation
+    description: Theoretical foundations of computer science including formal languages, automata theory, computability, and complexity. This course covers finite automata, regular languages, context-free grammars, Turing machines, and decidability. Students explore the fundamental limits of computation.
+    parents:
+      - cs
+  cs.cs203.topic1:
+    title: Finite Automata
+    description: "CS203 topic 1: Finite Automata."
+    parents:
+      - cs.cs203
+  cs.cs203.topic2:
+    title: Regular Languages and Expressions
+    description: "CS203 topic 2: Regular Languages and Expressions."
+    parents:
+      - cs.cs203
+  cs.cs203.topic3:
+    title: Context-Free Grammars
+    description: "CS203 topic 3: Context-Free Grammars."
+    parents:
+      - cs.cs203
+  cs.cs203.topic4:
+    title: Pushdown Automata
+    description: "CS203 topic 4: Pushdown Automata."
+    parents:
+      - cs.cs203
+  cs.cs203.topic5:
+    title: Turing Machines
+    description: "CS203 topic 5: Turing Machines."
+    parents:
+      - cs.cs203
+  cs.cs203.topic6:
+    title: Decidability and Computability
+    description: "CS203 topic 6: Decidability and Computability."
+    parents:
+      - cs.cs203
+  cs.cs203.topic7:
+    title: Computational Complexity
+    description: "CS203 topic 7: Computational Complexity."
+    parents:
+      - cs.cs203
+  cs.cs204:
+    title: Software Engineering
+    description: Principles and practices of software development for large-scale systems. This course covers the software development lifecycle, requirements engineering, design patterns, testing strategies, version control, and agile methodologies. Students learn to build maintainable, well-documented software in teams.
+    parents:
+      - cs
+  cs.cs204.topic1:
+    title: Software Development Lifecycle
+    description: "CS204 topic 1: Software Development Lifecycle."
+    parents:
+      - cs.cs204
+  cs.cs204.topic2:
+    title: Requirements Engineering
+    description: "CS204 topic 2: Requirements Engineering."
+    parents:
+      - cs.cs204
+  cs.cs204.topic3:
+    title: Software Design and UML
+    description: "CS204 topic 3: Software Design and UML."
+    parents:
+      - cs.cs204
+  cs.cs204.topic4:
+    title: Design Patterns
+    description: "CS204 topic 4: Design Patterns."
+    parents:
+      - cs.cs204
+  cs.cs204.topic5:
+    title: Testing Strategies
+    description: "CS204 topic 5: Testing Strategies."
+    parents:
+      - cs.cs204
+  cs.cs204.topic6:
+    title: Version Control and CI/CD
+    description: "CS204 topic 6: Version Control and CI/CD."
+    parents:
+      - cs.cs204
+  cs.cs204.topic7:
+    title: Agile Development
+    description: "CS204 topic 7: Agile Development."
+    parents:
+      - cs.cs204
+  cs.cs205:
+    title: Database Systems
+    description: Comprehensive introduction to database management systems with focus on the relational model. This course covers SQL, database design, normalization, transactions, indexing, and query optimization. Students learn to design, implement, and query relational databases effectively.
+    parents:
+      - cs
+  cs.cs205.topic1:
+    title: Relational Model and ER Diagrams
+    description: "CS205 topic 1: Relational Model and ER Diagrams."
+    parents:
+      - cs.cs205
+  cs.cs205.topic2:
+    title: SQL Fundamentals
+    description: "CS205 topic 2: SQL Fundamentals."
+    parents:
+      - cs.cs205
+  cs.cs205.topic3:
+    title: Advanced SQL Queries
+    description: "CS205 topic 3: Advanced SQL Queries."
+    parents:
+      - cs.cs205
+  cs.cs205.topic4:
+    title: Normalization Theory
+    description: "CS205 topic 4: Normalization Theory."
+    parents:
+      - cs.cs205
+  cs.cs205.topic5:
+    title: Transactions and ACID
+    description: "CS205 topic 5: Transactions and ACID."
+    parents:
+      - cs.cs205
+  cs.cs205.topic6:
+    title: Indexing and B-Trees
+    description: "CS205 topic 6: Indexing and B-Trees."
+    parents:
+      - cs.cs205
+  cs.cs205.topic7:
+    title: Query Optimization
+    description: "CS205 topic 7: Query Optimization."
+    parents:
+      - cs.cs205
+  cs.cs301:
+    title: Operating Systems
+    description: Comprehensive study of operating system design and implementation. Topics include process management, threading, CPU scheduling, synchronization, deadlock, memory management, virtual memory, and file systems. Students learn how operating systems manage hardware resources and provide services to applications.
+    parents:
+      - cs
+  cs.cs301.topic1:
+    title: Process Management
+    description: "CS301 topic 1: Process Management."
+    parents:
+      - cs.cs301
+  cs.cs301.topic2:
+    title: Threads and Concurrency
+    description: "CS301 topic 2: Threads and Concurrency."
+    parents:
+      - cs.cs301
+  cs.cs301.topic3:
+    title: CPU Scheduling
+    description: "CS301 topic 3: CPU Scheduling."
+    parents:
+      - cs.cs301
+  cs.cs301.topic4:
+    title: Synchronization
+    description: "CS301 topic 4: Synchronization."
+    parents:
+      - cs.cs301
+  cs.cs301.topic5:
+    title: Deadlock
+    description: "CS301 topic 5: Deadlock."
+    parents:
+      - cs.cs301
+  cs.cs301.topic6:
+    title: Memory Management
+    description: "CS301 topic 6: Memory Management."
+    parents:
+      - cs.cs301
+  cs.cs301.topic7:
+    title: Virtual Memory and File Systems
+    description: "CS301 topic 7: Virtual Memory and File Systems."
+    parents:
+      - cs.cs301
+  cs.cs302:
+    title: Computer Networks
+    description: Introduction to computer networking protocols and architectures. This course covers the OSI and TCP/IP models, network programming with sockets, routing algorithms, transport protocols, application-layer protocols, and network security basics. Students learn how data is transmitted across networks.
+    parents:
+      - cs
+  cs.cs302.topic1:
+    title: Network Architecture and OSI Model
+    description: "CS302 topic 1: Network Architecture and OSI Model."
+    parents:
+      - cs.cs302
+  cs.cs302.topic2:
+    title: Physical and Data Link Layers
+    description: "CS302 topic 2: Physical and Data Link Layers."
+    parents:
+      - cs.cs302
+  cs.cs302.topic3:
+    title: Network Layer and IP
+    description: "CS302 topic 3: Network Layer and IP."
+    parents:
+      - cs.cs302
+  cs.cs302.topic4:
+    title: Routing Algorithms
+    description: "CS302 topic 4: Routing Algorithms."
+    parents:
+      - cs.cs302
+  cs.cs302.topic5:
+    title: "Transport Layer: TCP and UDP"
+    description: "CS302 topic 5: Transport Layer: TCP and UDP."
+    parents:
+      - cs.cs302
+  cs.cs302.topic6:
+    title: Socket Programming
+    description: "CS302 topic 6: Socket Programming."
+    parents:
+      - cs.cs302
+  cs.cs302.topic7:
+    title: Application Layer and Security
+    description: "CS302 topic 7: Application Layer and Security."
+    parents:
+      - cs.cs302
+  cs.cs303:
+    title: Programming Languages
+    description: Study of programming language paradigms, design, and implementation. This course covers functional, imperative, object-oriented, and logic programming paradigms, type systems, formal semantics, and interpreter construction. Students gain deeper understanding of language design choices and their implications.
+    parents:
+      - cs
+  cs.cs303.topic1:
+    title: Programming Paradigms
+    description: "CS303 topic 1: Programming Paradigms."
+    parents:
+      - cs.cs303
+  cs.cs303.topic2:
+    title: Type Systems
+    description: "CS303 topic 2: Type Systems."
+    parents:
+      - cs.cs303
+  cs.cs303.topic3:
+    title: Functional Programming
+    description: "CS303 topic 3: Functional Programming."
+    parents:
+      - cs.cs303
+  cs.cs303.topic4:
+    title: Formal Semantics
+    description: "CS303 topic 4: Formal Semantics."
+    parents:
+      - cs.cs303
+  cs.cs303.topic5:
+    title: Interpreters
+    description: "CS303 topic 5: Interpreters."
+    parents:
+      - cs.cs303
+  cs.cs303.topic6:
+    title: Memory Management
+    description: "CS303 topic 6: Memory Management."
+    parents:
+      - cs.cs303
+  cs.cs303.topic7:
+    title: Advanced Language Features
+    description: "CS303 topic 7: Advanced Language Features."
+    parents:
+      - cs.cs303
+  cs.cs304:
+    title: Compilers
+    description: Principles and techniques for compiler construction. This course covers lexical analysis, parsing, semantic analysis, intermediate code generation, code optimization, and target code generation. Students build a working compiler for a small programming language.
+    parents:
+      - cs
+  cs.cs304.topic1:
+    title: Lexical Analysis
+    description: "CS304 topic 1: Lexical Analysis."
+    parents:
+      - cs.cs304
+  cs.cs304.topic2:
+    title: Parsing
+    description: "CS304 topic 2: Parsing."
+    parents:
+      - cs.cs304
+  cs.cs304.topic3:
+    title: Semantic Analysis
+    description: "CS304 topic 3: Semantic Analysis."
+    parents:
+      - cs.cs304
+  cs.cs304.topic4:
+    title: Intermediate Representation
+    description: "CS304 topic 4: Intermediate Representation."
+    parents:
+      - cs.cs304
+  cs.cs304.topic5:
+    title: Code Generation
+    description: "CS304 topic 5: Code Generation."
+    parents:
+      - cs.cs304
+  cs.cs304.topic6:
+    title: Optimization
+    description: "CS304 topic 6: Optimization."
+    parents:
+      - cs.cs304
+  cs.cs304.topic7:
+    title: Runtime Systems
+    description: "CS304 topic 7: Runtime Systems."
+    parents:
+      - cs.cs304
+  cs.cs305:
+    title: Web Development
+    description: Full-stack web development covering frontend and backend technologies. This course includes HTML, CSS, JavaScript, frontend frameworks, server-side programming, RESTful APIs, database integration, and deployment. Students build complete web applications from scratch.
+    parents:
+      - cs
+  cs.cs305.topic1:
+    title: HTML Fundamentals
+    description: "CS305 topic 1: HTML Fundamentals."
+    parents:
+      - cs.cs305
+  cs.cs305.topic2:
+    title: CSS Fundamentals
+    description: "CS305 topic 2: CSS Fundamentals."
+    parents:
+      - cs.cs305
+  cs.cs305.topic3:
+    title: JavaScript Fundamentals
+    description: "CS305 topic 3: JavaScript Fundamentals."
+    parents:
+      - cs.cs305
+  cs.cs305.topic4:
+    title: DOM Manipulation
+    description: "CS305 topic 4: DOM Manipulation."
+    parents:
+      - cs.cs305
+  cs.cs305.topic5:
+    title: Responsive Design
+    description: "CS305 topic 5: Responsive Design."
+    parents:
+      - cs.cs305
+  cs.cs305.topic6:
+    title: Asynchronous JavaScript
+    description: "CS305 topic 6: Asynchronous JavaScript."
+    parents:
+      - cs.cs305
+  cs.cs305.topic7:
+    title: Modern Web Development
+    description: "CS305 topic 7: Modern Web Development."
+    parents:
+      - cs.cs305
+  cs.cs306:
+    title: Computer Graphics
+    description: Introduction to computer graphics theory and programming. Topics include 2D and 3D transformations, rasterization, shading models, texture mapping, and ray tracing fundamentals. Students learn to render images and create interactive graphics applications.
+    parents:
+      - cs
+  cs.cs306.topic1:
+    title: Graphics Foundations
+    description: "CS306 topic 1: Graphics Foundations."
+    parents:
+      - cs.cs306
+  cs.cs306.topic2:
+    title: Transformations
+    description: "CS306 topic 2: Transformations."
+    parents:
+      - cs.cs306
+  cs.cs306.topic3:
+    title: Viewing and Projection
+    description: "CS306 topic 3: Viewing and Projection."
+    parents:
+      - cs.cs306
+  cs.cs306.topic4:
+    title: Rasterization
+    description: "CS306 topic 4: Rasterization."
+    parents:
+      - cs.cs306
+  cs.cs306.topic5:
+    title: Illumination and Shading
+    description: "CS306 topic 5: Illumination and Shading."
+    parents:
+      - cs.cs306
+  cs.cs306.topic6:
+    title: Texture Mapping
+    description: "CS306 topic 6: Texture Mapping."
+    parents:
+      - cs.cs306
+  cs.cs306.topic7:
+    title: Ray Tracing
+    description: "CS306 topic 7: Ray Tracing."
+    parents:
+      - cs.cs306
+  cs.cs307:
+    title: Security Fundamentals
+    description: Comprehensive introduction to computer security principles and practices. This course covers cryptography, authentication mechanisms, common vulnerabilities, secure coding practices, network security, and security testing. Students learn to identify and mitigate security risks in software systems.
+    parents:
+      - cs
+  cs.cs307.topic1:
+    title: Security Principles
+    description: "CS307 topic 1: Security Principles."
+    parents:
+      - cs.cs307
+  cs.cs307.topic2:
+    title: Cryptography Fundamentals
+    description: "CS307 topic 2: Cryptography Fundamentals."
+    parents:
+      - cs.cs307
+  cs.cs307.topic3:
+    title: Authentication and Access Control
+    description: "CS307 topic 3: Authentication and Access Control."
+    parents:
+      - cs.cs307
+  cs.cs307.topic4:
+    title: Common Vulnerabilities
+    description: "CS307 topic 4: Common Vulnerabilities."
+    parents:
+      - cs.cs307
+  cs.cs307.topic5:
+    title: Secure Coding Practices
+    description: "CS307 topic 5: Secure Coding Practices."
+    parents:
+      - cs.cs307
+  cs.cs307.topic6:
+    title: Network Security
+    description: "CS307 topic 6: Network Security."
+    parents:
+      - cs.cs307
+  cs.cs307.topic7:
+    title: Security Testing
+    description: "CS307 topic 7: Security Testing."
+    parents:
+      - cs.cs307
+  cs.cs401:
+    title: Distributed Systems
+    description: Study of distributed computing systems and their challenges. Topics include distributed consensus, replication, consistency models, fault tolerance, distributed file systems, MapReduce, and microservices architecture. Students learn to design and build scalable distributed applications.
+    parents:
+      - cs
+  cs.cs401.topic1:
+    title: Distributed Systems Fundamentals
+    description: "CS401 topic 1: Distributed Systems Fundamentals."
+    parents:
+      - cs.cs401
+  cs.cs401.topic2:
+    title: Time and Coordination
+    description: "CS401 topic 2: Time and Coordination."
+    parents:
+      - cs.cs401
+  cs.cs401.topic3:
+    title: Consensus Algorithms
+    description: "CS401 topic 3: Consensus Algorithms."
+    parents:
+      - cs.cs401
+  cs.cs401.topic4:
+    title: Replication and Consistency
+    description: "CS401 topic 4: Replication and Consistency."
+    parents:
+      - cs.cs401
+  cs.cs401.topic5:
+    title: Fault Tolerance
+    description: "CS401 topic 5: Fault Tolerance."
+    parents:
+      - cs.cs401
+  cs.cs401.topic6:
+    title: MapReduce and Big Data
+    description: "CS401 topic 6: MapReduce and Big Data."
+    parents:
+      - cs.cs401
+  cs.cs401.topic7:
+    title: Microservices Architecture
+    description: "CS401 topic 7: Microservices Architecture."
+    parents:
+      - cs.cs401
+  cs.cs402:
+    title: Machine Learning
+    description: Introduction to machine learning algorithms and applications. This course covers supervised learning (regression, classification), unsupervised learning (clustering, dimensionality reduction), neural networks, model evaluation, and practical ML engineering. Students implement ML algorithms and apply them to real datasets.
+    parents:
+      - cs
+  cs.cs402.topic1:
+    title: Machine Learning Overview
+    description: "CS402 topic 1: Machine Learning Overview."
+    parents:
+      - cs.cs402
+  cs.cs402.topic2:
+    title: Linear and Logistic Regression
+    description: "CS402 topic 2: Linear and Logistic Regression."
+    parents:
+      - cs.cs402
+  cs.cs402.topic3:
+    title: Classification Algorithms
+    description: "CS402 topic 3: Classification Algorithms."
+    parents:
+      - cs.cs402
+  cs.cs402.topic4:
+    title: Neural Networks
+    description: "CS402 topic 4: Neural Networks."
+    parents:
+      - cs.cs402
+  cs.cs402.topic5:
+    title: Deep Learning Architectures
+    description: "CS402 topic 5: Deep Learning Architectures."
+    parents:
+      - cs.cs402
+  cs.cs402.topic6:
+    title: Unsupervised Learning
+    description: "CS402 topic 6: Unsupervised Learning."
+    parents:
+      - cs.cs402
+  cs.cs402.topic7:
+    title: Model Evaluation and Selection
+    description: "CS402 topic 7: Model Evaluation and Selection."
+    parents:
+      - cs.cs402
+  cs.cs403:
+    title: Advanced Algorithms
+    description: Advanced topics in algorithm design and analysis. This course covers approximation algorithms, randomized algorithms, online algorithms, advanced dynamic programming, network flow, and computational geometry. Students learn sophisticated algorithmic techniques for hard problems.
+    parents:
+      - cs
+  cs.cs403.topic1:
+    title: NP-Completeness Review
+    description: "CS403 topic 1: NP-Completeness Review."
+    parents:
+      - cs.cs403
+  cs.cs403.topic2:
+    title: Approximation Algorithms
+    description: "CS403 topic 2: Approximation Algorithms."
+    parents:
+      - cs.cs403
+  cs.cs403.topic3:
+    title: Randomized Algorithms
+    description: "CS403 topic 3: Randomized Algorithms."
+    parents:
+      - cs.cs403
+  cs.cs403.topic4:
+    title: Online Algorithms
+    description: "CS403 topic 4: Online Algorithms."
+    parents:
+      - cs.cs403
+  cs.cs403.topic5:
+    title: Advanced Dynamic Programming
+    description: "CS403 topic 5: Advanced Dynamic Programming."
+    parents:
+      - cs.cs403
+  cs.cs403.topic6:
+    title: Network Flow Algorithms
+    description: "CS403 topic 6: Network Flow Algorithms."
+    parents:
+      - cs.cs403
+  cs.cs403.topic7:
+    title: Computational Geometry
+    description: "CS403 topic 7: Computational Geometry."
+    parents:
+      - cs.cs403
+  cs.cs404:
+    title: Capstone Project
+    description: Culminating software engineering project where students design, implement, test, and deploy a substantial software system. Students work individually or in teams to build a complete application from requirements through deployment, applying knowledge from throughout the curriculum. This project demonstrates readiness for professional software development.
+    parents:
+      - cs
+  cs.cs404.topic1:
+    title: Project Planning
+    description: "CS404 topic 1: Project Planning."
+    parents:
+      - cs.cs404
+  cs.cs404.topic2:
+    title: Architecture & Design
+    description: "CS404 topic 2: Architecture & Design."
+    parents:
+      - cs.cs404
+  cs.cs404.topic3:
+    title: Implementation Phase 1
+    description: "CS404 topic 3: Implementation Phase 1."
+    parents:
+      - cs.cs404
+  cs.cs404.topic4:
+    title: Implementation Phase 2
+    description: "CS404 topic 4: Implementation Phase 2."
+    parents:
+      - cs.cs404
+  cs.cs404.topic5:
+    title: Testing & QA
+    description: "CS404 topic 5: Testing & QA."
+    parents:
+      - cs.cs404
+  cs.cs404.topic6:
+    title: Deployment & Operations
+    description: "CS404 topic 6: Deployment & Operations."
+    parents:
+      - cs.cs404
+  cs.cs404.topic7:
+    title: Documentation & Delivery
+    description: "CS404 topic 7: Documentation & Delivery."
+    parents:
+      - cs.cs404
+  cs.cs405:
+    title: Cloud Computing
+    description: Comprehensive study of cloud computing technologies and architectures. This course covers virtualization, containerization, serverless computing, cloud storage, cloud-native design patterns, and major cloud platforms (AWS, Azure, GCP). Students learn to build and deploy scalable cloud applications.
+    parents:
+      - cs
+  cs.cs405.topic1:
+    title: Cloud Fundamentals
+    description: "CS405 topic 1: Cloud Fundamentals."
+    parents:
+      - cs.cs405
+  cs.cs405.topic2:
+    title: Virtualization
+    description: "CS405 topic 2: Virtualization."
+    parents:
+      - cs.cs405
+  cs.cs405.topic3:
+    title: Containers and Docker
+    description: "CS405 topic 3: Containers and Docker."
+    parents:
+      - cs.cs405
+  cs.cs405.topic4:
+    title: Kubernetes
+    description: "CS405 topic 4: Kubernetes."
+    parents:
+      - cs.cs405
+  cs.cs405.topic5:
+    title: Serverless Computing
+    description: "CS405 topic 5: Serverless Computing."
+    parents:
+      - cs.cs405
+  cs.cs405.topic6:
+    title: Cloud Storage and Databases
+    description: "CS405 topic 6: Cloud Storage and Databases."
+    parents:
+      - cs.cs405
+  cs.cs405.topic7:
+    title: Cloud-Native Architecture
+    description: "CS405 topic 7: Cloud-Native Architecture."
+    parents:
+      - cs.cs405
+  cs.cs406:
+    title: Artificial Intelligence
+    description: Survey of artificial intelligence techniques and applications. This course covers search algorithms, game playing, constraint satisfaction, planning, knowledge representation, reasoning under uncertainty, and introduction to reinforcement learning. Students implement AI agents for various problem domains.
+    parents:
+      - cs
+  cs.cs406.topic1:
+    title: AI Fundamentals
+    description: "CS406 topic 1: AI Fundamentals."
+    parents:
+      - cs.cs406
+  cs.cs406.topic2:
+    title: Search Algorithms
+    description: "CS406 topic 2: Search Algorithms."
+    parents:
+      - cs.cs406
+  cs.cs406.topic3:
+    title: Adversarial Search
+    description: "CS406 topic 3: Adversarial Search."
+    parents:
+      - cs.cs406
+  cs.cs406.topic4:
+    title: Constraint Satisfaction Problems
+    description: "CS406 topic 4: Constraint Satisfaction Problems."
+    parents:
+      - cs.cs406
+  cs.cs406.topic5:
+    title: Planning
+    description: "CS406 topic 5: Planning."
+    parents:
+      - cs.cs406
+  cs.cs406.topic6:
+    title: Knowledge Representation
+    description: "CS406 topic 6: Knowledge Representation."
+    parents:
+      - cs.cs406
+  cs.cs406.topic7:
+    title: Probabilistic Reasoning
+    description: "CS406 topic 7: Probabilistic Reasoning."
+    parents:
+      - cs.cs406
+  cs.cs407:
+    title: Data Science and Analytics
+    description: Applied data science combining statistics, machine learning, and data engineering. This course covers data collection and cleaning, exploratory data analysis, feature engineering, visualization, big data technologies, and end-to-end data science workflows. Students work with real-world datasets to extract insights and build data products.
+    parents:
+      - cs
+  cs.cs407.topic1:
+    title: Data Collection and APIs
+    description: "CS407 topic 1: Data Collection and APIs."
+    parents:
+      - cs.cs407
+  cs.cs407.topic2:
+    title: Data Cleaning
+    description: "CS407 topic 2: Data Cleaning."
+    parents:
+      - cs.cs407
+  cs.cs407.topic3:
+    title: Exploratory Data Analysis
+    description: "CS407 topic 3: Exploratory Data Analysis."
+    parents:
+      - cs.cs407
+  cs.cs407.topic4:
+    title: Feature Engineering
+    description: "CS407 topic 4: Feature Engineering."
+    parents:
+      - cs.cs407
+  cs.cs407.topic5:
+    title: Data Visualization
+    description: "CS407 topic 5: Data Visualization."
+    parents:
+      - cs.cs407
+  cs.cs407.topic6:
+    title: Big Data Technologies
+    description: "CS407 topic 6: Big Data Technologies."
+    parents:
+      - cs.cs407
+  cs.cs407.topic7:
+    title: Ethics in Data Science
+    description: "CS407 topic 7: Ethics in Data Science."
+    parents:
+      - cs.cs407
+  math:
+    title: Mathematics
+    description: Mathematics concepts in this pack.
+  math.math101:
+    title: Discrete Mathematics I
+    description: Introduction to discrete mathematical structures essential for computer science. Topics include propositional and predicate logic, proof techniques, set theory, relations, functions, predicate logic with quantifiers, and sequences. This course develops mathematical reasoning skills crucial for algorithm analysis and theoretical computer science.
+    parents:
+      - math
+  math.math101.topic1:
+    title: Propositional Logic
+    description: "MATH101 topic 1: Propositional Logic."
+    parents:
+      - math.math101
+  math.math101.topic2:
+    title: Proof Techniques
+    description: "MATH101 topic 2: Proof Techniques."
+    parents:
+      - math.math101
+  math.math101.topic3:
+    title: Sets and Set Operations
+    description: "MATH101 topic 3: Sets and Set Operations."
+    parents:
+      - math.math101
+  math.math101.topic4:
+    title: Relations
+    description: "MATH101 topic 4: Relations."
+    parents:
+      - math.math101
+  math.math101.topic5:
+    title: Functions
+    description: "MATH101 topic 5: Functions."
+    parents:
+      - math.math101
+  math.math101.topic6:
+    title: Predicate Logic and Quantifiers
+    description: "MATH101 topic 6: Predicate Logic and Quantifiers."
+    parents:
+      - math.math101
+  math.math101.topic7:
+    title: Sequences and Summations
+    description: "MATH101 topic 7: Sequences and Summations."
+    parents:
+      - math.math101
+  math.math102:
+    title: Discrete Mathematics II
+    description: Advanced topics in discrete mathematics with focus on combinatorics, probability, graph theory, and number theory. This course builds on Discrete Mathematics I and explores counting principles, graph algorithms, and mathematical structures used extensively in computer science.
+    parents:
+      - math
+  math.math102.topic1:
+    title: Combinatorics
+    description: "MATH102 topic 1: Combinatorics."
+    parents:
+      - math.math102
+  math.math102.topic2:
+    title: Recurrence Relations
+    description: "MATH102 topic 2: Recurrence Relations."
+    parents:
+      - math.math102
+  math.math102.topic3:
+    title: Graph Theory Basics
+    description: "MATH102 topic 3: Graph Theory Basics."
+    parents:
+      - math.math102
+  math.math102.topic4:
+    title: Graph Algorithms
+    description: "MATH102 topic 4: Graph Algorithms."
+    parents:
+      - math.math102
+  math.math102.topic5:
+    title: Number Theory
+    description: "MATH102 topic 5: Number Theory."
+    parents:
+      - math.math102
+  math.math102.topic6:
+    title: Advanced Counting Techniques
+    description: "MATH102 topic 6: Advanced Counting Techniques."
+    parents:
+      - math.math102
+  math.math102.topic7:
+    title: Probability Foundations
+    description: "MATH102 topic 7: Probability Foundations."
+    parents:
+      - math.math102
+  math.math201:
+    title: Linear Algebra
+    description: Study of vector spaces, linear transformations, and matrix theory with applications to computer science. Topics include systems of linear equations, matrix operations, determinants, eigenvalues, and eigenvectors. This course provides mathematical foundations for graphics, machine learning, and optimization.
+    parents:
+      - math
+  math.math201.topic1:
+    title: Systems of Linear Equations
+    description: "MATH201 topic 1: Systems of Linear Equations."
+    parents:
+      - math.math201
+  math.math201.topic2:
+    title: Matrix Operations
+    description: "MATH201 topic 2: Matrix Operations."
+    parents:
+      - math.math201
+  math.math201.topic3:
+    title: Vector Spaces
+    description: "MATH201 topic 3: Vector Spaces."
+    parents:
+      - math.math201
+  math.math201.topic4:
+    title: Linear Independence and Basis
+    description: "MATH201 topic 4: Linear Independence and Basis."
+    parents:
+      - math.math201
+  math.math201.topic5:
+    title: Determinants
+    description: "MATH201 topic 5: Determinants."
+    parents:
+      - math.math201
+  math.math201.topic6:
+    title: Eigenvalues and Eigenvectors
+    description: "MATH201 topic 6: Eigenvalues and Eigenvectors."
+    parents:
+      - math.math201
+  math.math201.topic7:
+    title: Linear Transformations
+    description: "MATH201 topic 7: Linear Transformations."
+    parents:
+      - math.math201
+  math.math202:
+    title: Probability and Statistics
+    description: Introduction to probability theory and statistical inference with applications to computer science. This course covers probability distributions, random variables, hypothesis testing, regression analysis, and Bayesian inference. Students learn statistical methods essential for data analysis and machine learning.
+    parents:
+      - math
+  math.math202.topic1:
+    title: Probability Fundamentals
+    description: "MATH202 topic 1: Probability Fundamentals."
+    parents:
+      - math.math202
+  math.math202.topic2:
+    title: Random Variables
+    description: "MATH202 topic 2: Random Variables."
+    parents:
+      - math.math202
+  math.math202.topic3:
+    title: Probability Distributions
+    description: "MATH202 topic 3: Probability Distributions."
+    parents:
+      - math.math202
+  math.math202.topic4:
+    title: Statistical Inference
+    description: "MATH202 topic 4: Statistical Inference."
+    parents:
+      - math.math202
+  math.math202.topic5:
+    title: Hypothesis Testing
+    description: "MATH202 topic 5: Hypothesis Testing."
+    parents:
+      - math.math202
+  math.math202.topic6:
+    title: Regression Analysis
+    description: "MATH202 topic 6: Regression Analysis."
+    parents:
+      - math.math202
+  math.math202.topic7:
+    title: Bayesian Inference
+    description: "MATH202 topic 7: Bayesian Inference."
+    parents:
+      - math.math202
+  math.math203:
+    title: Calculus I
+    description: Introduction to single-variable calculus covering limits, continuity, differentiation, and applications of derivatives. This course develops rigorous understanding of differential calculus, including optimization, related rates, and curve sketching. Students learn to apply calculus techniques to solve problems in physics, engineering, and other sciences.
+    parents:
+      - math
+  math.math203.topic1:
+    title: Limits and Continuity
+    description: "MATH203 topic 1: Limits and Continuity."
+    parents:
+      - math.math203
+  math.math203.topic2:
+    title: Definition of the Derivative
+    description: "MATH203 topic 2: Definition of the Derivative."
+    parents:
+      - math.math203
+  math.math203.topic3:
+    title: Differentiation Rules
+    description: "MATH203 topic 3: Differentiation Rules."
+    parents:
+      - math.math203
+  math.math203.topic4:
+    title: Applications of Derivatives
+    description: "MATH203 topic 4: Applications of Derivatives."
+    parents:
+      - math.math203
+  math.math203.topic5:
+    title: Optimization Problems
+    description: "MATH203 topic 5: Optimization Problems."
+    parents:
+      - math.math203
+  math.math203.topic6:
+    title: Related Rates
+    description: "MATH203 topic 6: Related Rates."
+    parents:
+      - math.math203
+  math.math203.topic7:
+    title: Curve Sketching
+    description: "MATH203 topic 7: Curve Sketching."
+    parents:
+      - math.math203
+  math.math204:
+    title: Calculus II
+    description: Continuation of single-variable calculus focusing on integration techniques, applications of integrals, sequences, and infinite series. This course develops rigorous understanding of integral calculus and introduces Taylor series and convergence tests. Students learn to apply integration to problems in area, volume, arc length, and physics.
+    parents:
+      - math
+  math.math204.topic1:
+    title: Antiderivatives and Indefinite Integrals
+    description: "MATH204 topic 1: Antiderivatives and Indefinite Integrals."
+    parents:
+      - math.math204
+  math.math204.topic2:
+    title: Definite Integrals and Fundamental Theorem
+    description: "MATH204 topic 2: Definite Integrals and Fundamental Theorem."
+    parents:
+      - math.math204
+  math.math204.topic3:
+    title: Integration Techniques
+    description: "MATH204 topic 3: Integration Techniques."
+    parents:
+      - math.math204
+  math.math204.topic4:
+    title: Applications of Integration
+    description: "MATH204 topic 4: Applications of Integration."
+    parents:
+      - math.math204
+  math.math204.topic5:
+    title: Improper Integrals
+    description: "MATH204 topic 5: Improper Integrals."
+    parents:
+      - math.math204
+  math.math204.topic6:
+    title: Sequences and Series
+    description: "MATH204 topic 6: Sequences and Series."
+    parents:
+      - math.math204
+  math.math204.topic7:
+    title: Taylor and Maclaurin Series
+    description: "MATH204 topic 7: Taylor and Maclaurin Series."
+    parents:
+      - math.math204
+  math.math301:
+    title: Multivariable Calculus
+    description: Extension of calculus to functions of several variables. This course covers partial derivatives, multiple integrals, vector calculus, and the fundamental theorems of vector analysis. Students learn to analyze surfaces, optimize multivariable functions, and apply vector calculus to physics and engineering problems.
+    parents:
+      - math
+  math.math301.topic1:
+    title: Vectors and Vector-Valued Functions
+    description: "MATH301 topic 1: Vectors and Vector-Valued Functions."
+    parents:
+      - math.math301
+  math.math301.topic2:
+    title: Partial Derivatives
+    description: "MATH301 topic 2: Partial Derivatives."
+    parents:
+      - math.math301
+  math.math301.topic3:
+    title: Gradient, Directional Derivatives, and Tangent Planes
+    description: "MATH301 topic 3: Gradient, Directional Derivatives, and Tangent Planes."
+    parents:
+      - math.math301
+  math.math301.topic4:
+    title: Optimization and Lagrange Multipliers
+    description: "MATH301 topic 4: Optimization and Lagrange Multipliers."
+    parents:
+      - math.math301
+  math.math301.topic5:
+    title: Multiple Integrals
+    description: "MATH301 topic 5: Multiple Integrals."
+    parents:
+      - math.math301
+  math.math301.topic6:
+    title: Line Integrals and Surface Integrals
+    description: "MATH301 topic 6: Line Integrals and Surface Integrals."
+    parents:
+      - math.math301
+  math.math301.topic7:
+    title: Vector Calculus Theorems
+    description: "MATH301 topic 7: Vector Calculus Theorems."
+    parents:
+      - math.math301
+  math.math302:
+    title: Ordinary Differential Equations
+    description: Study of ordinary differential equations and their applications. This course covers first-order equations, linear systems, series solutions, Laplace transforms, and numerical methods. Students learn to model dynamic systems and solve differential equations analytically and numerically.
+    parents:
+      - math
+  math.math302.topic1:
+    title: First-Order Differential Equations
+    description: "MATH302 topic 1: First-Order Differential Equations."
+    parents:
+      - math.math302
+  math.math302.topic2:
+    title: Second-Order Linear Equations
+    description: "MATH302 topic 2: Second-Order Linear Equations."
+    parents:
+      - math.math302
+  math.math302.topic3:
+    title: Higher-Order Linear Equations
+    description: "MATH302 topic 3: Higher-Order Linear Equations."
+    parents:
+      - math.math302
+  math.math302.topic4:
+    title: Systems of Differential Equations
+    description: "MATH302 topic 4: Systems of Differential Equations."
+    parents:
+      - math.math302
+  math.math302.topic5:
+    title: Laplace Transforms
+    description: "MATH302 topic 5: Laplace Transforms."
+    parents:
+      - math.math302
+  math.math302.topic6:
+    title: Series Solutions
+    description: "MATH302 topic 6: Series Solutions."
+    parents:
+      - math.math302
+  math.math302.topic7:
+    title: Applications and Modeling
+    description: "MATH302 topic 7: Applications and Modeling."
+    parents:
+      - math.math302
+  math.math303:
+    title: Real Analysis
+    description: Rigorous treatment of the foundations of real analysis. This course covers the real number system, sequences, limits, continuity, differentiation, and integration from a theoretical perspective. Students develop skills in constructing mathematical proofs and gain deep understanding of the theoretical underpinnings of calculus.
+    parents:
+      - math
+  math.math303.topic1:
+    title: The Real Number System
+    description: "MATH303 topic 1: The Real Number System."
+    parents:
+      - math.math303
+  math.math303.topic2:
+    title: Sequences and Limits
+    description: "MATH303 topic 2: Sequences and Limits."
+    parents:
+      - math.math303
+  math.math303.topic3:
+    title: Series
+    description: "MATH303 topic 3: Series."
+    parents:
+      - math.math303
+  math.math303.topic4:
+    title: Continuity
+    description: "MATH303 topic 4: Continuity."
+    parents:
+      - math.math303
+  math.math303.topic5:
+    title: Differentiation
+    description: "MATH303 topic 5: Differentiation."
+    parents:
+      - math.math303
+  math.math303.topic6:
+    title: Riemann Integration
+    description: "MATH303 topic 6: Riemann Integration."
+    parents:
+      - math.math303
+  math.math303.topic7:
+    title: Sequences and Series of Functions
+    description: "MATH303 topic 7: Sequences and Series of Functions."
+    parents:
+      - math.math303
+  math.math304:
+    title: Abstract Algebra
+    description: Introduction to abstract algebraic structures including groups, rings, and fields. This course develops abstract thinking and proof skills while exploring the fundamental algebraic structures underlying modern mathematics and computer science applications like cryptography and coding theory.
+    parents:
+      - math
+  math.math304.topic1:
+    title: Groups and Subgroups
+    description: "MATH304 topic 1: Groups and Subgroups."
+    parents:
+      - math.math304
+  math.math304.topic2:
+    title: Cyclic Groups and Generators
+    description: "MATH304 topic 2: Cyclic Groups and Generators."
+    parents:
+      - math.math304
+  math.math304.topic3:
+    title: Permutation Groups
+    description: "MATH304 topic 3: Permutation Groups."
+    parents:
+      - math.math304
+  math.math304.topic4:
+    title: Cosets and Lagrange's Theorem
+    description: "MATH304 topic 4: Cosets and Lagrange's Theorem."
+    parents:
+      - math.math304
+  math.math304.topic5:
+    title: Group Homomorphisms and Isomorphisms
+    description: "MATH304 topic 5: Group Homomorphisms and Isomorphisms."
+    parents:
+      - math.math304
+  math.math304.topic6:
+    title: Rings and Fields
+    description: "MATH304 topic 6: Rings and Fields."
+    parents:
+      - math.math304
+  math.math304.topic7:
+    title: Applications to Cryptography
+    description: "MATH304 topic 7: Applications to Cryptography."
+    parents:
+      - math.math304
+  math.math401:
+    title: Complex Analysis
+    description: Study of functions of complex variables and their applications. This course covers complex differentiation, integration, power series, residue theory, and conformal mappings. Complex analysis provides powerful tools for evaluating real integrals, solving differential equations, and applications in physics and engineering.
+    parents:
+      - math
+  math.math401.topic1:
+    title: Complex Numbers and the Complex Plane
+    description: "MATH401 topic 1: Complex Numbers and the Complex Plane."
+    parents:
+      - math.math401
+  math.math401.topic2:
+    title: Analytic Functions
+    description: "MATH401 topic 2: Analytic Functions."
+    parents:
+      - math.math401
+  math.math401.topic3:
+    title: Complex Integration
+    description: "MATH401 topic 3: Complex Integration."
+    parents:
+      - math.math401
+  math.math401.topic4:
+    title: Cauchy's Theorem and Applications
+    description: "MATH401 topic 4: Cauchy's Theorem and Applications."
+    parents:
+      - math.math401
+  math.math401.topic5:
+    title: Power Series and Taylor Series
+    description: "MATH401 topic 5: Power Series and Taylor Series."
+    parents:
+      - math.math401
+  math.math401.topic6:
+    title: Laurent Series and Residue Theory
+    description: "MATH401 topic 6: Laurent Series and Residue Theory."
+    parents:
+      - math.math401
+  math.math401.topic7:
+    title: Conformal Mappings
+    description: "MATH401 topic 7: Conformal Mappings."
+    parents:
+      - math.math401
+  math.math402:
+    title: Numerical Methods
+    description: Computational methods for solving mathematical problems that cannot be solved analytically. This course covers numerical solutions of equations, interpolation, numerical integration and differentiation, and numerical solutions of differential equations. Students implement algorithms and analyze error bounds and convergence.
+    parents:
+      - math
+  math.math402.topic1:
+    title: Error Analysis
+    description: "MATH402 topic 1: Error Analysis."
+    parents:
+      - math.math402
+  math.math402.topic2:
+    title: Root-Finding Methods
+    description: "MATH402 topic 2: Root-Finding Methods."
+    parents:
+      - math.math402
+  math.math402.topic3:
+    title: Interpolation and Approximation
+    description: "MATH402 topic 3: Interpolation and Approximation."
+    parents:
+      - math.math402
+  math.math402.topic4:
+    title: Numerical Differentiation and Integration
+    description: "MATH402 topic 4: Numerical Differentiation and Integration."
+    parents:
+      - math.math402
+  math.math402.topic5:
+    title: Direct Methods for Linear Systems
+    description: "MATH402 topic 5: Direct Methods for Linear Systems."
+    parents:
+      - math.math402
+  math.math402.topic6:
+    title: Iterative Methods for Linear Systems
+    description: "MATH402 topic 6: Iterative Methods for Linear Systems."
+    parents:
+      - math.math402
+  math.math402.topic7:
+    title: Numerical Solutions of ODEs
+    description: "MATH402 topic 7: Numerical Solutions of ODEs."
+    parents:
+      - math.math402
+  math.math403:
+    title: Introduction to Topology
+    description: Introduction to point-set topology and its applications. This course covers topological spaces, continuity, connectedness, compactness, and metric spaces. Topology provides a foundation for advanced mathematics and has applications in data analysis, robotics, and theoretical computer science.
+    parents:
+      - math
+  math.math403.topic1:
+    title: Topological Spaces
+    description: "MATH403 topic 1: Topological Spaces."
+    parents:
+      - math.math403
+  math.math403.topic2:
+    title: Bases and Subbases
+    description: "MATH403 topic 2: Bases and Subbases."
+    parents:
+      - math.math403
+  math.math403.topic3:
+    title: Continuity and Homeomorphisms
+    description: "MATH403 topic 3: Continuity and Homeomorphisms."
+    parents:
+      - math.math403
+  math.math403.topic4:
+    title: Connectedness
+    description: "MATH403 topic 4: Connectedness."
+    parents:
+      - math.math403
+  math.math403.topic5:
+    title: Compactness
+    description: "MATH403 topic 5: Compactness."
+    parents:
+      - math.math403
+  math.math403.topic6:
+    title: Metric Spaces
+    description: "MATH403 topic 6: Metric Spaces."
+    parents:
+      - math.math403
+  math.math403.topic7:
+    title: Applications and Advanced Topics
+    description: "MATH403 topic 7: Applications and Advanced Topics."
+    parents:
+      - math.math403
+  math.math404:
+    title: Optimization Theory
+    description: Mathematical foundations of optimization with applications to machine learning, operations research, and engineering. This course covers linear programming, convex optimization, duality theory, and nonlinear optimization methods. Students learn to formulate and solve optimization problems arising in various fields.
+    parents:
+      - math
+  math.math404.topic1:
+    title: Problem Formulation
+    description: "MATH404 topic 1: Problem Formulation."
+    parents:
+      - math.math404
+  math.math404.topic2:
+    title: Linear Programming
+    description: "MATH404 topic 2: Linear Programming."
+    parents:
+      - math.math404
+  math.math404.topic3:
+    title: Duality Theory
+    description: "MATH404 topic 3: Duality Theory."
+    parents:
+      - math.math404
+  math.math404.topic4:
+    title: Convex Sets and Functions
+    description: "MATH404 topic 4: Convex Sets and Functions."
+    parents:
+      - math.math404
+  math.math404.topic5:
+    title: Convex Optimization
+    description: "MATH404 topic 5: Convex Optimization."
+    parents:
+      - math.math404
+  math.math404.topic6:
+    title: Gradient Methods
+    description: "MATH404 topic 6: Gradient Methods."
+    parents:
+      - math.math404
+  math.math404.topic7:
+    title: Constrained Optimization
+    description: "MATH404 topic 7: Constrained Optimization."
+    parents:
+      - math.math404

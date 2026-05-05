@@ -1,0 +1,41 @@
+id: math404-topic-5
+number: 5
+title: Convex Optimization
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math404
+  - math.math404.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-convex-programs.md
+  - content/topic-5/02-global-optimality.md
+  - content/topic-5/03-sdp.md
+  - content/topic-5/04-socp.md
+  - content/topic-5/05-geometric-programming.md
+  - content/topic-5/06-quasiconvex.md
+  - content/topic-5/07-robust-optimization.md
+activities:
+  quizzes:
+    - math404-quiz-5a
+    - math404-quiz-5b
+    - math404-quiz-5c
+  exercises:
+    - math404-t5-ex01
+    - math404-t5-ex02
+    - math404-t5-ex03
+    - math404-t5-ex04
+    - math404-t5-ex05
+    - math404-t5-ex06
+    - math404-t5-ex07
+    - math404-t5-ex08
+    - math404-t5-ex09
+    - math404-t5-ex10
+    - math404-t5-ex11
+    - math404-t5-ex12
+    - math404-t5-ex13
+    - math404-t5-ex14
+    - math404-t5-ex15
+    - math404-t5-ex16
+  decks: []

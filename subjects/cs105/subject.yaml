@@ -1,0 +1,39 @@
+id: cs105
+code: CS105
+title: Introduction to C Programming
+category: cs
+level: introductory
+year: 1
+semester: 2
+estimatedHours: 110
+version: 1
+description: Learn systems programming through the C language, focusing on memory management, pointers, and low-level operations. This course covers C syntax, pointer arithmetic, dynamic memory allocation, structures, and file I/O. Students gain understanding of how programs interact with system resources.
+prerequisites:
+  subjects:
+    - cs101
+  concepts: []
+learningObjectives:
+  - Write programs in C using proper syntax and style conventions
+  - Understand and manipulate pointers and addresses
+  - Perform dynamic memory allocation and deallocation correctly
+  - Use structures to organize complex data
+  - Implement pointer arithmetic and array-pointer duality
+  - Perform file I/O operations in C
+  - Debug memory-related errors using tools like valgrind
+conceptTags:
+  - cs.cs105
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - cs105-exam-midterm
+  - cs105-exam-final
+projectIds:
+  - cs105-project-1
+  - cs105-project-2
+  - cs105-project-3

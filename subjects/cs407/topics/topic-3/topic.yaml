@@ -1,0 +1,41 @@
+id: cs407-topic-3
+number: 3
+title: Exploratory Data Analysis
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs407
+  - cs.cs407.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-descriptive-statistics.md
+  - content/topic-3/02-distributions.md
+  - content/topic-3/03-correlation.md
+  - content/topic-3/04-hypothesis-testing.md
+  - content/topic-3/05-statistical-inference.md
+  - content/topic-3/06-eda-process.md
+  - content/topic-3/07-eda-tools.md
+activities:
+  quizzes:
+    - cs407-quiz-3-1
+    - cs407-quiz-3-2
+    - cs407-quiz-3-3
+  exercises:
+    - cs407-ex-3-1
+    - cs407-ex-3-2
+    - cs407-ex-3-3
+    - cs407-ex-3-4
+    - cs407-ex-3-5
+    - cs407-ex-3-6
+    - cs407-ex-3-7
+    - cs407-ex-3-8
+    - cs407-ex-3-9
+    - cs407-ex-3-10
+    - cs407-ex-3-11
+    - cs407-ex-3-12
+    - cs407-ex-3-13
+    - cs407-ex-3-14
+    - cs407-ex-3-15
+    - cs407-ex-3-16
+  decks: []

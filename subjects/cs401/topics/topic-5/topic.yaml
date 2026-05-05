@@ -1,0 +1,41 @@
+id: cs401-topic-5
+number: 5
+title: Fault Tolerance
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs401
+  - cs.cs401.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-failure-models.md
+  - content/topic-5/02-failure-detection.md
+  - content/topic-5/03-recovery-techniques.md
+  - content/topic-5/04-checkpointing.md
+  - content/topic-5/05-logging.md
+  - content/topic-5/06-replication-fault-tolerance.md
+  - content/topic-5/07-chaos-engineering.md
+activities:
+  quizzes:
+    - cs401-quiz-5-1
+    - cs401-quiz-5-2
+    - cs401-quiz-5-3
+  exercises:
+    - cs401-t5-ex01
+    - cs401-t5-ex02
+    - cs401-t5-ex03
+    - cs401-t5-ex04
+    - cs401-t5-ex05
+    - cs401-t5-ex06
+    - cs401-t5-ex07
+    - cs401-t5-ex08
+    - cs401-t5-ex09
+    - cs401-t5-ex10
+    - cs401-t5-ex11
+    - cs401-t5-ex12
+    - cs401-t5-ex13
+    - cs401-t5-ex14
+    - cs401-t5-ex15
+    - cs401-t5-ex16
+  decks: []

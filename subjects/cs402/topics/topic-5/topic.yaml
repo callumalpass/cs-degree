@@ -1,0 +1,41 @@
+id: cs402-topic-5
+number: 5
+title: Deep Learning Architectures
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs402
+  - cs.cs402.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-deep-learning-intro.md
+  - content/topic-5/02-cnns.md
+  - content/topic-5/03-rnns.md
+  - content/topic-5/04-lstm-gru.md
+  - content/topic-5/05-transformers.md
+  - content/topic-5/06-transfer-learning.md
+  - content/topic-5/07-generative-models.md
+activities:
+  quizzes:
+    - cs402-quiz-5-1
+    - cs402-quiz-5-2
+    - cs402-quiz-5-3
+  exercises:
+    - cs402-t5-ex01
+    - cs402-ex-5-2
+    - cs402-ex-5-3
+    - cs402-ex-5-4
+    - cs402-ex-5-5
+    - cs402-ex-5-6
+    - cs402-ex-5-7
+    - cs402-ex-5-8
+    - cs402-ex-5-9
+    - cs402-ex-5-10
+    - cs402-ex-5-11
+    - cs402-ex-5-12
+    - cs402-ex-5-13
+    - cs402-ex-5-14
+    - cs402-ex-5-15
+    - cs402-ex-5-16
+  decks: []

@@ -1,0 +1,41 @@
+id: cs202-topic-2
+number: 2
+title: Assembly Language Programming
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs202
+  - cs.cs202.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-introduction.md
+  - content/topic-2/02-instructions.md
+  - content/topic-2/03-control-flow.md
+  - content/topic-2/04-memory-addressing.md
+  - content/topic-2/05-procedures.md
+  - content/topic-2/06-system-calls.md
+  - content/topic-2/07-debugging.md
+activities:
+  quizzes:
+    - cs202-topic2-quiz1
+    - cs202-topic2-quiz2
+    - cs202-topic2-quiz3
+  exercises:
+    - cs202-t2-ex1
+    - cs202-t2-ex2
+    - cs202-t2-ex3
+    - cs202-t2-ex4
+    - cs202-t2-ex5
+    - cs202-t2-ex6
+    - cs202-t2-ex7
+    - cs202-t2-ex8
+    - cs202-t2-ex9
+    - cs202-t2-ex10
+    - cs202-t2-ex11
+    - cs202-t2-ex12
+    - cs202-t2-ex13
+    - cs202-t2-ex14
+    - cs202-t2-ex15
+    - cs202-t2-ex16
+  decks: []

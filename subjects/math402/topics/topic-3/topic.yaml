@@ -1,0 +1,41 @@
+id: math402-topic-3
+number: 3
+title: Interpolation and Approximation
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math402
+  - math.math402.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-lagrange.md
+  - content/topic-3/02-newton-interpolation.md
+  - content/topic-3/03-hermite.md
+  - content/topic-3/04-splines.md
+  - content/topic-3/05-chebyshev.md
+  - content/topic-3/06-least-squares.md
+  - content/topic-3/07-trigonometric.md
+activities:
+  quizzes:
+    - math402-quiz-3a
+    - math402-quiz-3b
+    - math402-quiz-3c
+  exercises:
+    - math402-t3-ex01
+    - math402-t3-ex02
+    - math402-t3-ex03
+    - math402-t3-ex04
+    - math402-t3-ex05
+    - math402-t3-ex06
+    - math402-t3-ex07
+    - math402-t3-ex08
+    - math402-t3-ex09
+    - math402-t3-ex10
+    - math402-t3-ex11
+    - math402-t3-ex12
+    - math402-t3-ex13
+    - math402-t3-ex14
+    - math402-t3-ex15
+    - math402-t3-ex16
+  decks: []

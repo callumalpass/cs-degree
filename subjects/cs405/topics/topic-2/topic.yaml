@@ -1,0 +1,41 @@
+id: cs405-topic-2
+number: 2
+title: Virtualization
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs405
+  - cs.cs405.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-virtualization-intro.md
+  - content/topic-2/02-hypervisors.md
+  - content/topic-2/03-virtual-machines.md
+  - content/topic-2/04-vm-networking.md
+  - content/topic-2/05-vm-storage.md
+  - content/topic-2/06-performance.md
+  - content/topic-2/07-vm-management.md
+activities:
+  quizzes:
+    - cs405-quiz-2
+    - cs405-quiz-2b
+    - cs405-quiz-2c
+  exercises:
+    - cs405-ex-2-1
+    - cs405-ex-2-2
+    - cs405-t2-ex03
+    - cs405-t2-ex04
+    - cs405-t2-ex05
+    - cs405-t2-ex06
+    - cs405-t2-ex07
+    - cs405-t2-ex08
+    - cs405-t2-ex09
+    - cs405-t2-ex10
+    - cs405-t2-ex11
+    - cs405-t2-ex12
+    - cs405-t2-ex13
+    - cs405-t2-ex14
+    - cs405-t2-ex15
+    - cs405-t2-ex16
+  decks: []

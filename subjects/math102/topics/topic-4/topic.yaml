@@ -1,0 +1,41 @@
+id: math102-topic-4
+number: 4
+title: Graph Algorithms
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math102
+  - math.math102.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-bfs-dfs.md
+  - content/topic-4/02-shortest-paths.md
+  - content/topic-4/03-topological-sort.md
+  - content/topic-4/04-connected-components.md
+  - content/topic-4/05-minimum-spanning-trees.md
+  - content/topic-4/06-network-flow.md
+  - content/topic-4/07-graph-algorithms-advanced.md
+activities:
+  quizzes:
+    - math102-q4
+    - math102-q4b
+    - math102-q4c
+  exercises:
+    - math102-e4
+    - math102-t4-ex02
+    - math102-t4-ex03
+    - math102-t4-ex04
+    - math102-t4-ex05
+    - math102-t4-ex06
+    - math102-t4-ex07
+    - math102-t4-ex08
+    - math102-t4-ex09
+    - math102-t4-ex10
+    - math102-t4-ex11
+    - math102-t4-ex12
+    - math102-t4-ex13
+    - math102-t4-ex14
+    - math102-t4-ex15
+    - math102-t4-ex16
+  decks: []

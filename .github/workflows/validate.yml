@@ -1,0 +1,17 @@
+name: validate
+
+on:
+  workflow_dispatch:
+
+jobs:
+  content-pack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install stu.p CLI
+        run: npm install -g github:callumalpass/study-program
+      - name: Validate pack
+        run: stup content validate --content-pack .

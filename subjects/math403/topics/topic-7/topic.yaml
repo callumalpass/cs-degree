@@ -1,0 +1,41 @@
+id: math403-topic-7
+number: 7
+title: Applications and Advanced Topics
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math403
+  - math.math403.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-topology-applications.md
+  - content/topic-7/02-fixed-points.md
+  - content/topic-7/03-differential-topology.md
+  - content/topic-7/04-knot-theory.md
+  - content/topic-7/05-algebraic-topology-intro.md
+  - content/topic-7/06-fundamental-group.md
+  - content/topic-7/07-covering-spaces.md
+activities:
+  quizzes:
+    - math403-quiz-7-1
+    - math403-quiz-7-2
+    - math403-quiz-7-3
+  exercises:
+    - math403-t7-ex01
+    - math403-t7-ex02
+    - math403-t7-ex03
+    - math403-t7-ex04
+    - math403-t7-ex05
+    - math403-t7-ex06
+    - math403-t7-ex07
+    - math403-t7-ex08
+    - math403-t7-ex09
+    - math403-t7-ex10
+    - math403-t7-ex11
+    - math403-t7-ex12
+    - math403-t7-ex13
+    - math403-t7-ex14
+    - math403-t7-ex15
+    - math403-t7-ex16
+  decks: []

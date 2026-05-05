@@ -1,0 +1,45 @@
+id: math203-topic-3
+number: 3
+title: Differentiation Rules
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math203
+  - math.math203.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-basic-rules.md
+  - content/topic-3/02-product-quotient-rules.md
+  - content/topic-3/03-chain-rule.md
+  - content/topic-3/04-trig-derivatives.md
+  - content/topic-3/05-exponential-log-derivatives.md
+  - content/topic-3/06-implicit-differentiation.md
+  - content/topic-3/07-logarithmic-differentiation.md
+activities:
+  quizzes:
+    - math203-quiz-3a
+    - math203-quiz-3b
+    - math203-quiz-3c
+  exercises:
+    - math203-t3-drill-1
+    - math203-t3-drill-2
+    - math203-t3-drill-3
+    - math203-t3-drill-4
+    - math203-t3-ex01
+    - math203-t3-ex02
+    - math203-t3-ex03
+    - math203-t3-ex04
+    - math203-t3-ex05
+    - math203-t3-ex06
+    - math203-t3-ex07
+    - math203-t3-ex08
+    - math203-t3-ex09
+    - math203-t3-ex10
+    - math203-t3-ex11
+    - math203-t3-ex12
+    - math203-t3-ex13
+    - math203-t3-ex14
+    - math203-t3-ex15
+    - math203-t3-ex16
+  decks: []

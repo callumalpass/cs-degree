@@ -1,0 +1,41 @@
+id: math303-topic-5
+number: 5
+title: Differentiation
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math303
+  - math.math303.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-derivative-definition.md
+  - content/topic-5/02-differentiation-rules.md
+  - content/topic-5/03-mean-value-theorem.md
+  - content/topic-5/04-lhopitals-rule.md
+  - content/topic-5/05-taylor-theorem.md
+  - content/topic-5/06-higher-derivatives.md
+  - content/topic-5/07-convexity.md
+activities:
+  quizzes:
+    - math303-quiz-5-1
+    - math303-quiz-5-2
+    - math303-quiz-5-3
+  exercises:
+    - math303-t5-ex01
+    - math303-t5-ex02
+    - math303-t5-ex03
+    - math303-t5-ex04
+    - math303-t5-ex05
+    - math303-t5-ex06
+    - math303-t5-ex07
+    - math303-t5-ex08
+    - math303-t5-ex09
+    - math303-t5-ex10
+    - math303-t5-ex11
+    - math303-t5-ex12
+    - math303-t5-ex13
+    - math303-t5-ex14
+    - math303-t5-ex15
+    - math303-t5-ex16
+  decks: []

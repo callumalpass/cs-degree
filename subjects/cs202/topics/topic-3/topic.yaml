@@ -1,0 +1,41 @@
+id: cs202-topic-3
+number: 3
+title: CPU Datapath and Control
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs202
+  - cs.cs202.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-overview.md
+  - content/topic-3/02-single-cycle.md
+  - content/topic-3/03-control-unit.md
+  - content/topic-3/04-multi-cycle.md
+  - content/topic-3/05-alu-design.md
+  - content/topic-3/06-register-file.md
+  - content/topic-3/07-performance.md
+activities:
+  quizzes:
+    - cs202-topic3-quiz1
+    - cs202-topic3-quiz2
+    - cs202-topic3-quiz3
+  exercises:
+    - cs202-t3-ex1
+    - cs202-t3-ex2
+    - cs202-t3-ex3
+    - cs202-t3-ex4
+    - cs202-t3-ex5
+    - cs202-t3-ex6
+    - cs202-t3-ex7
+    - cs202-t3-ex8
+    - cs202-t3-ex9
+    - cs202-t3-ex10
+    - cs202-t3-ex11
+    - cs202-t3-ex12
+    - cs202-t3-ex13
+    - cs202-t3-ex14
+    - cs202-t3-ex15
+    - cs202-t3-ex16
+  decks: []

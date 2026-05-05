@@ -1,0 +1,41 @@
+id: math303-topic-3
+number: 3
+title: Series
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math303
+  - math.math303.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-series-definition.md
+  - content/topic-3/02-convergence-tests.md
+  - content/topic-3/03-absolute-convergence.md
+  - content/topic-3/04-conditional-convergence.md
+  - content/topic-3/05-rearrangements.md
+  - content/topic-3/06-double-series.md
+  - content/topic-3/07-power-series.md
+activities:
+  quizzes:
+    - math303-quiz-3-1
+    - math303-quiz-3-2
+    - math303-quiz-3-3
+  exercises:
+    - math303-t3-ex01
+    - math303-t3-ex02
+    - math303-t3-ex03
+    - math303-t3-ex04
+    - math303-t3-ex05
+    - math303-t3-ex06
+    - math303-t3-ex07
+    - math303-t3-ex08
+    - math303-t3-ex09
+    - math303-t3-ex10
+    - math303-t3-ex11
+    - math303-t3-ex12
+    - math303-t3-ex13
+    - math303-t3-ex14
+    - math303-t3-ex15
+    - math303-t3-ex16
+  decks: []

@@ -1,0 +1,41 @@
+id: math404-topic-7
+number: 7
+title: Constrained Optimization
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math404
+  - math.math404.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-lagrangian.md
+  - content/topic-7/02-kkt-conditions.md
+  - content/topic-7/03-kkt-examples.md
+  - content/topic-7/04-augmented-lagrangian.md
+  - content/topic-7/05-penalty-methods.md
+  - content/topic-7/06-interior-point-nonlinear.md
+  - content/topic-7/07-sqp.md
+activities:
+  quizzes:
+    - math404-quiz-7a
+    - math404-quiz-7b
+    - math404-quiz-7c
+  exercises:
+    - math404-t7-ex01
+    - math404-t7-ex02
+    - math404-t7-ex03
+    - math404-t7-ex04
+    - math404-t7-ex05
+    - math404-t7-ex06
+    - math404-t7-ex07
+    - math404-t7-ex08
+    - math404-t7-ex09
+    - math404-t7-ex10
+    - math404-t7-ex11
+    - math404-t7-ex12
+    - math404-t7-ex13
+    - math404-t7-ex14
+    - math404-t7-ex15
+    - math404-t7-ex16
+  decks: []

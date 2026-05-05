@@ -1,0 +1,221 @@
+[
+  {
+    "id": "cs407-quiz-3-1",
+    "subjectId": "cs407",
+    "topicId": "cs407-t3",
+    "title": "Descriptive Statistics",
+    "questions": [
+      {
+        "id": "q1",
+        "type": "multiple_choice",
+        "prompt": "Which measure of central tendency is most resistant to outliers?",
+        "options": [
+          "Mean",
+          "Range",
+          "Mode",
+          "Median"
+        ],
+        "correctAnswer": 3,
+        "explanation": "The median is not affected by extreme values, making it robust to outliers."
+      },
+      {
+        "id": "q2",
+        "type": "multiple_choice",
+        "prompt": "What does a correlation coefficient of 0 indicate?",
+        "options": [
+          "Perfect positive correlation",
+          "Perfect negative correlation",
+          "No linear relationship",
+          "Strong relationship"
+        ],
+        "correctAnswer": 2,
+        "explanation": "A correlation of 0 indicates no linear relationship between variables."
+      },
+      {
+        "id": "q3",
+        "type": "multiple_choice",
+        "prompt": "In hypothesis testing, what is the null hypothesis typically designed to show?",
+        "options": [
+          "The alternative is true",
+          "A significant difference exists",
+          "The sample is biased",
+          "No difference or effect exists"
+        ],
+        "correctAnswer": 3,
+        "explanation": "The null hypothesis (H0) typically states there is no effect or difference."
+      },
+      {
+        "id": "q4",
+        "type": "multiple_choice",
+        "prompt": "What is the purpose of a confidence interval?",
+        "options": [
+          "To estimate population parameters",
+          "To transform data",
+          "To test hypotheses",
+          "To remove outliers"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Confidence intervals provide a range of plausible values for population parameters."
+      },
+      {
+        "id": "q5",
+        "type": "multiple_choice",
+        "prompt": "Which plot is best for visualizing the distribution of a continuous variable?",
+        "options": [
+          "Line plot",
+          "Histogram",
+          "Pie chart",
+          "Bar chart"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Histograms show the frequency distribution of continuous data."
+      }
+    ]
+  },
+  {
+    "id": "cs407-quiz-3-2",
+    "subjectId": "cs407",
+    "topicId": "cs407-t3",
+    "title": "Correlation and Relationships",
+    "questions": [
+      {
+        "id": "q1",
+        "type": "multiple_choice",
+        "prompt": "What is the range of Pearson correlation coefficient?",
+        "options": [
+          "-1 to 1",
+          "0 to 1",
+          "0 to 100",
+          "-100 to 100"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Pearson correlation ranges from -1 (perfect negative) to +1 (perfect positive)."
+      },
+      {
+        "id": "q2",
+        "type": "multiple_choice",
+        "prompt": "Which correlation method is used for ordinal data?",
+        "options": [
+          "Chi-square",
+          "Pearson",
+          "Spearman",
+          "ANOVA"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Spearman rank correlation is appropriate for ordinal or non-linear monotonic relationships."
+      },
+      {
+        "id": "q3",
+        "type": "multiple_choice",
+        "prompt": "What does a covariance matrix show?",
+        "options": [
+          "Missing data patterns",
+          "Mean values of variables",
+          "Frequency distributions",
+          "Variance and covariance between variables"
+        ],
+        "correctAnswer": 3,
+        "explanation": "A covariance matrix shows variances on the diagonal and covariances between pairs of variables."
+      },
+      {
+        "id": "q4",
+        "type": "multiple_choice",
+        "prompt": "What is the primary limitation of correlation analysis?",
+        "options": [
+          "It requires large sample sizes",
+          "It is computationally expensive",
+          "It only works with categorical data",
+          "It does not imply causation"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Correlation measures association but does not establish causal relationships between variables."
+      },
+      {
+        "id": "q5",
+        "type": "multiple_choice",
+        "prompt": "Which plot is best for visualizing correlation between two continuous variables?",
+        "options": [
+          "Bar chart",
+          "Pie chart",
+          "Histogram",
+          "Scatter plot"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Scatter plots show the relationship between two continuous variables visually."
+      }
+    ]
+  },
+  {
+    "id": "cs407-quiz-3-3",
+    "subjectId": "cs407",
+    "topicId": "cs407-t3",
+    "title": "Hypothesis Testing and Statistical Inference",
+    "questions": [
+      {
+        "id": "q1",
+        "type": "multiple_choice",
+        "prompt": "What is a p-value in hypothesis testing?",
+        "options": [
+          "The probability the null hypothesis is true",
+          "The power of the test",
+          "The confidence level",
+          "The probability of observing results as extreme as those observed if the null hypothesis is true"
+        ],
+        "correctAnswer": 3,
+        "explanation": "The p-value is the probability of obtaining results at least as extreme as observed, assuming H0 is true."
+      },
+      {
+        "id": "q2",
+        "type": "multiple_choice",
+        "prompt": "What is a Type I error?",
+        "options": [
+          "Having insufficient sample size",
+          "Failing to reject a false null hypothesis",
+          "Using the wrong test",
+          "Rejecting a true null hypothesis"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Type I error (false positive) occurs when we reject the null hypothesis when it is actually true."
+      },
+      {
+        "id": "q3",
+        "type": "multiple_choice",
+        "prompt": "Which test is appropriate for comparing means of two independent groups?",
+        "options": [
+          "Paired t-test",
+          "Independent t-test",
+          "Chi-square test",
+          "ANOVA"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Independent t-test compares means between two unrelated groups."
+      },
+      {
+        "id": "q4",
+        "type": "multiple_choice",
+        "prompt": "What does a 95% confidence interval mean?",
+        "options": [
+          "We are 95% confident the interval contains the true parameter",
+          "The probability the parameter is in the interval is 95%",
+          "95% of data falls within the interval",
+          "The margin of error is 5%"
+        ],
+        "correctAnswer": 0,
+        "explanation": "A 95% confidence interval means if we repeated sampling, 95% of intervals would contain the true parameter."
+      },
+      {
+        "id": "q5",
+        "type": "multiple_choice",
+        "prompt": "What is the Central Limit Theorem?",
+        "options": [
+          "Sample means approach normal distribution as sample size increases",
+          "Variance equals mean",
+          "Data must be normally distributed",
+          "Outliers should be removed"
+        ],
+        "correctAnswer": 0,
+        "explanation": "The CLT states that sampling distributions of means approach normal distribution with large enough samples."
+      }
+    ]
+  }
+]

@@ -1,0 +1,41 @@
+id: math303-topic-7
+number: 7
+title: Sequences and Series of Functions
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math303
+  - math.math303.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-pointwise-convergence.md
+  - content/topic-7/02-uniform-convergence.md
+  - content/topic-7/03-weierstrass-mtest.md
+  - content/topic-7/04-continuity-limit.md
+  - content/topic-7/05-differentiation-integration.md
+  - content/topic-7/06-power-series-functions.md
+  - content/topic-7/07-stone-weierstrass.md
+activities:
+  quizzes:
+    - math303-quiz-7-1
+    - math303-quiz-7-2
+    - math303-quiz-7-3
+  exercises:
+    - math303-t7-ex01
+    - math303-t7-ex02
+    - math303-t7-ex03
+    - math303-t7-ex04
+    - math303-t7-ex05
+    - math303-t7-ex06
+    - math303-t7-ex07
+    - math303-t7-ex08
+    - math303-t7-ex09
+    - math303-t7-ex10
+    - math303-t7-ex11
+    - math303-t7-ex12
+    - math303-t7-ex13
+    - math303-t7-ex14
+    - math303-t7-ex15
+    - math303-t7-ex16
+  decks: []

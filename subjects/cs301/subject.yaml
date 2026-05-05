@@ -1,0 +1,38 @@
+id: cs301
+code: CS301
+title: Operating Systems
+category: cs
+level: advanced
+year: 3
+semester: 1
+estimatedHours: 130
+version: 1
+description: Comprehensive study of operating system design and implementation. Topics include process management, threading, CPU scheduling, synchronization, deadlock, memory management, virtual memory, and file systems. Students learn how operating systems manage hardware resources and provide services to applications.
+prerequisites:
+  subjects:
+    - cs202
+    - cs105
+  concepts: []
+learningObjectives:
+  - Understand process creation, scheduling, and context switching
+  - Implement thread synchronization using mutexes, semaphores, and monitors
+  - Apply CPU scheduling algorithms and analyze their performance
+  - Detect and prevent deadlock conditions
+  - Implement memory management schemes including paging and segmentation
+  - Understand virtual memory and page replacement algorithms
+  - Design file system structures and implement file operations
+conceptTags:
+  - cs.cs301
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - cs301-exam-midterm
+  - cs301-exam-final
+projectIds:
+  - cs301-project-1

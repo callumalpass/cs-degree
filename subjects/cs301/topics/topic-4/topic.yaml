@@ -1,0 +1,41 @@
+id: cs301-topic-4
+number: 4
+title: Synchronization
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs301
+  - cs.cs301.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-critical-section.md
+  - content/topic-4/02-mutex-locks.md
+  - content/topic-4/03-semaphores.md
+  - content/topic-4/04-classic-problems.md
+  - content/topic-4/05-monitors.md
+  - content/topic-4/06-liveness.md
+  - content/topic-4/07-lock-free.md
+activities:
+  quizzes:
+    - cs301-q4-1
+    - cs301-q4-2
+    - cs301-q4-3
+  exercises:
+    - cs301-ex-4-1
+    - cs301-ex-4-2
+    - cs301-ex-4-3
+    - cs301-ex-4-4
+    - cs301-ex-4-5
+    - cs301-ex-4-6
+    - cs301-ex-4-7
+    - cs301-ex-4-8
+    - cs301-ex-4-9
+    - cs301-ex-4-10
+    - cs301-ex-4-11
+    - cs301-ex-4-12
+    - cs301-ex-4-13
+    - cs301-ex-4-14
+    - cs301-ex-4-15
+    - cs301-ex-4-16
+  decks: []

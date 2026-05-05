@@ -1,0 +1,41 @@
+id: cs306-topic-6
+number: 6
+title: Texture Mapping
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs306
+  - cs.cs306.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-texture-basics.md
+  - content/topic-6/02-uv-mapping.md
+  - content/topic-6/03-texture-filtering.md
+  - content/topic-6/04-mipmapping.md
+  - content/topic-6/05-normal-mapping.md
+  - content/topic-6/06-environment-mapping.md
+  - content/topic-6/07-procedural-textures.md
+activities:
+  quizzes:
+    - cs306-quiz-6-1
+    - cs306-quiz-6-2
+    - cs306-quiz-6-3
+  exercises:
+    - cs306-t6-ex01
+    - cs306-t6-ex02
+    - cs306-t6-ex03
+    - cs306-t6-ex04
+    - cs306-t6-ex05
+    - cs306-t6-ex06
+    - cs306-t6-ex07
+    - cs306-t6-ex08
+    - cs306-t6-ex09
+    - cs306-t6-ex10
+    - cs306-t6-ex11
+    - cs306-t6-ex12
+    - cs306-t6-ex13
+    - cs306-t6-ex14
+    - cs306-t6-ex15
+    - cs306-t6-ex16
+  decks: []

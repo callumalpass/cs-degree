@@ -1,0 +1,36 @@
+id: math204
+code: MATH204
+title: Calculus II
+category: math
+level: intermediate
+year: 2
+semester: 2
+estimatedHours: 120
+version: 1
+description: Continuation of single-variable calculus focusing on integration techniques, applications of integrals, sequences, and infinite series. This course develops rigorous understanding of integral calculus and introduces Taylor series and convergence tests. Students learn to apply integration to problems in area, volume, arc length, and physics.
+prerequisites:
+  subjects:
+    - math203
+  concepts: []
+learningObjectives:
+  - Evaluate definite and indefinite integrals using fundamental techniques
+  - Apply integration by parts, substitution, partial fractions, and trigonometric substitution
+  - Calculate areas, volumes of revolution, and arc lengths using integrals
+  - Evaluate improper integrals and understand convergence conditions
+  - Analyze sequences and determine convergence or divergence
+  - Apply convergence tests to infinite series including ratio, root, and comparison tests
+  - Construct and manipulate Taylor and Maclaurin series representations
+conceptTags:
+  - math.math204
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - math204-exam-midterm
+  - math204-exam-final
+projectIds: []

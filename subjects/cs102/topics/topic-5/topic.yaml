@@ -1,0 +1,41 @@
+id: cs102-topic-5
+number: 5
+title: Basic Computer Architecture
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs102
+  - cs.cs102.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-architecture-big-picture.md
+  - content/topic-5/02-instruction-cycle.md
+  - content/topic-5/03-registers-alu-and-buses.md
+  - content/topic-5/04-memory-and-addressing.md
+  - content/topic-5/05-tracing-a-simple-program.md
+  - content/topic-5/06-pipelining-basics.md
+  - content/topic-5/07-modern-cpu-features.md
+activities:
+  quizzes:
+    - cs102-quiz-5
+    - cs102-quiz-5-b
+    - cs102-quiz-5-c
+  exercises:
+    - cs102-ex-5
+    - cs102-t5-ex02
+    - cs102-t5-ex03
+    - cs102-t5-ex04
+    - cs102-t5-ex05
+    - cs102-t5-ex06
+    - cs102-t5-ex07
+    - cs102-t5-ex08
+    - cs102-t5-ex09
+    - cs102-t5-ex10
+    - cs102-t5-drill-1
+    - cs102-t5-drill-2
+    - cs102-t5-ex13
+    - cs102-t5-ex14
+    - cs102-t5-ex15
+    - cs102-t5-ex16
+  decks: []

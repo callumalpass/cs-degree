@@ -1,0 +1,45 @@
+id: math203-topic-1
+number: 1
+title: Limits and Continuity
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math203
+  - math.math203.topic1
+content:
+  - content/topic-1.md
+  - content/topic-1/01-introduction.md
+  - content/topic-1/02-evaluating-limits.md
+  - content/topic-1/03-one-sided-limits.md
+  - content/topic-1/04-continuity.md
+  - content/topic-1/05-squeeze-theorem.md
+  - content/topic-1/06-limits-at-infinity.md
+  - content/topic-1/07-lhopitals-rule.md
+activities:
+  quizzes:
+    - math203-quiz-1a
+    - math203-quiz-1b
+    - math203-quiz-1c
+  exercises:
+    - math203-t1-drill-1
+    - math203-t1-drill-2
+    - math203-t1-drill-3
+    - math203-t1-drill-4
+    - math203-t1-ex01
+    - math203-t1-ex02
+    - math203-t1-ex03
+    - math203-t1-ex04
+    - math203-t1-ex05
+    - math203-t1-ex06
+    - math203-t1-ex07
+    - math203-t1-ex08
+    - math203-t1-ex09
+    - math203-t1-ex10
+    - math203-t1-ex11
+    - math203-t1-ex12
+    - math203-t1-ex13
+    - math203-t1-ex14
+    - math203-t1-ex15
+    - math203-t1-ex16
+  decks: []

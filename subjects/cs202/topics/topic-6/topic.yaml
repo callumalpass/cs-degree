@@ -1,0 +1,41 @@
+id: cs202-topic-6
+number: 6
+title: Memory Hierarchy
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs202
+  - cs.cs202.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-introduction.md
+  - content/topic-6/02-dram.md
+  - content/topic-6/03-storage.md
+  - content/topic-6/04-memory-controllers.md
+  - content/topic-6/05-bandwidth-latency.md
+  - content/topic-6/06-emerging-memory.md
+  - content/topic-6/07-hierarchy-design.md
+activities:
+  quizzes:
+    - cs202-topic6-quiz1
+    - cs202-topic6-quiz2
+    - cs202-topic6-quiz3
+  exercises:
+    - cs202-t6-ex1
+    - cs202-t6-ex2
+    - cs202-t6-ex3
+    - cs202-t6-ex4
+    - cs202-t6-ex5
+    - cs202-t6-ex6
+    - cs202-t6-ex7
+    - cs202-t6-ex8
+    - cs202-t6-ex9
+    - cs202-t6-ex10
+    - cs202-t6-ex11
+    - cs202-t6-ex12
+    - cs202-t6-ex13
+    - cs202-t6-ex14
+    - cs202-t6-ex15
+    - cs202-t6-ex16
+  decks: []

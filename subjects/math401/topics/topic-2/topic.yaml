@@ -1,0 +1,41 @@
+id: math401-topic-2
+number: 2
+title: Analytic Functions
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math401
+  - math.math401.topic2
+content:
+  - content/topic-2.md
+  - content/topic-2/01-complex-functions.md
+  - content/topic-2/02-limits-continuity.md
+  - content/topic-2/03-complex-derivative.md
+  - content/topic-2/04-cauchy-riemann.md
+  - content/topic-2/05-analytic-functions.md
+  - content/topic-2/06-harmonic-functions.md
+  - content/topic-2/07-elementary-functions.md
+activities:
+  quizzes:
+    - math401-quiz-2-1
+    - math401-quiz-2-2
+    - math401-quiz-2-3
+  exercises:
+    - math401-t2-ex01
+    - math401-t2-ex02
+    - math401-t2-ex03
+    - math401-t2-ex04
+    - math401-t2-ex05
+    - math401-t2-ex06
+    - math401-t2-ex07
+    - math401-t2-ex08
+    - math401-t2-ex09
+    - math401-t2-ex10
+    - math401-t2-ex11
+    - math401-t2-ex12
+    - math401-t2-ex13
+    - math401-t2-ex14
+    - math401-t2-ex15
+    - math401-t2-ex16
+  decks: []

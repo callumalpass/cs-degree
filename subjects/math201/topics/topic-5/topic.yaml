@@ -1,0 +1,41 @@
+id: math201-topic-5
+number: 5
+title: Determinants
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math201
+  - math.math201.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-determinant-2x2-3x3.md
+  - content/topic-5/02-cofactor-expansion.md
+  - content/topic-5/03-properties-determinants.md
+  - content/topic-5/04-determinant-computation.md
+  - content/topic-5/05-cramers-rule.md
+  - content/topic-5/06-inverse-adjugate.md
+  - content/topic-5/07-geometric-applications.md
+activities:
+  quizzes:
+    - math201-quiz-5a
+    - math201-quiz-5b
+    - math201-quiz-5c
+  exercises:
+    - math201-t5-ex01
+    - math201-t5-ex02
+    - math201-t5-ex03
+    - math201-t5-ex04
+    - math201-t5-ex05
+    - math201-t5-ex06
+    - math201-t5-ex07
+    - math201-t5-ex08
+    - math201-t5-ex09
+    - math201-t5-ex10
+    - math201-t5-ex11
+    - math201-t5-ex12
+    - math201-t5-ex13
+    - math201-t5-ex14
+    - math201-t5-ex15
+    - math201-t5-ex16
+  decks: []

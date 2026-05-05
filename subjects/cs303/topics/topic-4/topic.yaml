@@ -1,0 +1,41 @@
+id: cs303-topic-4
+number: 4
+title: Formal Semantics
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs303
+  - cs.cs303.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-semantics-intro.md
+  - content/topic-4/02-operational-semantics.md
+  - content/topic-4/03-denotational-semantics.md
+  - content/topic-4/04-axiomatic-semantics.md
+  - content/topic-4/05-abstract-interpretation.md
+  - content/topic-4/06-program-verification.md
+  - content/topic-4/07-semantics-applications.md
+activities:
+  quizzes:
+    - cs303-t4-quiz-1
+    - cs303-t4-quiz-2
+    - cs303-t4-quiz-3
+  exercises:
+    - cs303-ex-4-1
+    - cs303-ex-4-2
+    - cs303-ex-4-3
+    - cs303-ex-4-4
+    - cs303-ex-4-5
+    - cs303-ex-4-6
+    - cs303-ex-4-7
+    - cs303-ex-4-8
+    - cs303-ex-4-9
+    - cs303-ex-4-10
+    - cs303-ex-4-11
+    - cs303-ex-4-12
+    - cs303-ex-4-13
+    - cs303-ex-4-14
+    - cs303-ex-4-15
+    - cs303-ex-4-16
+  decks: []

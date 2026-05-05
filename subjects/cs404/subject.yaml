@@ -1,0 +1,38 @@
+id: cs404
+code: CS404
+title: Capstone Project
+category: cs
+level: capstone
+year: 4
+semester: 2
+estimatedHours: 150
+version: 1
+description: Culminating software engineering project where students design, implement, test, and deploy a substantial software system. Students work individually or in teams to build a complete application from requirements through deployment, applying knowledge from throughout the curriculum. This project demonstrates readiness for professional software development.
+prerequisites:
+  subjects:
+    - cs204
+    - cs305
+  concepts: []
+learningObjectives:
+  - Define project requirements and create detailed specifications
+  - Design software architecture for a complex system
+  - Implement a complete software application using appropriate technologies
+  - Write comprehensive tests and perform quality assurance
+  - Document software design and implementation decisions
+  - Deploy and maintain a production-ready application
+  - Present and defend technical design choices
+conceptTags:
+  - cs.cs404
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - cs404-midterm
+  - cs404-final
+projectIds:
+  - cs404-project-1

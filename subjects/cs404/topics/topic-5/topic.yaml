@@ -1,0 +1,41 @@
+id: cs404-topic-5
+number: 5
+title: Testing & QA
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs404
+  - cs.cs404.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-testing-strategy.md
+  - content/topic-5/02-unit-testing.md
+  - content/topic-5/03-integration-testing.md
+  - content/topic-5/04-e2e-testing.md
+  - content/topic-5/05-bug-tracking.md
+  - content/topic-5/06-test-coverage.md
+  - content/topic-5/07-qa-process.md
+activities:
+  quizzes:
+    - cs404-quiz-5-1
+    - cs404-quiz-5-2
+    - cs404-quiz-5-3
+  exercises:
+    - cs404-t5-ex01
+    - cs404-t5-ex02
+    - cs404-t5-ex03
+    - cs404-t5-ex04
+    - cs404-t5-ex05
+    - cs404-t5-ex06
+    - cs404-t5-ex07
+    - cs404-t5-ex08
+    - cs404-t5-ex09
+    - cs404-t5-ex10
+    - cs404-t5-ex11
+    - cs404-t5-ex12
+    - cs404-t5-ex13
+    - cs404-t5-ex14
+    - cs404-t5-ex15
+    - cs404-t5-ex16
+  decks: []

@@ -1,0 +1,41 @@
+id: cs302-topic-7
+number: 7
+title: Application Layer and Security
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs302
+  - cs.cs302.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-application-layer.md
+  - content/topic-7/02-http.md
+  - content/topic-7/03-dns.md
+  - content/topic-7/04-email.md
+  - content/topic-7/05-ftp-ssh.md
+  - content/topic-7/06-websockets.md
+  - content/topic-7/07-network-security-protocols.md
+activities:
+  quizzes:
+    - cs302-quiz-7a
+    - cs302-quiz-7b
+    - cs302-quiz-7c
+  exercises:
+    - cs302-t7-ex01
+    - cs302-t7-ex02
+    - cs302-t7-ex03
+    - cs302-t7-ex04
+    - cs302-t7-ex05
+    - cs302-t7-ex06
+    - cs302-t7-ex07
+    - cs302-t7-ex08
+    - cs302-t7-ex09
+    - cs302-t7-ex10
+    - cs302-t7-ex11
+    - cs302-t7-ex12
+    - cs302-t7-ex13
+    - cs302-t7-ex14
+    - cs302-t7-ex15
+    - cs302-t7-ex16
+  decks: []

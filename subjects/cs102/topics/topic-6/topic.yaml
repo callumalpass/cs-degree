@@ -1,0 +1,41 @@
+id: cs102-topic-6
+number: 6
+title: Assembly Language Basics
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs102
+  - cs.cs102.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-registers-and-flags.md
+  - content/topic-6/02-addressing-modes.md
+  - content/topic-6/03-control-flow-patterns.md
+  - content/topic-6/04-the-stack-and-calls.md
+  - content/topic-6/05-tracing-and-debugging.md
+  - content/topic-6/06-arrays-and-memory.md
+  - content/topic-6/07-practical-patterns.md
+activities:
+  quizzes:
+    - cs102-quiz-6
+    - cs102-quiz-6-b
+    - cs102-quiz-6-c
+  exercises:
+    - cs102-t6-ex01
+    - cs102-t6-ex02
+    - cs102-t6-ex03
+    - cs102-t6-ex04
+    - cs102-t6-ex05
+    - cs102-t6-ex06
+    - cs102-t6-ex07
+    - cs102-t6-ex08
+    - cs102-t6-ex09
+    - cs102-t6-ex10
+    - cs102-t6-ex11
+    - cs102-t6-ex12
+    - cs102-t6-ex13
+    - cs102-t6-ex14
+    - cs102-t6-ex15
+    - cs102-t6-ex16
+  decks: []

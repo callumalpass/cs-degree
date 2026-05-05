@@ -1,0 +1,36 @@
+id: math202
+code: MATH202
+title: Probability and Statistics
+category: math
+level: intermediate
+year: 2
+semester: 2
+estimatedHours: 100
+version: 1
+description: Introduction to probability theory and statistical inference with applications to computer science. This course covers probability distributions, random variables, hypothesis testing, regression analysis, and Bayesian inference. Students learn statistical methods essential for data analysis and machine learning.
+prerequisites:
+  subjects:
+    - math102
+  concepts: []
+learningObjectives:
+  - Calculate probabilities using combinatorial methods and probability rules
+  - Work with discrete and continuous probability distributions
+  - Compute expected values, variance, and other statistical measures
+  - Perform hypothesis testing and interpret statistical significance
+  - Apply linear and multiple regression analysis
+  - Understand Bayesian inference and conditional probability
+  - Use statistical software to analyze real-world datasets
+conceptTags:
+  - math.math202
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - math202-exam-midterm
+  - math202-exam-final
+projectIds: []

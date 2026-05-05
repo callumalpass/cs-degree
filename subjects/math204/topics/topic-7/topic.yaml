@@ -1,0 +1,45 @@
+id: math204-topic-7
+number: 7
+title: Taylor and Maclaurin Series
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math204
+  - math.math204.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-power-series.md
+  - content/topic-7/02-operations-power-series.md
+  - content/topic-7/03-taylor-series-definition.md
+  - content/topic-7/04-common-series.md
+  - content/topic-7/05-taylor-remainder.md
+  - content/topic-7/06-applications-taylor.md
+  - content/topic-7/07-binomial-series.md
+activities:
+  quizzes:
+    - math204-quiz-7a
+    - math204-quiz-7b
+    - math204-quiz-7c
+  exercises:
+    - math204-t7-drill-1
+    - math204-t7-drill-2
+    - math204-t7-drill-3
+    - math204-t7-drill-4
+    - math204-t7-ex01
+    - math204-t7-ex02
+    - math204-t7-ex03
+    - math204-t7-ex04
+    - math204-t7-ex05
+    - math204-t7-ex06
+    - math204-t7-ex07
+    - math204-t7-ex08
+    - math204-t7-ex09
+    - math204-t7-ex10
+    - math204-t7-ex11
+    - math204-t7-ex12
+    - math204-t7-ex13
+    - math204-t7-ex14
+    - math204-t7-ex15
+    - math204-t7-ex16
+  decks: []

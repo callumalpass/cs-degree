@@ -1,0 +1,39 @@
+id: cs407
+code: CS407
+title: Data Science and Analytics
+category: cs
+level: advanced
+year: 4
+semester: 2
+estimatedHours: 120
+version: 1
+description: Applied data science combining statistics, machine learning, and data engineering. This course covers data collection and cleaning, exploratory data analysis, feature engineering, visualization, big data technologies, and end-to-end data science workflows. Students work with real-world datasets to extract insights and build data products.
+prerequisites:
+  subjects:
+    - cs402
+    - math202
+    - cs205
+  concepts: []
+learningObjectives:
+  - Collect, clean, and preprocess data from various sources
+  - Perform exploratory data analysis and statistical inference
+  - Engineer features and transform data for machine learning
+  - Create effective data visualizations to communicate insights
+  - Work with big data technologies including Spark and distributed computing
+  - Build end-to-end data science pipelines
+  - Apply ethical considerations in data collection and analysis
+conceptTags:
+  - cs.cs407
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - cs407-exam-midterm
+  - cs407-exam-final
+projectIds:
+  - cs407-project-1

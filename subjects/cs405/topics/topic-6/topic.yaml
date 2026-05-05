@@ -1,0 +1,41 @@
+id: cs405-topic-6
+number: 6
+title: Cloud Storage and Databases
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs405
+  - cs.cs405.topic6
+content:
+  - content/topic-6.md
+  - content/topic-6/01-storage-types.md
+  - content/topic-6/02-object-storage--s3-.md
+  - content/topic-6/03-block-storage--ebs-.md
+  - content/topic-6/04-file-storage--efs-.md
+  - content/topic-6/05-database-storage.md
+  - content/topic-6/06-storage-optimization.md
+  - content/topic-6/07-data-transfer-and-migration.md
+activities:
+  quizzes:
+    - cs405-quiz-6
+    - cs405-quiz-6b
+    - cs405-quiz-6c
+  exercises:
+    - cs405-ex-6-1
+    - cs405-t6-ex02
+    - cs405-t6-ex03
+    - cs405-t6-ex04
+    - cs405-t6-ex05
+    - cs405-t6-ex06
+    - cs405-t6-ex07
+    - cs405-t6-ex08
+    - cs405-t6-ex09
+    - cs405-t6-ex10
+    - cs405-t6-ex11
+    - cs405-t6-ex12
+    - cs405-t6-ex13
+    - cs405-t6-ex14
+    - cs405-t6-ex15
+    - cs405-t6-ex16
+  decks: []

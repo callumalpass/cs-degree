@@ -1,0 +1,41 @@
+id: cs401-topic-1
+number: 1
+title: Distributed Systems Fundamentals
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs401
+  - cs.cs401.topic1
+content:
+  - content/topic-1.md
+  - content/topic-1/01-distributed-systems-intro.md
+  - content/topic-1/02-system-models.md
+  - content/topic-1/03-communication-paradigms.md
+  - content/topic-1/04-remote-procedure-calls.md
+  - content/topic-1/05-naming-discovery.md
+  - content/topic-1/06-architectural-patterns.md
+  - content/topic-1/07-cap-theorem.md
+activities:
+  quizzes:
+    - cs401-quiz-1-1
+    - cs401-quiz-1-2
+    - cs401-quiz-1-3
+  exercises:
+    - cs401-t1-ex01
+    - cs401-t1-ex02
+    - cs401-t1-ex03
+    - cs401-t1-ex04
+    - cs401-t1-ex05
+    - cs401-t1-ex06
+    - cs401-t1-ex07
+    - cs401-t1-ex08
+    - cs401-t1-ex09
+    - cs401-t1-ex10
+    - cs401-t1-ex11
+    - cs401-t1-ex12
+    - cs401-t1-ex13
+    - cs401-t1-ex14
+    - cs401-t1-ex15
+    - cs401-t1-ex16
+  decks: []

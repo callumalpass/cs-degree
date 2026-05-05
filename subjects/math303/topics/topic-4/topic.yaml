@@ -1,0 +1,41 @@
+id: math303-topic-4
+number: 4
+title: Continuity
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math303
+  - math.math303.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-continuity-definition.md
+  - content/topic-4/02-epsilon-delta.md
+  - content/topic-4/03-properties-continuous.md
+  - content/topic-4/04-uniform-continuity.md
+  - content/topic-4/05-intermediate-value.md
+  - content/topic-4/06-extreme-value.md
+  - content/topic-4/07-discontinuities.md
+activities:
+  quizzes:
+    - math303-quiz-4-1
+    - math303-quiz-4-2
+    - math303-quiz-4-3
+  exercises:
+    - math303-t4-ex01
+    - math303-t4-ex02
+    - math303-t4-ex03
+    - math303-t4-ex04
+    - math303-t4-ex05
+    - math303-t4-ex06
+    - math303-t4-ex07
+    - math303-t4-ex08
+    - math303-t4-ex09
+    - math303-t4-ex10
+    - math303-t4-ex11
+    - math303-t4-ex12
+    - math303-t4-ex13
+    - math303-t4-ex14
+    - math303-t4-ex15
+    - math303-t4-ex16
+  decks: []

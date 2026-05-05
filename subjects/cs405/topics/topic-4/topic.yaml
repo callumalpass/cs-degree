@@ -1,0 +1,41 @@
+id: cs405-topic-4
+number: 4
+title: Kubernetes
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs405
+  - cs.cs405.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-kubernetes-intro.md
+  - content/topic-4/02-workloads.md
+  - content/topic-4/03-services-networking.md
+  - content/topic-4/04-storage.md
+  - content/topic-4/05-configuration.md
+  - content/topic-4/06-helm.md
+  - content/topic-4/07-production-best-practices.md
+activities:
+  quizzes:
+    - cs405-quiz-4
+    - cs405-quiz-4b
+    - cs405-quiz-4c
+  exercises:
+    - cs405-t4-ex01
+    - cs405-t4-ex02
+    - cs405-t4-ex03
+    - cs405-t4-ex04
+    - cs405-t4-ex05
+    - cs405-t4-ex06
+    - cs405-t4-ex07
+    - cs405-t4-ex08
+    - cs405-t4-ex09
+    - cs405-t4-ex10
+    - cs405-t4-ex11
+    - cs405-t4-ex12
+    - cs405-t4-ex13
+    - cs405-t4-ex14
+    - cs405-t4-ex15
+    - cs405-t4-ex16
+  decks: []

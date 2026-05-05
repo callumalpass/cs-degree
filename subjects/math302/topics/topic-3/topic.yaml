@@ -1,0 +1,41 @@
+id: math302-topic-3
+number: 3
+title: Higher-Order Linear Equations
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math302
+  - math.math302.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-higher-order-intro.md
+  - content/topic-3/02-homogeneous-higher.md
+  - content/topic-3/03-nonhomogeneous-higher.md
+  - content/topic-3/04-operator-methods.md
+  - content/topic-3/05-cauchy-euler.md
+  - content/topic-3/06-initial-boundary-value.md
+  - content/topic-3/07-theory-linear-odes.md
+activities:
+  quizzes:
+    - math302-quiz-3-1
+    - math302-quiz-3-2
+    - math302-quiz-3-3
+  exercises:
+    - math302-t3-ex01
+    - math302-t3-ex02
+    - math302-t3-ex03
+    - math302-t3-ex04
+    - math302-t3-ex05
+    - math302-t3-ex06
+    - math302-t3-ex07
+    - math302-t3-ex08
+    - math302-t3-ex09
+    - math302-t3-ex10
+    - math302-t3-ex11
+    - math302-t3-ex12
+    - math302-t3-ex13
+    - math302-t3-ex14
+    - math302-t3-ex15
+    - math302-t3-ex16
+  decks: []

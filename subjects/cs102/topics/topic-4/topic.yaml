@@ -1,0 +1,41 @@
+id: cs102-topic-4
+number: 4
+title: Boolean Algebra and Logic Gates
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs102
+  - cs.cs102.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-truth-tables-and-basic-gates.md
+  - content/topic-4/02-boolean-algebra-identities.md
+  - content/topic-4/03-expressions-to-gates.md
+  - content/topic-4/04-canonical-forms-and-kmaps.md
+  - content/topic-4/05-common-building-blocks.md
+  - content/topic-4/06-timing-and-propagation.md
+  - content/topic-4/07-design-tradeoffs.md
+activities:
+  quizzes:
+    - cs102-quiz-4
+    - cs102-quiz-4-b
+    - cs102-quiz-4-c
+  exercises:
+    - cs102-ex-4
+    - cs102-t4-ex02
+    - cs102-t4-ex03
+    - cs102-t4-ex04
+    - cs102-t4-ex05
+    - cs102-t4-ex06
+    - cs102-t4-ex07
+    - cs102-t4-ex08
+    - cs102-t4-ex09
+    - cs102-t4-ex10
+    - cs102-t4-ex11
+    - cs102-t4-drill-1
+    - cs102-t4-drill-2
+    - cs102-t4-ex14
+    - cs102-t4-ex15
+    - cs102-t4-ex16
+  decks: []

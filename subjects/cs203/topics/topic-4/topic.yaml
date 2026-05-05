@@ -1,0 +1,41 @@
+id: cs203-topic-4
+number: 4
+title: Pushdown Automata
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs203
+  - cs.cs203.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-pda-definition.md
+  - content/topic-4/02-pda-computation.md
+  - content/topic-4/03-acceptance-modes.md
+  - content/topic-4/04-designing-pdas.md
+  - content/topic-4/05-pda-to-cfg.md
+  - content/topic-4/06-cfg-to-pda.md
+  - content/topic-4/07-dpda.md
+activities:
+  quizzes:
+    - cs203-topic-4-quiz-1
+    - cs203-topic-4-quiz-2
+    - cs203-topic-4-quiz-3
+  exercises:
+    - cs203-t4-ex1
+    - cs203-t4-ex2
+    - cs203-t4-ex3
+    - cs203-t4-ex4
+    - cs203-t4-ex5
+    - cs203-t4-ex6
+    - cs203-t4-ex7
+    - cs203-t4-ex8
+    - cs203-t4-ex9
+    - cs203-t4-ex10
+    - cs203-t4-ex11
+    - cs203-t4-ex12
+    - cs203-t4-ex13
+    - cs203-t4-ex14
+    - cs203-t4-ex15
+    - cs203-t4-ex16
+  decks: []

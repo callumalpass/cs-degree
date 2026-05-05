@@ -1,0 +1,41 @@
+id: math202-topic-1
+number: 1
+title: Probability Fundamentals
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math202
+  - math.math202.topic1
+content:
+  - content/topic-1.md
+  - content/topic-1/01-sample-spaces-events.md
+  - content/topic-1/02-counting-principles.md
+  - content/topic-1/03-probability-axioms.md
+  - content/topic-1/04-conditional-probability.md
+  - content/topic-1/05-independence.md
+  - content/topic-1/06-bayes-theorem.md
+  - content/topic-1/07-applications-probability.md
+activities:
+  quizzes:
+    - math202-quiz-1a
+    - math202-quiz-1b
+    - math202-quiz-1c
+  exercises:
+    - math202-t1-ex01
+    - math202-t1-ex02
+    - math202-t1-ex03
+    - math202-t1-ex04
+    - math202-t1-ex05
+    - math202-t1-ex06
+    - math202-t1-ex07
+    - math202-t1-ex08
+    - math202-t1-ex09
+    - math202-t1-ex10
+    - math202-t1-ex11
+    - math202-t1-ex12
+    - math202-t1-ex13
+    - math202-t1-ex14
+    - math202-t1-ex15
+    - math202-t1-ex16
+  decks: []

@@ -1,0 +1,41 @@
+id: cs205-topic-4
+number: 4
+title: Normalization Theory
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs205
+  - cs.cs205.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-functional-dependencies.md
+  - content/topic-4/02-normal-forms.md
+  - content/topic-4/03-decomposition-algorithms.md
+  - content/topic-4/04-denormalization.md
+  - content/topic-4/05-normalization-practice.md
+  - content/topic-4/06-advanced-normal-forms.md
+  - content/topic-4/07-schema-refinement.md
+activities:
+  quizzes:
+    - cs205-quiz-4-1
+    - cs205-quiz-4-2
+    - cs205-quiz-4-3
+  exercises:
+    - cs205-ex-4-1
+    - cs205-ex-4-2
+    - cs205-ex-4-3
+    - cs205-ex-4-4
+    - cs205-ex-4-5
+    - cs205-ex-4-6
+    - cs205-ex-4-7
+    - cs205-ex-4-8
+    - cs205-ex-4-9
+    - cs205-ex-4-10
+    - cs205-ex-4-11
+    - cs205-ex-4-12
+    - cs205-ex-4-13
+    - cs205-ex-4-14
+    - cs205-ex-4-15
+    - cs205-ex-4-16
+  decks: []

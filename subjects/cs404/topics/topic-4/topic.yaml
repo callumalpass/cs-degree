@@ -1,0 +1,41 @@
+id: cs404-topic-4
+number: 4
+title: Implementation Phase 2
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs404
+  - cs.cs404.topic4
+content:
+  - content/topic-4.md
+  - content/topic-4/01-advanced-features.md
+  - content/topic-4/02-optimization.md
+  - content/topic-4/03-error-handling.md
+  - content/topic-4/04-performance.md
+  - content/topic-4/05-accessibility.md
+  - content/topic-4/06-internationalization.md
+  - content/topic-4/07-refactoring.md
+activities:
+  quizzes:
+    - cs404-quiz-4-1
+    - cs404-quiz-4-2
+    - cs404-quiz-4-3
+  exercises:
+    - cs404-t4-ex01
+    - cs404-t4-ex02
+    - cs404-t4-ex03
+    - cs404-t4-ex04
+    - cs404-t4-ex05
+    - cs404-t4-ex06
+    - cs404-t4-ex07
+    - cs404-t4-ex08
+    - cs404-t4-ex09
+    - cs404-t4-ex10
+    - cs404-t4-ex11
+    - cs404-t4-ex12
+    - cs404-t4-ex13
+    - cs404-t4-ex14
+    - cs404-t4-ex15
+    - cs404-t4-ex16
+  decks: []

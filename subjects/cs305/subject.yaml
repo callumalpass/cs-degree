@@ -1,0 +1,40 @@
+id: cs305
+code: CS305
+title: Web Development
+category: cs
+level: advanced
+year: 3
+semester: 2
+estimatedHours: 130
+version: 1
+description: Full-stack web development covering frontend and backend technologies. This course includes HTML, CSS, JavaScript, frontend frameworks, server-side programming, RESTful APIs, database integration, and deployment. Students build complete web applications from scratch.
+prerequisites:
+  subjects:
+    - cs204
+    - cs205
+  concepts: []
+learningObjectives:
+  - Create responsive web interfaces using HTML, CSS, and JavaScript
+  - Build interactive user interfaces with modern frontend frameworks
+  - Implement server-side logic and RESTful APIs
+  - Integrate databases with web applications
+  - Implement user authentication and authorization
+  - Apply web security best practices
+  - Deploy web applications to cloud platforms
+conceptTags:
+  - cs.cs305
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - cs305-midterm
+  - cs305-final
+projectIds:
+  - cs305-proj1-portfolio
+  - cs305-proj2-todo-app
+  - cs305-proj3-weather-dashboard

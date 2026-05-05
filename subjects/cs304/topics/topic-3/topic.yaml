@@ -1,0 +1,41 @@
+id: cs304-topic-3
+number: 3
+title: Semantic Analysis
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs304
+  - cs.cs304.topic3
+content:
+  - content/topic-3.md
+  - content/topic-3/01-attribute-grammars.md
+  - content/topic-3/02-symbol-tables.md
+  - content/topic-3/03-type-checking.md
+  - content/topic-3/04-scope-resolution.md
+  - content/topic-3/05-type-inference.md
+  - content/topic-3/06-semantic-errors.md
+  - content/topic-3/07-ast-construction.md
+activities:
+  quizzes:
+    - cs304-t3-quiz-1
+    - cs304-t3-quiz-2
+    - cs304-t3-quiz-3
+  exercises:
+    - cs304-t3-ex01
+    - cs304-t3-ex02
+    - cs304-t3-ex03
+    - cs304-t3-ex04
+    - cs304-t3-ex05
+    - cs304-t3-ex06
+    - cs304-t3-ex07
+    - cs304-t3-ex08
+    - cs304-t3-ex09
+    - cs304-t3-ex10
+    - cs304-t3-ex11
+    - cs304-t3-ex12
+    - cs304-t3-ex13
+    - cs304-t3-ex14
+    - cs304-t3-ex15
+    - cs304-t3-ex16
+  decks: []

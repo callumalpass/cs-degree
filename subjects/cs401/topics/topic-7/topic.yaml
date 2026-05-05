@@ -1,0 +1,41 @@
+id: cs401-topic-7
+number: 7
+title: Microservices Architecture
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs401
+  - cs.cs401.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-microservices-intro.md
+  - content/topic-7/02-service-communication.md
+  - content/topic-7/03-api-gateways.md
+  - content/topic-7/04-service-discovery.md
+  - content/topic-7/05-circuit-breakers.md
+  - content/topic-7/06-distributed-tracing.md
+  - content/topic-7/07-event-driven-architecture.md
+activities:
+  quizzes:
+    - cs401-quiz-7-1
+    - cs401-quiz-7-2
+    - cs401-quiz-7-3
+  exercises:
+    - cs401-t7-ex01
+    - cs401-t7-ex02
+    - cs401-t7-ex03
+    - cs401-t7-ex04
+    - cs401-t7-ex05
+    - cs401-t7-ex06
+    - cs401-t7-ex07
+    - cs401-t7-ex08
+    - cs401-t7-ex09
+    - cs401-t7-ex10
+    - cs401-t7-ex11
+    - cs401-t7-ex12
+    - cs401-t7-ex13
+    - cs401-t7-ex14
+    - cs401-t7-ex15
+    - cs401-t7-ex16
+  decks: []

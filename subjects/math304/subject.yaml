@@ -1,0 +1,37 @@
+id: math304
+code: MATH304
+title: Abstract Algebra
+category: math
+level: advanced
+year: 3
+semester: 2
+estimatedHours: 120
+version: 1
+description: Introduction to abstract algebraic structures including groups, rings, and fields. This course develops abstract thinking and proof skills while exploring the fundamental algebraic structures underlying modern mathematics and computer science applications like cryptography and coding theory.
+prerequisites:
+  subjects:
+    - math101
+    - math201
+  concepts: []
+learningObjectives:
+  - Understand group axioms and prove basic properties of groups
+  - Analyze subgroups, cosets, and Lagrange's theorem
+  - Work with cyclic groups, permutation groups, and group homomorphisms
+  - Understand quotient groups and the isomorphism theorems
+  - Study rings, integral domains, and fields
+  - Work with ideals and quotient rings
+  - Apply abstract algebra to cryptography and error-correcting codes
+conceptTags:
+  - math.math304
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - math304-midterm
+  - math304-final
+projectIds: []

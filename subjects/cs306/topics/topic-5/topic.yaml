@@ -1,0 +1,41 @@
+id: cs306-topic-5
+number: 5
+title: Illumination and Shading
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs306
+  - cs.cs306.topic5
+content:
+  - content/topic-5.md
+  - content/topic-5/01-illumination-basics.md
+  - content/topic-5/02-light-sources.md
+  - content/topic-5/03-phong-model.md
+  - content/topic-5/04-shading-models.md
+  - content/topic-5/05-materials.md
+  - content/topic-5/06-vertex-fragment-shaders.md
+  - content/topic-5/07-advanced-shading.md
+activities:
+  quizzes:
+    - cs306-quiz-5-1
+    - cs306-quiz-5-2
+    - cs306-quiz-5-3
+  exercises:
+    - cs306-t5-ex01
+    - cs306-t5-ex02
+    - cs306-t5-ex03
+    - cs306-t5-ex04
+    - cs306-t5-ex05
+    - cs306-t5-ex06
+    - cs306-t5-ex07
+    - cs306-t5-ex08
+    - cs306-t5-ex09
+    - cs306-t5-ex10
+    - cs306-t5-ex11
+    - cs306-t5-ex12
+    - cs306-t5-ex13
+    - cs306-t5-ex14
+    - cs306-t5-ex15
+    - cs306-t5-ex16
+  decks: []

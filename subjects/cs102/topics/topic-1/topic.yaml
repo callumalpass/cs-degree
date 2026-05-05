@@ -1,0 +1,41 @@
+id: cs102-topic-1
+number: 1
+title: Number Systems and Conversion
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - cs.cs102
+  - cs.cs102.topic1
+content:
+  - content/topic-1.md
+  - content/topic-1/01-introduction.md
+  - content/topic-1/02-place-value-and-bases.md
+  - content/topic-1/03-conversion-techniques.md
+  - content/topic-1/04-hex-octal-and-grouping.md
+  - content/topic-1/05-common-pitfalls-and-practice.md
+  - content/topic-1/06-binary-arithmetic-preview.md
+  - content/topic-1/07-real-world-applications.md
+activities:
+  quizzes:
+    - cs102-quiz-1
+    - cs102-quiz-1-b
+    - cs102-quiz-1-c
+  exercises:
+    - cs102-ex-1
+    - cs102-t1-ex02
+    - cs102-t1-ex03
+    - cs102-t1-ex04
+    - cs102-t1-ex05
+    - cs102-t1-ex06
+    - cs102-t1-ex07
+    - cs102-t1-ex08
+    - cs102-t1-ex09
+    - cs102-t1-ex10
+    - cs102-t1-drill-1
+    - cs102-t1-drill-2
+    - cs102-t1-ex13
+    - cs102-t1-ex14
+    - cs102-t1-ex15
+    - cs102-t1-ex16
+  decks: []

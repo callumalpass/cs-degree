@@ -1,0 +1,40 @@
+id: cs306
+code: CS306
+title: Computer Graphics
+category: cs
+level: advanced
+year: 3
+semester: 2
+estimatedHours: 110
+version: 1
+description: Introduction to computer graphics theory and programming. Topics include 2D and 3D transformations, rasterization, shading models, texture mapping, and ray tracing fundamentals. Students learn to render images and create interactive graphics applications.
+prerequisites:
+  subjects:
+    - math201
+    - cs201
+  concepts: []
+learningObjectives:
+  - Apply geometric transformations in 2D and 3D spaces
+  - Implement rasterization algorithms for line and polygon drawing
+  - Understand the graphics pipeline and shader programming
+  - Apply lighting models and shading techniques
+  - Implement texture mapping and bump mapping
+  - Understand ray tracing principles for realistic rendering
+  - Create interactive graphics applications using OpenGL or WebGL
+conceptTags:
+  - cs.cs306
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - cs306-midterm
+  - cs306-final
+projectIds:
+  - cs306-project-1
+  - cs306-project-2
+  - cs306-project-3

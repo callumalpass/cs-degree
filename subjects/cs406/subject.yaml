@@ -1,0 +1,38 @@
+id: cs406
+code: CS406
+title: Artificial Intelligence
+category: cs
+level: advanced
+year: 4
+semester: 2
+estimatedHours: 130
+version: 1
+description: Survey of artificial intelligence techniques and applications. This course covers search algorithms, game playing, constraint satisfaction, planning, knowledge representation, reasoning under uncertainty, and introduction to reinforcement learning. Students implement AI agents for various problem domains.
+prerequisites:
+  subjects:
+    - cs201
+    - math202
+  concepts: []
+learningObjectives:
+  - Implement uninformed and informed search algorithms
+  - Apply adversarial search for game playing with minimax and alpha-beta pruning
+  - Solve constraint satisfaction problems using backtracking and heuristics
+  - Design planning systems using state-space search
+  - Represent knowledge using propositional and first-order logic
+  - Reason under uncertainty using Bayesian networks
+  - Implement basic reinforcement learning algorithms
+conceptTags:
+  - cs.cs406
+topics:
+  - topics/topic-1/topic.yaml
+  - topics/topic-2/topic.yaml
+  - topics/topic-3/topic.yaml
+  - topics/topic-4/topic.yaml
+  - topics/topic-5/topic.yaml
+  - topics/topic-6/topic.yaml
+  - topics/topic-7/topic.yaml
+examIds:
+  - cs406-midterm
+  - cs406-final
+projectIds:
+  - cs406-project-1

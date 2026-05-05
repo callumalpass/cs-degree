@@ -1,0 +1,45 @@
+id: math203-topic-7
+number: 7
+title: Curve Sketching
+version: 1
+description: ""
+learningObjectives: []
+conceptTags:
+  - math.math203
+  - math.math203.topic7
+content:
+  - content/topic-7.md
+  - content/topic-7/01-curve-sketching-overview.md
+  - content/topic-7/02-asymptotes.md
+  - content/topic-7/03-first-derivative-analysis.md
+  - content/topic-7/04-second-derivative-analysis.md
+  - content/topic-7/05-complete-curve-sketching.md
+  - content/topic-7/06-special-functions.md
+  - content/topic-7/07-curve-sketching-summary.md
+activities:
+  quizzes:
+    - math203-quiz-7a
+    - math203-quiz-7b
+    - math203-quiz-7c
+  exercises:
+    - math203-t7-drill-1
+    - math203-t7-drill-2
+    - math203-t7-drill-3
+    - math203-t7-drill-4
+    - math203-t7-ex01
+    - math203-t7-ex02
+    - math203-t7-ex03
+    - math203-t7-ex04
+    - math203-t7-ex05
+    - math203-t7-ex06
+    - math203-t7-ex07
+    - math203-t7-ex08
+    - math203-t7-ex09
+    - math203-t7-ex10
+    - math203-t7-ex11
+    - math203-t7-ex12
+    - math203-t7-ex13
+    - math203-t7-ex14
+    - math203-t7-ex15
+    - math203-t7-ex16
+  decks: []
